@@ -5,3 +5,19 @@ data_MPA_Pathway_tool/
 
 # file types with files over 100 MB (gitignore cannot filter by size)
 *.sqlite
+
+# FASTA_Peptide_Digestion(_Enterprise): multi-TB Neo4j data, digest/import work dirs
+# (work/ and work_sample are symlinks in Enterprise, so no trailing slash)
+FASTA_Peptide_Digestion*/neo4j_data
+FASTA_Peptide_Digestion*/work
+FASTA_Peptide_Digestion*/work_*
+FASTA_Peptide_Digestion*/**/import
+FASTA_Peptide_Digestion*/**/state_import
+FASTA_Peptide_Digestion*/.env
+__pycache__/
+*.dump
+*.tsv
+*.tsv.gz
+*.csv.gz
+*.log
+*.gz
