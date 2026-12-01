@@ -152,8 +152,25 @@ plt = ps.plt
 LABEL = c.TAXON_LABEL
 fig, ax = plt.subplots(figsize=(8, 3.2))
 ps.stacked_h(ax, summ.entity.tolist(), summ[STATUS].values, STATUS, totals=summ.total.tolist())
-fig.suptitle(f"iML1515 entities matched to {LABEL} components of the KG ({c.VERSION_KG})", x=0.01, ha="left", fontsize=12)
+fig.suptitle(f"iML1515 entities matched to {LABEL} (strict: MG1655 strain + K-12 node) in the KG ({c.VERSION_KG})", x=0.01, ha="left", fontsize=11)
 ps.finish(fig, "fig1_match_overview.png")
+
+# fig10: strict scope vs. species-level (E. coli, 562) evidence; species-only = no strain/K-12 evidence, but E. coli-level evidence
+sp = summ.species_only.values
+v10 = pd.DataFrame({"matched_taxon": summ.matched_taxon, "species_only": sp,
+                    "mapped_not_taxon": summ.mapped_not_taxon - sp, "unmappable": summ.unmappable}).values
+S10 = ["matched_taxon", "species_only", "mapped_not_taxon", "unmappable"]
+COL10 = {**ps.COLOR, "species_only": "#7fb2ea"}
+NICE10 = {"matched_taxon": "K-12 / MG1655 evidence (strict)", "species_only": "only general E. coli (562) evidence",
+          "mapped_not_taxon": "in KG, no E. coli evidence", "unmappable": "no id in KG"}
+fig, ax = plt.subplots(figsize=(8.6, 3.4))
+ps.stacked_h(ax, summ.entity.tolist(), v10, S10, totals=summ.total.tolist(), colors=COL10, nice=NICE10)
+for i, n in enumerate(sp):
+    if n:
+        ax.text(101, i, f"+{int(n)} species-only", va="center", fontsize=8.5, color=ps.INK2, clip_on=False)
+ax.legend(frameon=False, fontsize=8.5, loc="upper left", ncol=2, bbox_to_anchor=(0, -0.18))
+fig.suptitle(f"iML1515 entities in the KG: strict K-12 / MG1655 scope vs. general E. coli (NCBITaxon:562) ({c.VERSION_KG})", x=0.01, ha="left", fontsize=11)
+ps.finish(fig, "fig10_match_ecoli_unspecific.png")
 
 cl = cls.reindex(["metabolic", "transport", "exchange_demand", "artificial"]).dropna()
 fig, ax = plt.subplots(figsize=(8, 3.4))

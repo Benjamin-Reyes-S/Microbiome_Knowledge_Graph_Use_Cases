@@ -1,0 +1,803 @@
+{
+ "graph": {
+  "style": {
+   "font-family": "sans-serif",
+   "background-color": "#ffffff",
+   "node-color": "#ffffff",
+   "border-color": "#000000",
+   "border-width": 4,
+   "radius": 50,
+   "node-padding": 5,
+   "node-margin": 2,
+   "outside-position": "auto",
+   "node-icon-image": "",
+   "node-background-image": "",
+   "icon-position": "inside",
+   "icon-size": 64,
+   "caption-position": "inside",
+   "caption-max-width": 200,
+   "caption-color": "#ffffff",
+   "caption-font-size": 20,
+   "caption-font-weight": "normal",
+   "label-position": "inside",
+   "label-display": "pill",
+   "label-color": "#000000",
+   "label-background-color": "#ffffff",
+   "label-border-color": "#000000",
+   "label-border-width": 4,
+   "label-font-size": 40,
+   "label-padding": 5,
+   "label-margin": 4,
+   "directionality": "directed",
+   "detail-position": "inline",
+   "detail-orientation": "parallel",
+   "arrow-width": 5,
+   "arrow-color": "#000000",
+   "margin-start": 5,
+   "margin-end": 5,
+   "margin-peer": 20,
+   "attachment-start": "normal",
+   "attachment-end": "normal",
+   "relationship-icon-image": "",
+   "type-color": "#000000",
+   "type-background-color": "#ffffff",
+   "type-border-color": "#000000",
+   "type-border-width": 0,
+   "type-font-size": 16,
+   "type-padding": 5,
+   "property-position": "outside",
+   "property-alignment": "colon",
+   "property-color": "#000000",
+   "property-font-size": 16,
+   "property-font-weight": "normal"
+  },
+  "nodes": [
+   {
+    "id": "n0",
+    "position": {
+     "x": 286.0,
+     "y": 130
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n1",
+    "position": {
+     "x": 522.5,
+     "y": 130
+    },
+    "caption": "Enzyme",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#1baf7a"
+    }
+   },
+   {
+    "id": "n2",
+    "position": {
+     "x": 759.0,
+     "y": 130
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n3",
+    "position": {
+     "x": 995.4999999999999,
+     "y": 130
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n4",
+    "position": {
+     "x": 286.0,
+     "y": 240
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n5",
+    "position": {
+     "x": 522.5,
+     "y": 240
+    },
+    "caption": "KeggOrthology",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#1baf7a"
+    }
+   },
+   {
+    "id": "n6",
+    "position": {
+     "x": 759.0,
+     "y": 240
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n7",
+    "position": {
+     "x": 995.4999999999999,
+     "y": 240
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n8",
+    "position": {
+     "x": 286.0,
+     "y": 350
+    },
+    "caption": "Enzyme",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#1baf7a"
+    }
+   },
+   {
+    "id": "n9",
+    "position": {
+     "x": 522.5,
+     "y": 350
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n10",
+    "position": {
+     "x": 759.0,
+     "y": 350
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n11",
+    "position": {
+     "x": 286.0,
+     "y": 460
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n12",
+    "position": {
+     "x": 522.5,
+     "y": 460
+    },
+    "caption": "Module",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#9a9a95"
+    }
+   },
+   {
+    "id": "n13",
+    "position": {
+     "x": 759.0,
+     "y": 460
+    },
+    "caption": "Pathway",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#9a9a95"
+    }
+   },
+   {
+    "id": "n14",
+    "position": {
+     "x": 995.4999999999999,
+     "y": 460
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n15",
+    "position": {
+     "x": 286.0,
+     "y": 570
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n16",
+    "position": {
+     "x": 522.5,
+     "y": 570
+    },
+    "caption": "Pathway",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#9a9a95"
+    }
+   },
+   {
+    "id": "n17",
+    "position": {
+     "x": 759.0,
+     "y": 570
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n18",
+    "position": {
+     "x": 286.0,
+     "y": 810
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n19",
+    "position": {
+     "x": 522.5,
+     "y": 810
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n20",
+    "position": {
+     "x": 286.0,
+     "y": 920
+    },
+    "caption": "Gene",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n21",
+    "position": {
+     "x": 522.5,
+     "y": 920
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n22",
+    "position": {
+     "x": 759.0,
+     "y": 920
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n23",
+    "position": {
+     "x": 286.0,
+     "y": 1030
+    },
+    "caption": "Transcript",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n24",
+    "position": {
+     "x": 522.5,
+     "y": 1030
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n25",
+    "position": {
+     "x": 286.0,
+     "y": 1270
+    },
+    "caption": "Compound",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#d4a017"
+    }
+   },
+   {
+    "id": "n26",
+    "position": {
+     "x": 522.5,
+     "y": 1270
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n27",
+    "position": {
+     "x": 759.0,
+     "y": 1270
+    },
+    "caption": "Enzyme",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#1baf7a"
+    }
+   },
+   {
+    "id": "n28",
+    "position": {
+     "x": 995.4999999999999,
+     "y": 1270
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n29",
+    "position": {
+     "x": 1232.0,
+     "y": 1270
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n30",
+    "position": {
+     "x": 286.0,
+     "y": 1380
+    },
+    "caption": "Compound",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#d4a017"
+    }
+   },
+   {
+    "id": "n31",
+    "position": {
+     "x": 522.5,
+     "y": 1380
+    },
+    "caption": "Reaction",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#eb6834"
+    }
+   },
+   {
+    "id": "n32",
+    "position": {
+     "x": 759.0,
+     "y": 1380
+    },
+    "caption": "KeggOrthology",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#1baf7a"
+    }
+   },
+   {
+    "id": "n33",
+    "position": {
+     "x": 995.4999999999999,
+     "y": 1380
+    },
+    "caption": "Protein",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#2a78d6"
+    }
+   },
+   {
+    "id": "n34",
+    "position": {
+     "x": 1232.0,
+     "y": 1380
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n35",
+    "position": {
+     "x": 286.0,
+     "y": 1490
+    },
+    "caption": "Compound",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#d4a017"
+    }
+   },
+   {
+    "id": "n36",
+    "position": {
+     "x": 522.5,
+     "y": 1490
+    },
+    "caption": "Pathway",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#9a9a95"
+    }
+   },
+   {
+    "id": "n37",
+    "position": {
+     "x": 759.0,
+     "y": 1490
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   },
+   {
+    "id": "n38",
+    "position": {
+     "x": 286.0,
+     "y": 1600
+    },
+    "caption": "Compound",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#d4a017"
+    }
+   },
+   {
+    "id": "n39",
+    "position": {
+     "x": 522.5,
+     "y": 1600
+    },
+    "caption": "Taxon",
+    "labels": [],
+    "properties": {},
+    "style": {
+     "node-color": "#7a5cc4"
+    }
+   }
+  ],
+  "relationships": [
+   {
+    "id": "r0",
+    "fromId": "n0",
+    "toId": "n1",
+    "type": "CATALYZED_BY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r1",
+    "fromId": "n2",
+    "toId": "n1",
+    "type": "HAS_EC",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r2",
+    "fromId": "n2",
+    "toId": "n3",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r3",
+    "fromId": "n4",
+    "toId": "n5",
+    "type": "CATALYZED_BY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r4",
+    "fromId": "n6",
+    "toId": "n5",
+    "type": "MEMBER_OF",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r5",
+    "fromId": "n6",
+    "toId": "n7",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r6",
+    "fromId": "n9",
+    "toId": "n8",
+    "type": "HAS_EC",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r7",
+    "fromId": "n9",
+    "toId": "n10",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r8",
+    "fromId": "n12",
+    "toId": "n11",
+    "type": "HAS_REACTION",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r9",
+    "fromId": "n12",
+    "toId": "n13",
+    "type": "PART_OF",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r10",
+    "fromId": "n14",
+    "toId": "n13",
+    "type": "HAS_PATHWAY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r11",
+    "fromId": "n15",
+    "toId": "n16",
+    "type": "PARTICIPATES_IN",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r12",
+    "fromId": "n17",
+    "toId": "n16",
+    "type": "HAS_PATHWAY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r13",
+    "fromId": "n18",
+    "toId": "n19",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r14",
+    "fromId": "n20",
+    "toId": "n21",
+    "type": "ENCODES",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r15",
+    "fromId": "n21",
+    "toId": "n22",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r16",
+    "fromId": "n23",
+    "toId": "n24",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r17",
+    "fromId": "n26",
+    "toId": "n25",
+    "type": "HAS_REACTANT|PRODUCT",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r18",
+    "fromId": "n26",
+    "toId": "n27",
+    "type": "CATALYZED_BY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r19",
+    "fromId": "n28",
+    "toId": "n27",
+    "type": "HAS_EC",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r20",
+    "fromId": "n28",
+    "toId": "n29",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r21",
+    "fromId": "n31",
+    "toId": "n30",
+    "type": "HAS_REACTANT|PRODUCT",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r22",
+    "fromId": "n31",
+    "toId": "n32",
+    "type": "CATALYZED_BY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r23",
+    "fromId": "n33",
+    "toId": "n32",
+    "type": "MEMBER_OF",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r24",
+    "fromId": "n33",
+    "toId": "n34",
+    "type": "BELONGS_TO",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r25",
+    "fromId": "n35",
+    "toId": "n36",
+    "type": "PARTICIPATES_IN",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r26",
+    "fromId": "n37",
+    "toId": "n36",
+    "type": "HAS_PATHWAY",
+    "properties": {},
+    "style": {}
+   },
+   {
+    "id": "r27",
+    "fromId": "n38",
+    "toId": "n39",
+    "type": "FOUND_IN",
+    "properties": {},
+    "style": {}
+   }
+  ]
+ }
+}

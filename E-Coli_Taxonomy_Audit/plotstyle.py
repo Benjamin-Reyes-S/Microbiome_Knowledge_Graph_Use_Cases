@@ -7,7 +7,7 @@ from common import FIGURES
 
 SURFACE, INK, INK2, RULE = "#fcfcfb", "#0b0b0b", "#52514e", "#d9d8d3"
 COLOR = {"matched_taxon": "#2a78d6", "mapped_not_taxon": "#eb6834", "unmappable": "#9a9a95"}   # blue, orange, neutral gray
-NICE = {"matched_taxon": "matched to E. coli K-12", "mapped_not_taxon": "in KG, no taxon evidence", "unmappable": "no id in KG"}
+NICE = {"matched_taxon": "matched to K-12 / MG1655 (strict)", "mapped_not_taxon": "in KG, no K-12 / MG1655 evidence", "unmappable": "no id in KG"}
 plt.rcParams.update({"figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.facecolor": SURFACE,
                      "font.size": 10, "axes.edgecolor": RULE, "text.color": INK, "axes.labelcolor": INK2,
                      "xtick.color": INK2, "ytick.color": INK})
