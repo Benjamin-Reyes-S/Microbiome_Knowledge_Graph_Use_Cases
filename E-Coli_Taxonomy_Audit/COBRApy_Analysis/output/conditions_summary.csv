@@ -1,0 +1,37 @@
+condition,oxygen,group,source,growth_original,growth_pruned,growth_diff,pfba_max_diff,pfba_n_diff,exchange_max_diff,fva_min_max_diff,fva_max_max_diff,fva_n_diff,identical,note
+aerobic | default: default medium,aerobic,default,default medium,0.8217979336266034,0.821797933626594,9.325873406851315e-15,0.1487478913821303,6.0,6.094043412258054e-11,1.283524397877045e-10,3.2556614976995937e-10,0.0,False,
+aerobic | sulfur: sulfite,aerobic,sulfur,sulfite,0.0,2.471269564386046e-16,2.471269564386046e-16,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: thiosulfate,aerobic,sulfur,thiosulfate,-2.2635447166469254e-29,0.0,2.2635447166469254e-29,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: sulfide,aerobic,sulfur,sulfide,-3.8394062827298767e-14,0.0,3.8394062827298767e-14,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: L-cysteine,aerobic,sulfur,L-cysteine,0.8642571259792555,0.0,0.8642571259792555,,,,,,,False,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: L-methionine,aerobic,sulfur,L-methionine,-2.829443533063382e-29,0.0,2.829443533063382e-29,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: taurine,aerobic,sulfur,taurine,0.8198129857266088,0.0,0.8198129857266088,,,,,,,False,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: ethanesulfonate,aerobic,sulfur,ethanesulfonate,0.8233148780133837,0.0,0.8233148780133837,,,,,,,False,no growth in at least one model (pFBA / FVA skipped)
+aerobic | sulfur: isethionate,aerobic,sulfur,isethionate,0.8236299011373411,0.0,0.8236299011373411,,,,,,,False,no growth in at least one model (pFBA / FVA skipped)
+aerobic | nitrogen: nitrate,aerobic,nitrogen,nitrate,0.7678206130762281,0.7678206130762492,2.1094237467877974e-14,0.13897783442870448,6.0,6.910028105266974e-13,3.571881466883001e-10,3.4509972657303933e-10,0.0,False,
+aerobic | nitrogen: nitrite,aerobic,nitrogen,nitrite,0.781722896861562,0.7817228968615747,1.2656542480726785e-14,0.2585900256673231,12.0,1.2239098623467726e-12,3.4870861753688587e-10,5.14818948071205e-10,0.0,False,
+aerobic | nitrogen: urea,aerobic,nitrogen,urea,-5.969711690929257e-16,1.3634333669887423e-15,1.960404536081668e-15,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+aerobic | nitrogen: L-glutamine,aerobic,nitrogen,L-glutamine,1.011476501674226,1.011476501674252,2.5979218776228663e-14,1.4387909334307896,12.0,8.775202786637237e-13,2.4640361973027325e-10,9.763629904568916e-10,0.0,False,
+aerobic | nitrogen: L-glutamate,aerobic,nitrogen,L-glutamate,0.9259332133632786,0.9259332133632856,6.994405055138486e-15,1.1495118248616714,18.0,5.88862292261183e-13,7.705214244424496e-11,1.9940600282097876e-09,0.0,False,
+aerobic | nitrogen: L-alanine,aerobic,nitrogen,L-alanine,0.9259332133632695,0.9259332133633038,3.430589146091734e-14,0.39378365477876837,14.0,5.186961971048731e-13,3.3095659546233946e-10,2.8474289592850255e-10,0.0,False,
+aerobic | nitrogen: L-aspartate,aerobic,nitrogen,L-aspartate,0.9259332133632975,0.9259332133675786,4.281131005257066e-12,0.41801162323983565,12.0,7.585043704239069e-13,6.944844699319219e-11,1.758726497769203e-09,0.0,False,
+aerobic | nitrogen: L-proline,aerobic,nitrogen,L-proline,0.8920034334305628,0.89200343343054,2.275957200481571e-14,1.317198129390377,45.0,0.28677494117606894,3.058033826164319e-10,3.9186236043468336e-10,0.0,False,
+aerobic | nitrogen: L-arginine,aerobic,nitrogen,L-arginine,0.9497821637643061,0.9497821637642534,5.2735593669694936e-14,3.8810873630731164,12.0,1.1731060567399254e-10,8.400444784228966e-10,2.459501047269441e-09,0.0,False,
+anaerobic | default: default medium,anaerobic,default,default medium,0.15753981693758667,0.15753981693759686,1.0186296250935811e-14,0.19145766690471433,8.0,5.5422333389287814e-12,1.1382267106560013e-10,4.505617411558891e-05,2.0,False,
+anaerobic | sulfur: sulfite,anaerobic,sulfur,sulfite,1.4674893336530877e-15,-3.650121680196264e-16,1.8325015016727143e-15,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: thiosulfate,anaerobic,sulfur,thiosulfate,0.0,0.0,0.0,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: sulfide,anaerobic,sulfur,sulfide,1.8083211995825919e-16,0.0,1.8083211995825919e-16,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: L-cysteine,anaerobic,sulfur,L-cysteine,-7.486469191658503e-32,0.0,7.486469191658503e-32,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: L-methionine,anaerobic,sulfur,L-methionine,0.0,0.0,0.0,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: taurine,anaerobic,sulfur,taurine,2.3177918137432526e-16,0.0,2.3177918137432526e-16,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: ethanesulfonate,anaerobic,sulfur,ethanesulfonate,-1.553872157803919e-30,0.0,1.553872157803919e-30,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | sulfur: isethionate,anaerobic,sulfur,isethionate,-6.856352837182118e-28,0.0,6.856352837182118e-28,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | nitrogen: nitrate,anaerobic,nitrogen,nitrate,0.5429134417848092,0.5429134417847822,2.6978419498391304e-14,10.000000000000373,18.0,4.973799150320701e-13,1.0858290425032385e-06,2.8057911549694836e-10,1.0,False,
+anaerobic | nitrogen: nitrite,anaerobic,nitrogen,nitrite,0.4473343768855551,0.44733437688555633,1.2212453270876722e-15,29.850749569158396,14.0,1.2665424264923786e-12,8.946687827582054e-07,2.672027292614553e-10,0.0,False,
+anaerobic | nitrogen: urea,anaerobic,nitrogen,urea,1.1810883267071226e-16,-1.8978846642688454e-15,2.0159934969395577e-15,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | nitrogen: L-glutamine,anaerobic,nitrogen,L-glutamine,0.2958089901219236,0.29580899012189665,2.6922908347160046e-14,0.053542314639358324,6.0,1.3525180975193507e-11,5.916186725314172e-07,1.0426849944586671e-10,0.0,False,
+anaerobic | nitrogen: L-glutamate,anaerobic,nitrogen,L-glutamate,0.29477857253473916,0.29477857253474854,9.381384558082573e-15,0.17872012162855633,8.0,3.9044323330017505e-11,2.674456212048426e-10,6.536967037363441e-11,0.0,False,
+anaerobic | nitrogen: L-alanine,anaerobic,nitrogen,L-alanine,0.2064463442726264,0.20644634427264005,1.3655743202889425e-14,0.28826103050858265,20.0,1.3997691894473974e-11,1.2387602055241587e-10,1.1930220852478272e-10,0.0,False,
+anaerobic | nitrogen: L-aspartate,anaerobic,nitrogen,L-aspartate,0.30007161708498414,0.3000716170850675,8.337774914934926e-14,0.015958708811437156,14.0,1.8616219676914625e-11,1.7566037513461197e-10,1.4838923620065118e-10,0.0,False,
+anaerobic | nitrogen: L-proline,anaerobic,nitrogen,L-proline,1.752378491002133e-15,-5.423698798816895e-15,7.176077289819028e-15,,,,,,,True,no growth in at least one model (pFBA / FVA skipped)
+anaerobic | nitrogen: L-arginine,anaerobic,nitrogen,L-arginine,0.18703644558307078,0.1870364455832485,1.7771895066687193e-13,0.004893995635131734,6.0,1.6050272222400963e-11,3.740716055565751e-07,1.2609291388798738e-10,0.0,False,

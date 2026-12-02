@@ -1,0 +1,37 @@
+condition,oxygen,group,source,growth_original,growth_without_ThDPAT,growth_without_ALDD4,growth_without_H2SO
+aerobic | default: default medium,aerobic,default,default medium,0.8217979336266034,0.8217979336266095,0.8217979336265355,0.821797933626576
+aerobic | sulfur: sulfite,aerobic,sulfur,sulfite,0.0,0.0,0.0,1.2294466145686707e-15
+aerobic | sulfur: thiosulfate,aerobic,sulfur,thiosulfate,0.0,0.0,0.0,0.0
+aerobic | sulfur: sulfide,aerobic,sulfur,sulfide,0.0,0.0,0.0,0.0
+aerobic | sulfur: L-cysteine,aerobic,sulfur,L-cysteine,0.8642571259792461,0.8642571259791921,0.8642571259790682,0.0
+aerobic | sulfur: L-methionine,aerobic,sulfur,L-methionine,0.0,1.1800161545485606e-15,1.4351741641618298e-15,0.0
+aerobic | sulfur: taurine,aerobic,sulfur,taurine,0.8198129857266263,0.8198129857266262,0.8198129857266255,0.0
+aerobic | sulfur: ethanesulfonate,aerobic,sulfur,ethanesulfonate,0.8233148780133832,0.8233148780133839,0.8233148780133697,0.0
+aerobic | sulfur: isethionate,aerobic,sulfur,isethionate,0.8236299011373215,0.8236299011373133,0.8236299011373278,0.0
+aerobic | nitrogen: nitrate,aerobic,nitrogen,nitrate,0.7678206130762317,0.7678206130762347,0.7678206130762374,0.767820613076218
+aerobic | nitrogen: nitrite,aerobic,nitrogen,nitrite,0.7817228968615181,0.7817228968617507,0.7817228968615652,0.7817228968615687
+aerobic | nitrogen: urea,aerobic,nitrogen,urea,0.0,0.0,0.0,0.0
+aerobic | nitrogen: L-glutamine,aerobic,nitrogen,L-glutamine,1.0114765016742324,1.0114765016742178,1.0114765016742109,1.0114765016741916
+aerobic | nitrogen: L-glutamate,aerobic,nitrogen,L-glutamate,0.9259332133632732,0.9259332133634016,0.9259332133632654,0.925933213363233
+aerobic | nitrogen: L-alanine,aerobic,nitrogen,L-alanine,0.9259332133632755,0.9259332133633028,0.9259332133632593,0.9259332133662237
+aerobic | nitrogen: L-aspartate,aerobic,nitrogen,L-aspartate,0.9259332133631715,0.9259332133632746,0.9259332133635442,0.9259332133632795
+aerobic | nitrogen: L-proline,aerobic,nitrogen,L-proline,0.8920034334305434,0.8920034334305387,0.8920034334305343,0.8920034334305343
+aerobic | nitrogen: L-arginine,aerobic,nitrogen,L-arginine,0.9497821637642986,0.949782163764311,0.9497821637634815,0.9497821637643055
+anaerobic | default: default medium,anaerobic,default,default medium,0.15753981693759872,0.15753981693759928,0.15753981693760188,0.15753981693760286
+anaerobic | sulfur: sulfite,anaerobic,sulfur,sulfite,0.0,0.0,0.0,0.0
+anaerobic | sulfur: thiosulfate,anaerobic,sulfur,thiosulfate,0.0,0.0,0.0,0.0
+anaerobic | sulfur: sulfide,anaerobic,sulfur,sulfide,0.0,0.0,0.0,0.0
+anaerobic | sulfur: L-cysteine,anaerobic,sulfur,L-cysteine,2.5635464841042087e-31,0.0,0.0,0.0
+anaerobic | sulfur: L-methionine,anaerobic,sulfur,L-methionine,0.0,0.0,0.0,0.0
+anaerobic | sulfur: taurine,anaerobic,sulfur,taurine,0.0,0.0,0.0,0.0
+anaerobic | sulfur: ethanesulfonate,anaerobic,sulfur,ethanesulfonate,0.0,0.0,0.0,0.0
+anaerobic | sulfur: isethionate,anaerobic,sulfur,isethionate,0.0,0.0,0.0,0.0
+anaerobic | nitrogen: nitrate,anaerobic,nitrogen,nitrate,0.5429134417847754,0.5429134417847951,0.5429134417847806,0.5429134417847873
+anaerobic | nitrogen: nitrite,anaerobic,nitrogen,nitrite,0.4473343768855556,0.4473343768855562,0.4473343768855509,0.4473343768855573
+anaerobic | nitrogen: urea,anaerobic,nitrogen,urea,8.094707660479705e-16,6.3082373727627185e-15,0.0,0.0
+anaerobic | nitrogen: L-glutamine,anaerobic,nitrogen,L-glutamine,0.29580899012190237,0.29580899012191436,0.2958089901219034,0.29580899012195255
+anaerobic | nitrogen: L-glutamate,anaerobic,nitrogen,L-glutamate,0.29477857253474554,0.2947785725331635,0.2947785725347225,0.2947785725347292
+anaerobic | nitrogen: L-alanine,anaerobic,nitrogen,L-alanine,0.20644634427270325,0.20644634427268846,0.20644634427212813,0.20644634427264727
+anaerobic | nitrogen: L-aspartate,anaerobic,nitrogen,L-aspartate,0.30007161708507146,0.3000716170850581,0.30007161708505065,0.3000716170850586
+anaerobic | nitrogen: L-proline,anaerobic,nitrogen,L-proline,0.0,3.786416936735174e-14,0.0,0.0
+anaerobic | nitrogen: L-arginine,anaerobic,nitrogen,L-arginine,0.18703644558324853,0.18703644558323468,0.1870364455832597,0.18703644558318866

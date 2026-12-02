@@ -1,0 +1,4 @@
+condition,reaction,orig_min,orig_max,pruned_min,pruned_max
+anaerobic | default: default medium,S2FE2SS,0.0,4.505617477816648e-05,0.0,6.625775731835283e-13
+anaerobic | default: default medium,S4FE4SR,0.0,4.096016742661142e-05,0.0,-4.2592964434358674e-13
+anaerobic | nitrogen: nitrate,I2FE2SR,0.0,1.0858268822772258e-06,1.0858290425032385e-06,1.0858268627352573e-06
