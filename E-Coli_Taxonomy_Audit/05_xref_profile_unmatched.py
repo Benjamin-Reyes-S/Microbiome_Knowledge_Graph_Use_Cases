@@ -1,16 +1,15 @@
-"""Cross-reference profile of the iML1515 entities that did NOT match E. coli KG evidence (output of 03).
+"""Cross-reference profile of the iML1515 reactions that did NOT match E. coli KG evidence (output of 03).
 
-Question: are the unmatched reactions / genes / metabolites unmatched only because they lack a KEGG (or EC) identifier,
+Question: are the unmatched reactions unmatched only because they lack a KEGG (or EC) identifier,
 and which OTHER identifier types do they carry that the KG could be linked to (improve the KG) or used to match them?
 
-Needs no KG access: it reads the model annotations (identifiers.org namespaces) and the match tables written by 03.
-Outputs (results/):  xref_coverage_{reactions,metabolites}.csv   one row per namespace x group (% carrying it)
-                     xref_patterns_{reactions,metabolites}.csv   one row per combination of namespaces (unmatched only)
-                     xref_unmatched_{reactions,metabolites}.csv  one row per unmatched entity with its namespaces + rescue_potential
-                     xref_summary.csv                                  headline: unmatched without KG-usable id but with another id
-Figures: fig7_xref_reactions.png, fig9_xref_metabolites.png  (A: coverage per namespace, B: top id combinations)
-KG-usable namespaces = ids that the match in 03 can use today (reactions: kegg.reaction, ec-code, bigg.reaction, metanetx.reaction;
-metabolites: kegg.compound, chebi, bigg.metabolite, metanetx.chemical; genes are not profiled).
+Needs no KG access: it reads the model annotations (identifiers.org namespaces) and the match table written by 03.
+Outputs (results/):  xref_coverage_reactions.csv   one row per namespace x group (% carrying it)
+                     xref_patterns_reactions.csv   one row per combination of namespaces (unmatched only)
+                     xref_unmatched_reactions.csv  one row per unmatched reaction with its namespaces + rescue_potential
+                     xref_summary.csv              headline: unmatched without KG-usable id but with another id
+Figure: fig7_xref_reactions.png  (A: coverage per namespace, B: top id combinations)
+KG-usable namespaces = ids that the match in 03 can use today (kegg.reaction, ec-code, bigg.reaction, metanetx.reaction).
 Everything else is a candidate for a new KG cross-reference / mapping table.
 """
 import numpy as np
@@ -20,8 +19,7 @@ import plotstyle as ps
 
 R = c.RESULTS
 plt = ps.plt
-KG_USABLE = {"reactions": {"kegg.reaction", "ec-code", "bigg.reaction", "metanetx.reaction"},
-             "metabolites": {"kegg.compound", "chebi", "bigg.metabolite", "metanetx.chemical"}}
+KG_USABLE = {"reactions": {"kegg.reaction", "ec-code", "bigg.reaction", "metanetx.reaction"}}
 
 # ---------------- namespaces carried by each model entity ----------------
 model = c.load_model()
@@ -29,22 +27,16 @@ model = c.load_model()
 NOT_XREF = {"sbo"}
 ns = lambda o: set(c.xref_ns(o)) - NOT_XREF
 ns_r = {r.id: ns(r) for r in model.reactions}
-ns_m = {}                                           # unique metabolite = compartment-collapsed id (union over the copies)
-for m in model.metabolites:
-    ns_m.setdefault(c.uid(m.id), set()).update(ns(m))
-
 mr = pd.read_csv(R / "match_reactions.csv").fillna("")
-mm = pd.read_csv(R / "match_metabolites.csv").fillna("")            # one row per unique metabolite
 
 # non-model-annotation ids that the model carries as plain fields are already inside the annotation; name/formula are not ids
-mr["ns"] = mr.id.map(ns_r); mm["ns"] = mm.unique_id.map(ns_m)
+mr["ns"] = mr.id.map(ns_r)
 
 # groups compared in panel A: matched (reference) vs. unmatched, reactions split by type
 mr["group"] = np.where(mr.status == "matched_taxon", "matched to E. coli K-12",
               np.where(mr.reaction_class.isin(["metabolic", "isolated"]), "unmatched: metabolic / isolated",
               np.where(mr.reaction_class == "transport", "unmatched: transport", "unmatched: exchange / artificial")))
-mm["group"] = np.where(mm.status == "matched_taxon", "matched to E. coli K-12", "unmatched")
-GROUP_COLOR = {"matched to E. coli K-12": "#2a78d6", "unmatched": "#eb6834", "unmatched: metabolic / isolated": "#eb6834",
+GROUP_COLOR = {"matched to E. coli K-12": "#2a78d6", "unmatched: metabolic / isolated": "#eb6834",
                "unmatched: transport": "#7a5cc4", "unmatched: exchange / artificial": "#9a9a95"}
 
 summary = []
@@ -128,8 +120,6 @@ def plot(name, cov, pat, n_unm, title, fname, topn=12):
 
 cov, pat, n = profile("reactions", mr)
 plot("reactions", cov, pat, n, "iML1515 reactions: identifier types of those NOT matched to E. coli K-12 KG evidence", "fig7_xref_reactions.png")
-cov, pat, n = profile("metabolites", mm)
-plot("metabolites", cov, pat, n, "iML1515 metabolites (unique compounds): identifier types of those NOT matched", "fig9_xref_metabolites.png")
 
 summary = pd.DataFrame(summary)
 summary.to_csv(R / "xref_summary.csv", index=False)

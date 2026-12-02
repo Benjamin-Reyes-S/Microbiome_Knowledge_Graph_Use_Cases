@@ -16,7 +16,6 @@ import plotstyle as ps
 
 R = c.RESULTS
 mr = pd.read_csv(R / "match_reactions.csv").fillna("")
-mm = pd.read_csv(R / "match_metabolites.csv").fillna("")
 kr = pd.read_csv(R / "KG_taxon_reactions.csv", low_memory=False).fillna("")
 split = lambda s: [x for x in s.split(";") if x] if isinstance(s, str) else []
 UBIQ = {"KEGG:C00001", "KEGG:C00080"}                       # water, proton (not decisive for reaction identity)
@@ -45,7 +44,10 @@ by_set = {}
 for rid, s in kgc.items():
     if len(s) >= 2:
         by_set.setdefault(frozenset(s), []).append(rid)
-uid2k = {r.unique_id: set(split(r.kegg_compound)) for r in mm.itertuples()}
+model = c.load_model()                                  # participants rescue only: KEGG compound ids of the model's reaction participants
+uid2k = {}
+for x in model.metabolites:
+    uid2k.setdefault(c.uid(x.id), set()).update("KEGG:" + str(k).split("/")[-1] for k in c.xref_ns(x).get("kegg.compound", []))
 strong = set(kr.id[kr.strong_taxon.astype(bool)])
 
 

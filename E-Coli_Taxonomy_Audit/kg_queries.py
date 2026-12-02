@@ -1,23 +1,18 @@
-"""Every Cypher query used against the knowledge graph, in one place, in three sections:
-REACTIONS, GENES, METABOLITES.  Scripts import these strings and run them unchanged (read-only, see common.cypher).
+"""Every Cypher query used against the knowledge graph, in one place, in two sections: REACTIONS and GENES.
+Scripts import these strings and run them unchanged (read-only, see common.cypher).
 
 Taxon scope (defined in common.py): $taxa = strain + K-12 (STRICT: 511145, 83333), $taxa_sp = + species (562, WIDER).
 Every route returns n_support (strict scope) and n_support_species (wider scope); the strict count drives the match.
 Target model: E. coli K-12 MG1655 (iML1515).
 Pattern of each section:  *_NODES  -> every KG node of the type (+ matching ids/xrefs), one row per node
-                          route R*/G*/M*  -> nodes connected to the target taxon by that route (id [, n_support])
-Routes are never merged; strong = R1, R2, G1, G2, M1a, M1b, M3.
-Taxon edges: Protein -BELONGS_TO-> Taxon (main), Compound -FOUND_IN-> Taxon (new: ChEBI/KEGG compounds).  MetabolicModel / ModelGene
-(BIGG.MODEL, BIGG.GENE) are NOT used.
+                          route R*/G*  -> nodes connected to the target taxon by that route (id [, n_support])
+Routes are never merged; strong = R1, R2, G1, G2.
+Taxon edge: Protein -BELONGS_TO-> Taxon.  MetabolicModel / ModelGene (BIGG.MODEL, BIGG.GENE) are NOT used.
 
-Identifier namespaces in the KG (ids are prefixed; the ARRAY properties bigg_ids / metanetx_ids can hold several ids per node, and
-one model id can therefore match several KG nodes; the *_XREF queries explode the arrays into one row per node x id):
-  Reaction  KEGG:R#####  (equation, bigg_ids[], metanetx_ids[], CATALYZED_BY enzyme/KO, PARTICIPATES_IN pathway)
-            BIGG.R:<id>  (name, bigg_ids[], metanetx_ids[]; reactant/product edges only: no enzyme/KO, no pathway, no taxon route)
-  Compound  KEGG:C#####  (kegg_id, chebi_id (merged ChEBI), bigg_ids[], metanetx_ids[], formula)
-            CHEBI:<n>    (chebi_id, metanetx_ids[], bigg_ids[]; FOUND_IN taxon, IS_A to KEGG compounds). A KEGG compound with a ChEBI id is
-            ONE node (KEGG:C..., chebi_id property); no separate CHEBI: node exists for it, so there is no chebi_id join.
-            BIGG.M:<id>  (bigg_ids[]; only HAS_REACTANT/PRODUCT of BIGG.R reactions)
+Identifier namespaces of Reaction nodes in the KG (ids are prefixed; the ARRAY properties bigg_ids / metanetx_ids can hold several ids per
+node, and one model id can therefore match several KG nodes; the R_XREF_* queries explode the arrays into one row per node x id):
+  KEGG:R#####  (equation, bigg_ids[], metanetx_ids[], CATALYZED_BY enzyme/KO, PARTICIPATES_IN pathway)
+  BIGG.R:<id>  (name, bigg_ids[], metanetx_ids[]; reactant/product edges only: no enzyme/KO, no pathway, no taxon route)
 """
 
 # =====================================================================================================================
@@ -149,62 +144,4 @@ UNWIND $ids AS u
 MATCH (p:Protein {id:'UniProtKB:'+u})
 OPTIONAL MATCH (p)-[:BELONGS_TO]->(t:Taxon)
 RETURN u AS uniprot, p.id AS id, collect(DISTINCT t.id) AS taxa
-"""
-
-# =====================================================================================================================
-# SECTION 3: METABOLITES   (Compound: id, name, synonyms, formula, kegg_id, chebi_id, bigg_ids[], metanetx_ids[]; taxon evidence derived via reactions, or direct FOUND_IN)
-# =====================================================================================================================
-METABOLITES = {}
-
-# every Compound node
-METABOLITES["M_NODES"] = """
-MATCH (x:Compound)
-RETURN x.id AS id, split(x.id, ':')[0] AS source_db, x.name AS name, x.synonyms AS synonyms, x.formula AS formula,
-       x.kegg_id AS kegg_id, x.chebi_id AS chebi_id, x.bigg_ids AS bigg_ids, x.metanetx_ids AS metanetx_ids
-"""
-
-# cross-reference map, one row per (Compound node x id); chebi_id is a scalar, bigg_ids / metanetx_ids are arrays
-METABOLITES["M_XREF_CHEBI"] = """
-MATCH (x:Compound) WHERE x.chebi_id IS NOT NULL
-RETURN x.id AS id, 'chebi' AS namespace, x.chebi_id AS xref
-"""
-METABOLITES["M_XREF_BIGG"] = """
-MATCH (x:Compound) WHERE x.bigg_ids IS NOT NULL
-UNWIND x.bigg_ids AS v
-RETURN x.id AS id, 'bigg.metabolite' AS namespace, v AS xref
-"""
-METABOLITES["M_XREF_METANETX"] = """
-MATCH (x:Compound) WHERE x.metanetx_ids IS NOT NULL
-UNWIND x.metanetx_ids AS v
-RETURN x.id AS id, 'metanetx.chemical' AS namespace, v AS xref
-"""
-
-# M1a: compound in a reaction that is in the taxon via R1 (enzyme route)   n = distinct supporting reactions   [strong, derived]
-METABOLITES["M1a_via_R1"] = """
-MATCH (x:Compound)<-[:HAS_REACTANT|HAS_PRODUCT]-(r:Reaction)-[:CATALYZED_BY]->(:Enzyme)<-[:HAS_EC]-(p:Protein)-[:BELONGS_TO]->(t:Taxon) WHERE t.id IN $taxa_sp
-RETURN x.id AS id, count(DISTINCT CASE WHEN t.id IN $taxa THEN r END) AS n_support, count(DISTINCT r) AS n_support_species
-"""
-
-# M1b: compound in a reaction that is in the taxon via R2 (KO route)       [strong, derived]
-METABOLITES["M1b_via_R2"] = """
-MATCH (x:Compound)<-[:HAS_REACTANT|HAS_PRODUCT]-(r:Reaction)-[:CATALYZED_BY]->(:KeggOrthology)<-[:MEMBER_OF]-(p:Protein)-[:BELONGS_TO]->(t:Taxon) WHERE t.id IN $taxa_sp
-RETURN x.id AS id, count(DISTINCT CASE WHEN t.id IN $taxa THEN r END) AS n_support, count(DISTINCT r) AS n_support_species
-"""
-
-# M2: compound participates in a pathway linked to the taxon            [weak, supporting only]
-METABOLITES["M2_pathway"] = """
-MATCH (x:Compound)-[:PARTICIPATES_IN]->(pw:Pathway)<-[:HAS_PATHWAY]-(t:Taxon) WHERE t.id IN $taxa_sp
-RETURN x.id AS id, count(DISTINCT CASE WHEN t.id IN $taxa THEN pw END) AS n_support, count(DISTINCT pw) AS n_support_species
-"""
-
-# M3: compound -FOUND_IN-> taxon (direct taxon edge, new in this KG)   n = number of taxon edges   [strong, direct]
-METABOLITES["M3_found_in"] = """
-MATCH (x:Compound)-[:FOUND_IN]->(t:Taxon) WHERE t.id IN $taxa_sp
-RETURN x.id AS id, count(CASE WHEN t.id IN $taxa THEN 1 END) AS n_support, count(*) AS n_support_species
-"""
-
-# compounds in no reaction at all (no evidence possible through M1)
-METABOLITES["M_no_reaction"] = """
-MATCH (x:Compound) WHERE NOT (x)<-[:HAS_REACTANT|HAS_PRODUCT]-(:Reaction)
-RETURN x.id AS id
 """

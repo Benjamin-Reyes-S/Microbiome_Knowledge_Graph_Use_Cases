@@ -1,5 +1,5 @@
-"""Extract iML1515 (E. coli K-12 MG1655) into three tables: Model_{reactions,genes,metabolites}.csv (one row per entity, ids and xrefs only).
-Identifiers are written in KG format (KEGG:R#####, EC:x.x.x.x, KEGG:C#####, UniProtKB:<acc>, NCBIGene:<entrez>) so 03 can join directly.
+"""Extract iML1515 (E. coli K-12 MG1655) into two tables: Model_{reactions,genes}.csv (one row per entity, ids and xrefs only).
+Identifiers are written in KG format (KEGG:R#####, EC:x.x.x.x, UniProtKB:<acc>, NCBIGene:<entrez>) so 03 can join directly.
 iML1515 has no subsystem labels and BiGG ids (compartment suffix _c/_p/_e), so reaction classes come from ids and structure only."""
 import re
 import pandas as pd
@@ -47,7 +47,6 @@ for r in m.reactions:
         n_genes=len(r.genes), gpr=r.gene_reaction_rule,
         genes=j(g.id for g in r.genes), lower=r.lower_bound, upper=r.upper_bound,
         n_metabolites=len({c.uid(x.id) for x in r.metabolites}), uids=j(c.uid(x.id) for x in r.metabolites),
-        compounds=j("KEGG:" + k for x in r.metabolites for k in ann(x, "kegg.compound")),
         kegg_reaction=j("KEGG:" + tail(x) for x in ann(r, "kegg.reaction")),
         ec=j("EC:" + tail(x) for x in ann(r, "ec-code")),
         rhea=j(ann(r, "rhea")), bigg=j(ann(r, "bigg.reaction")), metanetx=j(ann(r, "metanetx.reaction")),
@@ -63,15 +62,7 @@ for g in m.genes:
                      n_reactions=len(g.reactions)))
 pd.DataFrame(rows).to_csv(c.RESULTS / "Model_genes.csv", index=False)
 
-rows = []
-for x in m.metabolites:
-    rows.append(dict(id=x.id, unique_id=c.uid(x.id), name=x.name, compartment=x.compartment, formula=x.formula,
-                     kegg_compound=j("KEGG:" + tail(k) for k in ann(x, "kegg.compound")),
-                     chebi=j(ann(x, "chebi")), bigg_metabolite=j(ann(x, "bigg.metabolite")),
-                     metanetx_chemical=j(ann(x, "metanetx.chemical")), hmdb=j(ann(x, "hmdb")), n_reactions=len(x.reactions)))
-pd.DataFrame(rows).to_csv(c.RESULTS / "Model_metabolites.csv", index=False)
-
-for n in ("reactions", "genes", "metabolites"):
+for n in ("reactions", "genes"):
     d = pd.read_csv(c.RESULTS / f"Model_{n}.csv")
     print(f"{n}: {len(d)} rows; non-empty per column:", {k: int(d[k].notna().sum()) for k in d.columns if k not in ("id", "name")})
 

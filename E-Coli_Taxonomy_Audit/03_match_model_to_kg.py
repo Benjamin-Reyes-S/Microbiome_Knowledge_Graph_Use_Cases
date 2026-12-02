@@ -1,18 +1,17 @@
-"""Match iML1515 genes, reactions and metabolites to the components of the KG that belong to the target taxon (E. coli K-12 MG1655:
+"""Match iML1515 genes and reactions to the components of the KG that belong to the target taxon (E. coli K-12 MG1655:
 strain + K-12 node, see common.py), then show what does NOT match and which reaction types those are.
 
-Match levels (same wording for all three entity types):
+Match levels (same wording for both entity types):
   matched_taxon      the entity maps to a KG node that has a STRONG route to the taxon (strict scope: strain + K-12)
   mapped_not_taxon   the entity maps to a KG node, but the KG has no strong taxon route for it
   unmappable         no identifier of the entity exists in the KG
 Strong routes: reactions R1/R2 (KEGG id) or EC of a taxon protein (exact id), genes G1 (UniProt Protein in the taxon) or G2 (Gene
-ENCODES such a Protein), metabolites M1a/M1b/M3. Column `species_only` marks entities not matched in the strict scope but matched when
+ENCODES such a Protein). Column `species_only` marks entities not matched in the strict scope but matched when
 the species node (E. coli, 562) is added (wider scope); they are NOT counted as matched.
 Identifiers used for the match (all exact; an id counts when ANY KG node carrying it has a strong taxon route):
   reactions    KEGG R id, EC, BiGG reaction id, MetaNetX reaction id   (BiGG / MetaNetX are ARRAYS in the KG: one model id can hit several
-                nodes, KEGG:R.. and/or BIGG.R:..; see KG_xref_reactions.csv; BIGG.R nodes have no taxon route of their own)
-  metabolites  KEGG C id, ChEBI id, BiGG metabolite id, MetaNetX chemical id   (union over the compartment copies of a unique compound)
-  `status_kegg_ec` / `status_kegg` keep the old KEGG(+EC)-only status, to show what the new identifiers add.
+               nodes, KEGG:R.. and/or BIGG.R:..; see KG_xref_reactions.csv; BIGG.R nodes have no taxon route of their own)
+  `status_kegg_ec` keeps the old KEGG(+EC)-only status, to show what the new identifiers add.
 Rescue attempts (weaker evidence) are in 04.
 """
 import pandas as pd
@@ -21,9 +20,9 @@ import kg_queries as q
 import plotstyle as ps
 
 R = c.RESULTS
-mr, mg, mm = (pd.read_csv(R / f"Model_{n}.csv").fillna("") for n in ("reactions", "genes", "metabolites"))
-kr, kg, km = (pd.read_csv(R / f"KG_taxon_{n}.csv", low_memory=False).fillna("") for n in ("reactions", "genes", "metabolites"))
-xr, xm = (pd.read_csv(R / f"KG_xref_{n}.csv").fillna("") for n in ("reactions", "metabolites"))
+mr, mg = (pd.read_csv(R / f"Model_{n}.csv").fillna("") for n in ("reactions", "genes"))
+kr, kg = (pd.read_csv(R / f"KG_taxon_{n}.csv", low_memory=False).fillna("") for n in ("reactions", "genes"))
+xr = pd.read_csv(R / "KG_xref_reactions.csv").fillna("")
 xmap = lambda x, ns: x[x.namespace == ns].groupby("xref").id.apply(list).to_dict()      # xref -> all KG nodes carrying it (1:n)
 hit = lambda ids, d: sorted({n for i in ids for n in d.get(i, [])})
 kp = pd.read_csv(R / "KG_taxon_proteins.csv")
@@ -51,34 +50,6 @@ mg.loc[mg.G2_taxon_gene | mg.G1_taxon_protein, "status"] = "matched_taxon"
 mg["species_only"] = (mg.status != "matched_taxon") & mg.species_hit
 mg.to_csv(R / "match_genes.csv", index=False)
 gene_ok = set(mg.id[mg.status == "matched_taxon"])
-
-# ---------------- metabolites (one row per unique compound; compartment copies collapsed, ids = union over the copies) ----------------
-kc = km.set_index("id")
-u = mm.drop_duplicates("unique_id").copy()
-NS = {"kegg": ("kegg_compound", None), "chebi": ("chebi", "chebi"), "bigg": ("bigg_metabolite", "bigg.metabolite"),
-      "mnx": ("metanetx_chemical", "metanetx.chemical")}
-for tag, (col, ns) in NS.items():
-    u[col] = u.unique_id.map(mm.groupby("unique_id")[col].agg(lambda s: ";".join(sorted({x for v in s for x in split(v)}))))
-    d = None if ns is None else xmap(xm, ns)
-    nodes = u[col].map(lambda s: [x for x in split(s) if x in kc.index] if d is None else hit(split(s), d))
-    u[f"{tag}_nodes"] = nodes.map(";".join)
-    u[f"{tag}_in_kg"] = nodes.map(bool)
-    u[f"{tag}_taxon"] = nodes.map(lambda l: any(bool(kc.strong_taxon.get(x, False)) for x in l))
-    u[f"{tag}_species"] = nodes.map(lambda l: any(bool(kc.strong_taxon_species.get(x, False)) for x in l))
-u["in_kg"] = u[[f"{t}_in_kg" for t in NS]].any(axis=1)
-u["M1_taxon"] = u[[f"{t}_taxon" for t in NS]].any(axis=1)
-u["species_hit"] = u[[f"{t}_species" for t in NS]].any(axis=1)
-u["M2_pathway"] = u[[f"{t}_nodes" for t in NS]].apply(lambda r: any(bool(kc.M2_pathway.get(x, False)) for v in r for x in split(v)), axis=1)
-u["has_kegg_id"] = u.kegg_compound != ""
-u["has_any_kg_id"] = u[[v[0] for v in NS.values()]].ne("").any(axis=1)
-u["status_kegg"] = "unmappable"
-u.loc[u.kegg_in_kg, "status_kegg"] = "mapped_not_taxon"
-u.loc[u.kegg_taxon, "status_kegg"] = "matched_taxon"
-u["status"] = "unmappable"
-u.loc[u.in_kg, "status"] = "mapped_not_taxon"
-u.loc[u.M1_taxon, "status"] = "matched_taxon"
-u["species_only"] = (u.status != "matched_taxon") & u.species_hit
-u.to_csv(R / "match_metabolites.csv", index=False)
 
 # ---------------- reactions ----------------
 kr_idx = kr.set_index("id")
@@ -116,7 +87,7 @@ mr.to_csv(R / "match_reactions.csv", index=False)
 
 # ---------------- summary ----------------
 summ = []
-for ent, d in (("genes", mg), ("reactions", mr), ("metabolites (unique)", u)):
+for ent, d in (("genes", mg), ("reactions", mr)):
     vc = d.status.value_counts()
     summ.append(dict(entity=ent, total=len(d), **{s: int(vc.get(s, 0)) for s in STATUS},
                      species_only=int(d.species_only.sum()),
@@ -126,17 +97,13 @@ summ.to_csv(R / "match_summary.csv", index=False)
 print(summ.to_string(index=False))
 gain = pd.DataFrame([
     dict(entity="reactions", ids="KEGG+EC only", matched_taxon=int((mr.status_kegg_ec == "matched_taxon").sum()), mapped=int((mr.status_kegg_ec != "unmappable").sum())),
-    dict(entity="reactions", ids="+ BiGG + MetaNetX", matched_taxon=int((mr.status == "matched_taxon").sum()), mapped=int((mr.status != "unmappable").sum())),
-    dict(entity="metabolites", ids="KEGG only", matched_taxon=int((u.status_kegg == "matched_taxon").sum()), mapped=int((u.status_kegg != "unmappable").sum())),
-    dict(entity="metabolites", ids="+ ChEBI + BiGG + MetaNetX", matched_taxon=int((u.status == "matched_taxon").sum()), mapped=int((u.status != "unmappable").sum()))])
+    dict(entity="reactions", ids="+ BiGG + MetaNetX", matched_taxon=int((mr.status == "matched_taxon").sum()), mapped=int((mr.status != "unmappable").sum()))])
 gain.to_csv(R / "match_id_gain.csv", index=False)
 print("\nwhat the new identifiers add:\n", gain.to_string(index=False))
 print("reactions: model ids hitting >1 KG node  BiGG", int(mr.bigg_nodes.str.contains(";").sum()), "| MetaNetX", int(mr.mnx_nodes.str.contains(";").sum()),
       "| mapped only to a BIGG.R node (no taxon route possible):", int((mr.bigg_in_kg & ~mr.kegg_in_kg & ~mr.ec_in_kg & ~mr.bigg_taxon & ~mr.mnx_taxon).sum()))
-print("metabolites in taxon per identifier:", {t: int(u[f"{t}_taxon"].sum()) for t in NS}, "| in KG:", {t: int(u[f"{t}_in_kg"].sum()) for t in NS})
 print("\ngenes: Gene node in KG", int(mg.in_kg_gene.sum()), "| taxon via Gene-ENCODES", int(mg.G2_taxon_gene.sum()),
       "| UniProt Protein in taxon", int(mg.G1_taxon_protein.sum()))
-print("metabolites: with KEGG id", int(u.has_kegg_id.sum()), "of", len(u), "| with any KG-usable id", int(u.has_any_kg_id.sum()), "| in KG (any id)", int(u.in_kg.sum()))
 print("reactions by route:", mr[mr.status == "matched_taxon"].route.value_counts().to_dict(), "| gene-supported among unmatched:",
       int(mr[mr.status != "matched_taxon"].gene_taxon.sum()))
 
