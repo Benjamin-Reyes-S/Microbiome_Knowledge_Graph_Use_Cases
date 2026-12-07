@@ -3,10 +3,10 @@ does NOT match and which reaction types / subsystems those are.
 
 Match levels (same wording for both entity types):
   matched_human      the entity maps to a KG node that has a STRONG human route
-  mapped_not_human   the entity maps to a KG node, but the KG has no strong human route for it
+  mapped_not_human   the entity maps to a KG node, but the KG has no human route (R1/R2/R3/R3b/R4/EC) for it
   unmappable         no identifier of the entity exists in the KG
-Strong routes: reactions R1/R2 (KEGG id) or human EC (exact id), genes G1 (UniProt Protein is human), G2 (Gene ENCODES human Protein), G3 (Gene BELONGS_TO human).
-Identifiers used for the match (all exact; an id counts when ANY KG node carrying it has a strong human route):
+Human routes counted: reactions R1, R2, R3, R3b, R4 (via the KEGG/BiGG/MetaNetX node) or human EC (exact id), genes G1 (UniProt Protein is human), G2 (Gene ENCODES human Protein), G3 (Gene BELONGS_TO human).
+Identifiers used for the match (all exact; an id counts when ANY KG node carrying it has ANY human query route):
   reactions    KEGG R id, EC, BiGG reaction id, MetaNetX reaction id   (BiGG / MetaNetX are ARRAYS in the KG: one model id can hit several
                 nodes, KEGG:R.. and/or BIGG.R:..; see KG_xref_reactions.csv; BIGG.R nodes have no human route of their own)
   `status_kegg_ec` keeps the old KEGG+EC-only status of the reactions, to show what the new identifiers add.
@@ -50,11 +50,11 @@ enz = pd.DataFrame(c.cypher(q.REACTIONS["E_NODES"]))
 ec_in_kg = set(enz.id)
 ec_human = {x["id"] for x in c.cypher(q.REACTIONS["E_human"], h=c.HUMAN)}
 mr["kegg_in_kg"] = mr.kegg_reaction.map(lambda s: any(x in kr_idx.index for x in split(s)))
-mr["kegg_human"] = mr.kegg_reaction.map(lambda s: any(bool(kr_idx.strong_human.get(x, False)) for x in split(s)))
+mr["kegg_human"] = mr.kegg_reaction.map(lambda s: any(bool(kr_idx.human_any.get(x, False)) for x in split(s)))
 mr["ec_in_kg"] = mr.ec.map(lambda s: any(x in ec_in_kg for x in split(s)))
 mr["ec_human"] = mr.ec.map(lambda s: any(x in ec_human for x in split(s)))
 mr["gene_human"] = mr.genes.map(lambda s: any(x in gene_ok for x in split(s)))      # supporting only, not an identity match
-strong_r = dict(zip(kr.id, kr.strong_human.astype(bool)))
+strong_r = dict(zip(kr.id, kr.human_any.astype(bool)))
 for tag, col, ns in (("bigg", "bigg", "bigg.reaction"), ("mnx", "metanetx", "metanetx.reaction")):
     d = xmap(xr, ns)
     nodes = mr[col].map(lambda s: hit(split(s), d))
@@ -69,6 +69,13 @@ mr.loc[mr.kegg_in_kg | mr.ec_in_kg | mr.bigg_in_kg | mr.mnx_in_kg, "status"] = "
 mr.loc[mr.kegg_human | mr.ec_human | mr.bigg_human | mr.mnx_human, "status"] = "matched_human"
 ROUTES = (("KEGG", "kegg_human"), ("EC", "ec_human"), ("BiGG", "bigg_human"), ("MetaNetX", "mnx_human"))
 mr["route"] = mr.apply(lambda r: "+".join(n for n, f in ROUTES if r[f]), axis=1)
+# which query routes support each reaction: union over every KG node reached by its ids (KEGG / BiGG / MetaNetX), plus the EC route
+QR = ["R1_enzyme_protein", "R2_ko_protein", "R3_module_pathway", "R3b_pathway_direct", "R4_ko_hsa_gene"]
+def query_routes(r):
+    nodes = set(split(r.kegg_reaction)) | set(split(r.bigg_nodes)) | set(split(r.mnx_nodes))
+    found = [x.split("_")[0] for x in QR if any(bool(kr_idx[x].get(n, False)) for n in nodes if n in kr_idx.index)]
+    return ";".join(found + (["E_human"] if r.ec_human else []))
+mr["query_routes"] = mr.apply(query_routes, axis=1)
 mr.to_csv(R / "match_reactions.csv", index=False)
 
 # ---------------- summary ----------------
@@ -129,3 +136,36 @@ fig, ax = plt.subplots(figsize=(8.5, 7))
 ps.stacked_h(ax, top.index.tolist(), top[STATUS].values, STATUS, totals=top.total.tolist(), labels=False)
 fig.suptitle("Subsystems with the most reactions NOT matched to human KG evidence (top 20)", x=0.01, ha="left", fontsize=12)
 ps.finish(fig, "fig3_unmatched_subsystems.png")
+
+# fig4: which query route mapped how many reactions (a reaction can be supported by several routes)
+ROUTE_NICE = {"R1": "R1  enzyme (EC) <- protein", "R2": "R2  ortholog (KO) <- protein", "E_human": "E_human  model EC has human protein",
+              "R3": "R3  module -> pathway", "R3b": "R3b  direct pathway", "R4": "R4  KO <- KEGG hsa gene"}
+STRONG = {"R1", "R2", "E_human"}
+mh = mr[mr.status == "matched_human"]
+rs = mh.query_routes.map(split)
+cnt = {k: int(rs.map(lambda l: k in l).sum()) for k in ROUTE_NICE}
+only = {k: int(rs.map(lambda l: l == [k]).sum()) for k in ROUTE_NICE}
+grp = rs.map(lambda l: "enzyme / ortholog routes (R1, R2, E_human)" if set(l) & STRONG and not set(l) - STRONG else
+             ("enzyme/ortholog + pathway/gene routes" if set(l) & STRONG else "pathway / gene routes only (R3, R3b, R4)")).value_counts()
+pd.DataFrame({"route": list(cnt), "reactions_supported": list(cnt.values()), "reactions_only_this_route": list(only.values())}).to_csv(R / "match_by_route.csv", index=False)
+print("\nmatched reactions by route:", cnt, "| only this route:", only, "|", grp.to_dict())
+fig, (a, b) = plt.subplots(1, 2, figsize=(12, 3.8), gridspec_kw={"width_ratios": [1.5, 1]})
+ks = sorted(cnt, key=cnt.get)
+a.barh(range(len(ks)), [cnt[k] for k in ks], color=["#2a78d6" if k in STRONG else "#7a5cc4" for k in ks], height=0.62)
+a.barh(range(len(ks)), [only[k] for k in ks], color="#eb6834", height=0.25, label="only this route")
+for i, k in enumerate(ks):
+    a.text(cnt[k], i, f" {cnt[k]:,}", va="center", fontsize=9, color=ps.INK)
+a.set_yticks(range(len(ks))); a.set_yticklabels([ROUTE_NICE[k] for k in ks])
+a.set_xlabel("matched reactions supported by the route (a reaction can have several)")
+a.set_title(f"A  reactions per route (n matched = {len(mh):,})", loc="left", fontsize=10.5)
+a.legend(frameon=False, fontsize=8.5, loc="upper left", bbox_to_anchor=(0, -0.2))
+g = grp.reindex(["enzyme / ortholog routes (R1, R2, E_human)", "enzyme/ortholog + pathway/gene routes", "pathway / gene routes only (R3, R3b, R4)"]).fillna(0)
+b.barh(range(3), g.values, color=["#2a78d6", "#1baf7a", "#7a5cc4"], height=0.62)
+for i, v in enumerate(g.values):
+    b.text(v, i, f" {int(v):,}", va="center", fontsize=9, color=ps.INK)
+b.set_yticks(range(3)); b.set_yticklabels(["enzyme / ortholog\nonly", "both kinds", "pathway / gene\nonly"])
+b.set_xlabel("matched reactions"); b.set_title("B  kind of evidence", loc="left", fontsize=10.5)
+for ax in (a, b):
+    ax.spines[["top", "right", "left"]].set_visible(False); ax.tick_params(axis="y", length=0)
+fig.suptitle("MitoCore reactions matched to human: which KG route mapped them", x=0.01, ha="left", fontsize=12)
+ps.finish(fig, "fig4_match_by_route.png")

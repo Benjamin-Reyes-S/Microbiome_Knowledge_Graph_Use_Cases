@@ -1,13 +1,13 @@
 component,group,namespace,n,group_size,pct,kg_usable
-reactions,matched to E. coli K-12,bigg.reaction,944,944,100.0,True
-reactions,matched to E. coli K-12,biocyc,669,944,70.9,False
-reactions,matched to E. coli K-12,ec-code,941,944,99.7,True
-reactions,matched to E. coli K-12,kegg.reaction,708,944,75.0,True
-reactions,matched to E. coli K-12,metanetx.reaction,944,944,100.0,True
-reactions,matched to E. coli K-12,reactome.reaction,172,944,18.2,False
-reactions,matched to E. coli K-12,rhea,689,944,73.0,False
-reactions,matched to E. coli K-12,sabiork,451,944,47.8,False
-reactions,matched to E. coli K-12,seed.reaction,771,944,81.7,False
+reactions,matched to E. coli K-12,bigg.reaction,973,973,100.0,True
+reactions,matched to E. coli K-12,biocyc,691,973,71.0,False
+reactions,matched to E. coli K-12,ec-code,967,973,99.4,True
+reactions,matched to E. coli K-12,kegg.reaction,736,973,75.6,True
+reactions,matched to E. coli K-12,metanetx.reaction,973,973,100.0,True
+reactions,matched to E. coli K-12,reactome.reaction,176,973,18.1,False
+reactions,matched to E. coli K-12,rhea,713,973,73.3,False
+reactions,matched to E. coli K-12,sabiork,466,973,47.9,False
+reactions,matched to E. coli K-12,seed.reaction,795,973,81.7,False
 reactions,unmatched: exchange / artificial,bigg.reaction,339,339,100.0,True
 reactions,unmatched: exchange / artificial,biocyc,94,339,27.7,False
 reactions,unmatched: exchange / artificial,ec-code,2,339,0.6,True
@@ -17,15 +17,15 @@ reactions,unmatched: exchange / artificial,reactome.reaction,36,339,10.6,False
 reactions,unmatched: exchange / artificial,rhea,101,339,29.8,False
 reactions,unmatched: exchange / artificial,sabiork,56,339,16.5,False
 reactions,unmatched: exchange / artificial,seed.reaction,258,339,76.1,False
-reactions,unmatched: metabolic / isolated,bigg.reaction,796,796,100.0,True
-reactions,unmatched: metabolic / isolated,biocyc,111,796,13.9,False
-reactions,unmatched: metabolic / isolated,ec-code,150,796,18.8,True
-reactions,unmatched: metabolic / isolated,kegg.reaction,38,796,4.8,True
-reactions,unmatched: metabolic / isolated,metanetx.reaction,710,796,89.2,True
-reactions,unmatched: metabolic / isolated,reactome.reaction,10,796,1.3,False
-reactions,unmatched: metabolic / isolated,rhea,168,796,21.1,False
-reactions,unmatched: metabolic / isolated,sabiork,40,796,5.0,False
-reactions,unmatched: metabolic / isolated,seed.reaction,353,796,44.3,False
+reactions,unmatched: metabolic / isolated,bigg.reaction,767,767,100.0,True
+reactions,unmatched: metabolic / isolated,biocyc,89,767,11.6,False
+reactions,unmatched: metabolic / isolated,ec-code,124,767,16.2,True
+reactions,unmatched: metabolic / isolated,kegg.reaction,10,767,1.3,True
+reactions,unmatched: metabolic / isolated,metanetx.reaction,681,767,88.8,True
+reactions,unmatched: metabolic / isolated,reactome.reaction,6,767,0.8,False
+reactions,unmatched: metabolic / isolated,rhea,144,767,18.8,False
+reactions,unmatched: metabolic / isolated,sabiork,25,767,3.3,False
+reactions,unmatched: metabolic / isolated,seed.reaction,329,767,42.9,False
 reactions,unmatched: transport,bigg.reaction,633,633,100.0,True
 reactions,unmatched: transport,biocyc,217,633,34.3,False
 reactions,unmatched: transport,ec-code,3,633,0.5,True

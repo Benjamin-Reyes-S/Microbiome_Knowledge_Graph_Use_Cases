@@ -19,12 +19,8 @@ MAR00035,"(1aalpha,2beta,3alpha,11calpha)... to xenobiotics conversion",Artifici
 MAR00036,(11R)-HPETE to arachidonate derivatives conversion,Artificial reactions,artificial,c;e;m;n;r;x,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR00037,16alpha-hydroxyestrone to steroids conversion,Artificial reactions,artificial,c;e;l;m;r;x,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR00038,10-Formyltetrahydrofolate Mitochondrial Transport via Diffusion,Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR00040,3- (4-Hydroxyphenyl-)Lactate Formation,Ubiquinone synthesis,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR00041,Hydroxylation of 3-Decaprenyl-4-Hydroxybenzoate (NADH),Ubiquinone synthesis,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR00044,3-Hydroxypropionate Dehydrogenase,Propanoate metabolism,metabolic,c,mapped_not_human,KEGG:R01608,EC:1.1.1.59,,False,False,False,True,Fungi,1,other_taxa_only
 MAR00045,3-Methyl-2-Oxobutanoate Mitochondrial Transport via Proton Symport,Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR00047,4-hydroxybenzoyl-CoA formation,Ubiquinone synthesis,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR00048,4-Hydroxybenzoate Formation,Ubiquinone synthesis,metabolic,m,mapped_not_human,KEGG:R01301,,,False,False,False,False,,0,no_evidence
 MAR00049,"4-Methylpentanal Transport, Endoplasmatic Reticulum",Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR00050,5-Formyltetrahydrofolate Transport via Anion Antiport,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000173638,False,False,True,False,,0,gene_supported_only
 MAR00053,5-Methyltetrahydrofolate Transport via Anion Antiport,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000173638,False,False,True,False,,0,gene_supported_only
@@ -55,7 +51,6 @@ MAR00128,Transport into the Mitochondria (Carnitine),Fatty acid oxidation,transp
 MAR00130,CO2 Nuclear Transport via Diffusion,Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR00132,Ubiquinone Biosynthesis Methyltransferase Coq5,Ubiquinone synthesis,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR00133,Ubiquinone Biosynthesis Monooxgenase Coq6,Ubiquinone synthesis,metabolic,m,mapped_not_human,,EC:1.14.15.-,ENSG00000119723,False,True,True,True,Bacteria;Land plants;Metazoa,8,rescued_human_proxy
-MAR00135,P-coumaroyl-CoA formation,Ubiquinone synthesis,metabolic,m,mapped_not_human,,EC:6.2.1.12,,False,False,False,True,Bacteria;Land plants;Microbial eukaryotes,95,other_taxa_only
 MAR00137,L-Carnitine Outward Transport (H+ Antiport),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000197208,False,False,True,False,,0,gene_supported_only
 MAR00138,Carnitine Transport Peroxisome to Mitochondria,Transport reactions,transport,m;x,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR00155,transport of butyrate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000113396;ENSG00000121769;ENSG00000130304;ENSG00000135218;ENSG00000145384;ENSG00000163586;ENSG00000164434;ENSG00000164687;ENSG00000167114;ENSG00000170231;ENSG00000170323;ENSG00000197416;ENSG00000205186,False,False,True,False,,0,gene_supported_only
@@ -366,7 +361,6 @@ MAR01032,fatty-acyl-CoA synthase (N-C18:0CoA),Fatty acid biosynthesis,metabolic,
 MAR01035,transport of GSH (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR01036,"fatty acyl-CoA synthase (N-C8:0CoA), lumped reaction",Fatty acid biosynthesis,metabolic,c,mapped_not_human,,EC:2.3.1.86,ENSG00000169710,False,False,True,True,Fungi,33,other_taxa_only
 MAR01040,12(S)-HETE oxidation,Arachidonic acid metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR01042,Hepoxilin B3 hydrolase,Arachidonic acid metabolism,metabolic,c,mapped_not_human,KEGG:R07037,,,False,False,False,False,,0,no_evidence
 MAR01046,"Transport of Iron (Fe2+), Mitochondrial",Transport reactions,transport,c;i;m,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01056,Blood Group Intracellular Transport,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01060,Blood Group Intracellular Transport,Transport reactions,transport,c;g,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -418,23 +412,14 @@ MAR01283,"transport of 10,11-dihydro-12-epi-LTB4 (cytosol to peroxisome)",Transp
 MAR01284,"transport of 10,11-dihydro-12-epi-LTB4 (cytosol to mitochondria)",Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01285,"10,11-dihydro-12-epi-LTB4 to 10,11-dihydro-LTB4 conversion",Leukotriene metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01286,transport of leukotriene E4 (cytosol to peroxisome),Transport reactions,transport,c;x,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR01287,leukotriene-E4 20-monooxygenase (leukotriene E4),Leukotriene metabolism,metabolic,x,mapped_not_human,KEGG:R04256,EC:1.14.13.34,,False,False,False,False,,0,no_evidence
 MAR01306,transport of prostaglandin G2 (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01309,transport of prostaglandin I2 (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR01310,prostaglandin I2 hydrolysis,Prostaglandin biosynthesis,metabolic,r,mapped_not_human,KEGG:R03521,,,False,False,False,False,,0,no_evidence
 MAR01311,transport of prostaglandin H2 (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR01315,thromboxane A2 hydrolysis,Prostaglandin biosynthesis,metabolic,r,mapped_not_human,KEGG:R03878,,,False,False,False,False,,0,no_evidence
 MAR01316,Transport of Thromboxane B2,Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR01317,NAD Dependent 11-Hydroxythromboxane B2 Dehydrogenase,Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R05060,,,False,False,False,False,,0,no_evidence
-MAR01318,prostaglandin I2 hydrolysis,Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R03521,,,False,False,False,False,,0,no_evidence
 MAR01319,6-oxo-prostaglandin E1 reduction,Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01320,6-oxo-prostaglandin F1alpha reduction,Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR01322,prostaglandin A2 to prostaglandin C2 conversion,Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R05056,EC:5.3.-.-,,False,True,False,False,,0,rescued_human_proxy
-MAR01323,prostaglandin-A1 Delta-isomerase (prostaglandin B2),Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R05057,EC:5.3.3.9,,False,False,False,False,,0,no_evidence
 MAR01324,prostaglandin B2 hydrolysis,Prostaglandin biosynthesis,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01331,transport of prostaglandin D2 (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR01332,prostaglandin D2 dehydration (prostaglandin J2),Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R02801,,,False,False,False,False,,0,no_evidence
-MAR01333,prostaglandin D2 dehydration (prostaglandin J2),Prostaglandin biosynthesis,metabolic,r,mapped_not_human,KEGG:R02801,,,False,False,False,False,,0,no_evidence
 MAR01334,"prostaglandin D2 dehydration (15-deoxy-delta-12,14-PGD2)",Prostaglandin biosynthesis,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01335,prostaglandin D2 dehydration (delta-12-prostaglandin J2),Prostaglandin biosynthesis,metabolic,r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01337,"13,14-dihydro-15-keto-PGD2 to 15-dehydro-prostaglandin D2 conversion",Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -448,8 +433,6 @@ MAR01363,"9,11,15-trihydroxyprosta-(5Z,13E)-dien-1-oate hydrolysis",Prostaglandi
 MAR01365,"12-peroxy-(5Z,8Z,10E,14Z)... to 11,15-cyclo-12,14-cycloperoxy... conversion",Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01366,"11,15-cyclo-12,14-cycloperoxy... to 11,15-cyclo-8,12,14-trihydroxy... conversion",Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01368,Bile Acid Intracellular Transport,Transport reactions,transport,c;x,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
-MAR01373,delta-12-prostaglandin J2 to prostaglandin J2 conversion,Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R05058,,,False,False,False,False,,0,no_evidence
-MAR01374,"15-deoxy-delta-12,14-PGJ2 hydrolysis",Prostaglandin biosynthesis,metabolic,c,mapped_not_human,KEGG:R07067,,,False,False,False,False,,0,no_evidence
 MAR01375,15-deoxy-prostaglandin J2 hydrolysis,Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01376,15-deoxy-prostaglandin J2 hydrolysis,Prostaglandin biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR01381,L-Glutamine Transport via Electroneutral Transporter,Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -557,7 +540,6 @@ MAR01705,Fatty Acid Retinol Efflux (9-Cis),Transport reactions,transport,c;e,map
 MAR01707,Ribose Transport in via Proton Symporter,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01712,Ser/Thr Transport (from Golgi to Lysosome),Transport reactions,transport,g;l,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01717,transport of chenodeoxycholoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR01724,4-Hydroxycinnamate Formation,Ubiquinone synthesis,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01725,transport of chenodeoxycholoyl-CoA (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR01732,Bile Acid Intracellular Transport,Transport reactions,transport,c;x,mapped_not_human,,EC:3.2.1.26,,True,False,False,True,Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,130,rescued_human_proxy
 MAR01734,Bile Acid Intracellular Transport,Transport reactions,transport,c;x,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
@@ -708,10 +690,8 @@ MAR02102,"17beta-estradiol-2,3-semiquinone to 17beta-estradiol-2,3-quinone conve
 MAR02103,"transport of 17beta-estradiol-2,3-quinone (cytosol to endoplasmic reticulum)",Transport reactions,transport,c;r,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR02104,"transport of 17beta-estradiol-2,3-quinone (cytosol to peroxisome)",Transport reactions,transport,c;x,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR02105,"transport of 17beta-estradiol-2,3-quinone (cytosol to mitochondria)",Transport reactions,transport,c;m,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR02114,provitamin D3 to vitamin D3 conversion,Vitamin D metabolism,metabolic,c,mapped_not_human,KEGG:R03311,,,False,False,False,False,,0,no_evidence
 MAR02116,transport of vitamin D3 (cytosol to mitochondria),Transport reactions,transport,c;i;m,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR02127,transport of calcitriol (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR02146,(S)-methylmalonyl-CoA hydrolase,"Valine, leucine, and isoleucine metabolism",metabolic,m,mapped_not_human,KEGG:R02764,EC:3.1.2.17,,False,False,False,False,,0,no_evidence
 MAR02216,Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2,Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000100075,False,False,True,False,,0,gene_supported_only
 MAR02220,Mitochondrial Carrier (Mc) Tcdb:2.A.29.7.2,Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000100075,False,False,True,False,,0,gene_supported_only
 MAR02221,ATP-Binding Cassette (ABC) Tcdb:3.A.1.204.5,Transport reactions,transport,e;r,mapped_not_human,,,ENSG00000138075;ENSG00000143921,False,False,True,False,,0,gene_supported_only
@@ -768,8 +748,6 @@ MAR02427,Utilized Transport,Transport reactions,transport,c;r,mapped_not_human,,
 MAR02429,Utilized Transport,Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR02431,Utilized Transport,Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR02432,Utilized Transport,Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR02437,linoleate:oxygen 9-oxidoreductase,Linoleate metabolism,metabolic,c,mapped_not_human,KEGG:R07057,,,False,False,False,False,,0,no_evidence
-MAR02439,linoleate:oxygen 11S-oxidoreductase,Linoleate metabolism,metabolic,c,mapped_not_human,KEGG:R05718,EC:1.13.11.45,,False,False,False,True,Bacteria;Fungi,7,other_taxa_only
 MAR02442,13(S)-HPODE hydrolysis,Linoleate metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR02443,13(S)-HPODE to 13-oxy-radical-octadecadienoate conversion,Linoleate metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR02444,"13-oxo-(9Z,11E)-tridecadienoate to 13-oxy-radical-octadecadienoate conversion",Linoleate metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -932,7 +910,6 @@ MAR03008,transport of propanoyl-CoA (cytosol to peroxisome),Transport reactions,
 MAR03011,transport of palmitoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000067829;ENSG00000067840;ENSG00000101986;ENSG00000184343;ENSG00000185825,False,False,True,False,,0,gene_supported_only
 MAR03013,transport of linoleoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000067829;ENSG00000067840;ENSG00000101986;ENSG00000130822;ENSG00000184343;ENSG00000185825,False,False,True,False,,0,gene_supported_only
 MAR03014,transport of arachidonyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000067829;ENSG00000067840;ENSG00000101986;ENSG00000130822;ENSG00000185825,False,False,True,False,,0,gene_supported_only
-MAR03016,prostaglandin E2 to prostaglandin A2 conversion,Eicosanoid metabolism,metabolic,m,mapped_not_human,KEGG:R02583,,,True,False,False,False,,0,rescued_human_proxy
 MAR03017,transport of (13Z)-eicosenoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,unmappable,,,ENSG00000067829;ENSG00000067840;ENSG00000101986;ENSG00000130822;ENSG00000185825,False,False,True,False,,0,gene_supported_only
 MAR03018,transport of tricosanoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000101986,False,False,True,False,,0,gene_supported_only
 MAR03019,transport of tetracosanoyl-CoA (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000101986,False,False,True,False,,0,gene_supported_only
@@ -965,8 +942,6 @@ MAR03397,9-heptadecenoyl-CoA oxidation,Beta oxidation of odd-chain fatty acids (
 MAR03401,"ELOVL fatty acid elongase (3-keto-eicosa-8,11,14,17-all-cis-tetraenoyl-CoA)",Fatty acid oxidation,metabolic,r,mapped_not_human,,EC:3.1.3.59,ENSG00000066322,True,False,True,False,,0,rescued_human_proxy
 MAR03437,"(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl-CoA reduction",Fatty acid oxidation,metabolic,c,unmappable,,,,True,False,False,False,,0,rescued_human_proxy
 MAR03473,transport of ADP and AMP (cytosol to peroxisome),Transport reactions,transport,c;x,unmappable,,,ENSG00000100372,False,False,True,False,,0,gene_supported_only
-MAR03476,Formyl-CoA hydrolase,Acyl-CoA hydrolysis,metabolic,x,mapped_not_human,KEGG:R00521,,,False,False,False,False,,0,no_evidence
-MAR03477,Formyl-CoA hydrolase,Acyl-CoA hydrolysis,metabolic,c,mapped_not_human,KEGG:R00521,,,False,False,False,False,,0,no_evidence
 MAR03478,transport of (3R)-phytanic acid (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR03481,ATP binding cassette subfamily D ((3R)-phytanoyl-CoA),Transport reactions,transport,c;x,unmappable,,,ENSG00000117528,False,False,True,False,,0,gene_supported_only
 MAR03486,2-hydroxyacyl-CoA lyase ((3R)-2-hydroxyphytanoyl-CoA),Beta oxidation of phytanic acid (peroxisomal),metabolic,x,mapped_not_human,,EC:4.1.-.-,ENSG00000131373,False,True,True,True,Archaea;Bacteria,7,rescued_human_proxy
@@ -984,19 +959,12 @@ MAR03762,transport of 2-methyl-3-oxopropanoate (cytosol to mitochondria),Transpo
 MAR03774,"5beta-cholestane... to 3alpha,7alpha,12alpha... conversion",Bile acid biosynthesis,metabolic,c,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR03789,transport of methylmalonate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR03818,transport of L-glutamate 5-semialdehyde (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR03819,1-pyrroline-5-carboxylate hydration (spontaneous),Arginine and proline metabolism,metabolic,c,mapped_not_human,KEGG:R03314,,,False,False,False,False,,0,no_evidence
-MAR03820,1-pyrroline-5-carboxylate hydration (spontaneous),Arginine and proline metabolism,metabolic,m,mapped_not_human,KEGG:R03314,,,False,False,False,False,,0,no_evidence
 MAR03825,transport of aspartate and glutamate (cytosol to mitochondria),Transport reactions,transport,c;i;m,mapped_not_human,,,ENSG00000004864;ENSG00000115840,False,False,True,False,,0,gene_supported_only
-MAR03834,FMN reductase (NADPH) (prostaglandin J2),Eicosanoid metabolism,metabolic,m,mapped_not_human,,EC:1.5.1.38;EC:1.5.1.39;EC:1.5.1.41,,False,False,False,True,Bacteria;Fungi;Microbial eukaryotes,30,other_taxa_only
-MAR03836,prostaglandin J2 to delta-12-prostaglandin J2 conversion,Eicosanoid metabolism,metabolic,r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR03848,transport of glycine (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR03850,transport of sarcosine (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
-MAR03851,3-sulfinylpyruvic acid hydrolysis,Sulfur metabolism,metabolic,c,mapped_not_human,KEGG:R04861,,,False,False,False,False,,0,no_evidence
 MAR03858,transport of D-lactate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000100156;ENSG00000108932;ENSG00000118596;ENSG00000141526;ENSG00000155380;ENSG00000168679;ENSG00000170190,False,False,True,False,,0,gene_supported_only
-MAR03860,L-2-amino-3-oxobutanoic acid decarboxylation,"Glycine, serine and threonine metabolism",metabolic,m,mapped_not_human,KEGG:R03758,,,False,False,False,False,,0,no_evidence
 MAR03863,transport of 3-sulfinoalanine and aspartate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000004864;ENSG00000115840,False,False,True,False,,0,gene_supported_only
 MAR03864,transport of 3-sulfinoalanine and glutamate (cytosol to mitochondria),Transport reactions,transport,c;i;m,unmappable,,,ENSG00000004864;ENSG00000115840,False,False,True,False,,0,gene_supported_only
-MAR03866,3-sulfinylpyruvic acid hydrolysis,Sulfur metabolism,metabolic,m,mapped_not_human,KEGG:R04861,,,False,False,False,False,,0,no_evidence
 MAR03867,transport of formaldehyde (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR03878,"arachidonate to 9-peroxy-(5Z,7E,11Z,14Z)-eicosatetraenoate conversion",Eicosanoid metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR03880,"arachidonate to 12-peroxy-(5Z,8Z,10E,14Z)-eicosatetraenoate conversion",Eicosanoid metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -1005,7 +973,6 @@ MAR03884,"arachidonate to 11-peroxy-(5Z,8Z,12E,14Z)-eicosatetraenoate conversion
 MAR03911,hypotaurine:NAD+ oxidoreductase,Bile acid biosynthesis,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR03916,transport of 5-methyl-THF (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000110195;ENSG00000110203,False,False,True,False,,0,gene_supported_only
 MAR03921,transport of L-cystathionine (cytosol to mitochondria),Transport reactions,transport,c;m,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR03935,S-(hydroxymethyl)glutathione formaldehyde-lyase (glutathione-forming),Tyrosine metabolism,metabolic,c,mapped_not_human,KEGG:R06982,EC:4.4.1.22,,False,False,False,True,Bacteria;Fungi;Other,30,other_taxa_only
 MAR03946,transport of H2O2 (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000103375,False,False,True,False,,0,gene_supported_only
 MAR03947,transport of H2O2 (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR03948,transport of isopentenyl-pPP (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,True,False,True,False,,0,rescued_human_proxy
@@ -1051,10 +1018,8 @@ MAR04164,Exchange of lithocholate,Exchange/demand reactions,exchange_demand,e,ma
 MAR04173,Exchange of ursodeoxycholate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04178,Exchange of sulfoglycolithocholate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04181,Exchange of sulfotaurolithocholate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04184,sulfite:ferricytochrome-c oxidoreductase,Transport reactions,transport,c;m,mapped_not_human,KEGG:R00528,EC:1.8.2.1,ENSG00000139531,False,False,True,True,Bacteria;Metazoa,4,other_taxa_only
 MAR04188,H+ reduction,Sulfur metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04195,Exchange of reverse triiodthyronine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04202,methanol:NAD+ oxidoreductase,Miscellaneous,metabolic,c,mapped_not_human,KEGG:R00605,EC:1.1.1.244,ENSG00000147576;ENSG00000172955;ENSG00000187758;ENSG00000196344;ENSG00000196616;ENSG00000197894;ENSG00000198099;ENSG00000248144,False,False,True,True,Bacteria,10,other_taxa_only
 MAR04203,Exchange of prostaglandin A1,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04213,Exchange of prostaglandin A2,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04215,Exchange of prostaglandin B1,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1064,9 +1029,7 @@ MAR04223,Exchange of prostaglandin C2,Exchange/demand reactions,exchange_demand,
 MAR04226,Exchange of prostaglandin D1,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04229,Exchange of prostaglandin D3,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04230,Exchange of prostaglandin E3,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04232,2-aminomuconate semialdehyde to picolinic acid conversion,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R11022,,,False,False,False,False,,0,no_evidence
 MAR04234,Exchange of prostaglandin F1alpha,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04235,2-aminomuconate reduction,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R01938,EC:1.5.1.-,,False,True,False,True,Bacteria;Fungi;Land plants;Metazoa,27,rescued_human_proxy
 MAR04236,Exchange of prostaglandin F2beta,Exchange/demand reactions,exchange_demand,e,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04237,transport of 2-oxoadipate and AKG (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000183032,True,False,True,False,,0,rescued_human_proxy
 MAR04238,Exchange of prostaglandin G2,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1074,10 +1037,8 @@ MAR04240,Exchange of malonyl-CoA,Exchange/demand reactions,exchange_demand,e,map
 MAR04247,Exchange of eicosanoyl-CoA,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04248,oxo-xanthurenate to xanthurenate conversion,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04249,transport of xanthurenate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04250,2-amino-3-carboxymuconate semialdehyde to quinolinate conversion,Tryptophan metabolism,metabolic,c,mapped_not_human,KEGG:R04293,,,False,False,False,False,,0,no_evidence
 MAR04256,Exchange of CoA,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04258,Exchange of 3-oxodocosanoyl-CoA,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04259,nicotinamide-D-ribonucleotide amidohydrolase,Nicotinate and nicotinamide metabolism,metabolic,c,mapped_not_human,KEGG:R02322,EC:3.5.1.42,,False,False,False,True,Archaea;Bacteria,10,other_taxa_only
 MAR04266,transport of nicotinamide D-ribonucleotide (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04272,Exchange of spermine monoaldehyde,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04273,Exchange of spermidine monoaldehyde 2,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1085,7 +1046,6 @@ MAR04274,transport of deamido-NAD (cytosol to nucleus),Transport reactions,trans
 MAR04275,transport of nicotinate ribonucleotide (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04277,transport of NH3 (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04286,Exchange of spermidine dialdehyde,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04287,succinate-semialdehyde:NADP+ oxidoreductase,"Alanine, aspartate and glutamate metabolism",metabolic,m,mapped_not_human,KEGG:R00714,EC:1.2.1.16,,False,False,False,True,Archaea;Bacteria;Fungi,15,other_taxa_only
 MAR04289,Exchange of hypothiocyanite,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04292,Exchange of spermidine monoaldehyde 1,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04293,Exchange of maltopentaose,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1106,12 +1066,10 @@ MAR04334,Exchange of Cyanate,Exchange/demand reactions,exchange_demand,e,mapped_
 MAR04337,"Exchange of 2,3-cyclic-UMP",Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04339,Exchange of 3-UMP,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04341,Exchange of kinetensin,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04344,"5,6-dihydrouracil:NAD+ oxidoreductase",Nucleotide metabolism,metabolic,c,mapped_not_human,KEGG:R00977,EC:1.3.1.1,,False,False,False,True,Bacteria,7,other_taxa_only
 MAR04349,Exchange of kinetensin 1-7,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04353,Exchange of kinetensin 1-8,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04357,Exchange of neuromedin N,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04359,Exchange of neuromedin N(1-4),Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04360,2-Oxopropanal:NADP+ oxidoreductase,Glycolysis / Gluconeogenesis,metabolic,c,mapped_not_human,KEGG:R00205,EC:1.2.1.49,,False,False,False,False,,0,no_evidence
 MAR04361,Exchange of kinetensin 1-3,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04362,Exchange of kinetensin 4-8,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04364,Exchange of N-acetyl-seryl-aspartyl-lysyl-proline,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1129,7 +1087,6 @@ MAR04392,Exchange of alloxan,Exchange/demand reactions,exchange_demand,e,mapped_
 MAR04393,transport of DHAP (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR04395,Exchange of CDP-ethanolamine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04397,"Exchange of 1,2-Diacyl-Sn-Glycerol (Didodecanoyl, N-C12:0)",Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04403,L-fucose aldose-ketose-isomerase,Fructose and mannose metabolism,metabolic,c,mapped_not_human,KEGG:R03163,EC:5.3.1.25,,False,False,False,True,Bacteria,65,other_taxa_only
 MAR04405,Exchange of alpha-CEHC-glucuronide,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04407,Exchange of 3-carboxy-alpha-chromanol,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04409,Exchange of hepoxilin A3,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1141,16 +1098,10 @@ MAR04435,transport of histamine (cytosol to extracellular),Transport reactions,t
 MAR04436,transport of GSH and histamine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000084453;ENSG00000111700,False,False,True,False,,0,gene_supported_only
 MAR04438,transport of 2-methylcrotonoyl-CoA into cytosol,Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
 MAR04439,transport of (R)-3-hydroxybutanoyl-CoA into cytosol,Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
-MAR04441,Activation of adipic acid for Formation of Adipoyl Carnitine,Fatty acid oxidation,metabolic,c,mapped_not_human,KEGG:R06944,,,False,False,False,False,,0,no_evidence
 MAR04443,Transport into Cytosol (Diffusion),Fatty acid oxidation,transport,c;x,mapped_not_human,,,ENSG00000176894,True,False,True,False,,0,rescued_human_proxy
-MAR04451,ATP:guanosine 5'-phosphotransferase,Purine metabolism,metabolic,m,mapped_not_human,KEGG:R01228,EC:2.7.1.73,,False,False,False,True,Archaea;Bacteria,6,other_taxa_only
-MAR04464,Acetoacetate carboxy-lyase (acetone-forming),Propanoate metabolism,metabolic,m,mapped_not_human,KEGG:R01366,,,False,False,False,False,,0,no_evidence
 MAR04468,transport of serine (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR04469,transport of hydroxypyruvate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR04479,Transport of Sebacoyl Carnitine into Cytosol,Fatty acid oxidation,transport,c;x,mapped_not_human,,,ENSG00000178537,False,False,True,False,,0,gene_supported_only
-MAR04497,3-hydroxypropanoate:NAD+ oxidoreductase,Propanoate metabolism,metabolic,m,mapped_not_human,KEGG:R01608,EC:1.1.1.59,,False,False,False,True,Fungi,1,other_taxa_only
-MAR04498,[Acyl-carrier-protein] 4'-pantetheine-phosphohydrolase,Pantothenate and CoA metabolism,metabolic,c,mapped_not_human,KEGG:R01623,EC:3.1.4.14,,False,False,False,True,Bacteria,51,other_taxa_only
-MAR04499,[Acyl-carrier-protein] 4'-pantetheine-phosphohydrolase,Pantothenate and CoA metabolism,metabolic,m,mapped_not_human,KEGG:R01623,EC:3.1.4.14,,False,False,False,True,Bacteria,51,other_taxa_only
 MAR04511,Activation of dodecanedioic acid,Fatty acid oxidation,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04515,Transport of dodecanedioic acid by Diffusion,Fatty acid oxidation,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR04535,transport of CMP-N-acetylneuraminate (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1161,9 +1112,7 @@ MAR04553,cyclic-3-hydroxymelatonin hydrolysis,Serotonin and melatonin biosynthes
 MAR04554,Pictet-Spengler condensation of serotonin with formaldehyde,Serotonin and melatonin biosynthesis,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04566,transport of 3-hydroxytetradecenoyl-CoA from mitochondria into cytosol,Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
 MAR04578,"diazepam binding inhibitor, acyl-CoA binding protein",Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
-MAR04591,xylitol:NAD oxidoreductase,Pentose and glucuronate interconversions,metabolic,c,mapped_not_human,KEGG:R05831,EC:1.1.1.15,,False,False,False,True,Bacteria;Fungi,2,other_taxa_only
 MAR04616,"diazepam binding inhibitor, acyl-CoA binding protein",Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
-MAR04627,S-Adenosyl-L-methionine:ethanolamine-phosphate N-methyltransferase,Glycerophospholipid metabolism,metabolic,c,mapped_not_human,KEGG:R02037,EC:2.1.1.103,ENSG00000135929,False,False,True,True,Land plants;Metazoa;Microbial eukaryotes,28,other_taxa_only
 MAR04645,Transport of Acetylcarnitine from Peroxisomes to Cytosol,Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000178537,True,False,True,False,,0,rescued_human_proxy
 MAR04647,transport of xanthine (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR04661,Transport of Succinyl Carnitine into Cytosol,Fatty acid oxidation,transport,c;x,mapped_not_human,,,ENSG00000178537,False,False,True,False,,0,gene_supported_only
@@ -1173,12 +1122,9 @@ MAR04678,Esterification of Butyrylcoa to Butyrylcarnitine for Transport,Transpor
 MAR04684,transport of phenylacetaldehyde (cytosol to mitochondria),Transport reactions,transport,c;i;m,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04691,transport of 4-aminobutyrate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000010379;ENSG00000111181;ENSG00000132164;ENSG00000157103,False,False,True,False,,0,gene_supported_only
 MAR04692,transport of 4-aminobutyrate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR04703,Gentisate aldehyde:NAD+ oxidoreductase,Tyrosine metabolism,metabolic,c,mapped_not_human,KEGG:R02655,EC:1.2.1.29,ENSG00000138356,False,False,True,True,Fungi,1,other_taxa_only
-MAR04716,N-((R)-Pantothenoyl)-L-cysteine carboxy-lyase,Pantothenate and CoA metabolism,metabolic,c,mapped_not_human,KEGG:R02972,EC:4.1.1.30,,False,False,False,False,,0,no_evidence
 MAR04720,transport of pantetheine (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04721,transport of pantothenate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000138074,False,False,True,False,,0,gene_supported_only
 MAR04722,Esterification of Of Hexanoylcoa for Transport into Cytosol,Transport reactions,transport,x,mapped_not_human,,,ENSG00000005469,True,False,True,False,,0,rescued_human_proxy
-MAR04723,(R)-4'-phosphopantothenate:L-cysteine ligase,Pantothenate and CoA metabolism,metabolic,c,mapped_not_human,KEGG:R04231,EC:6.3.2.5,ENSG00000127125,False,False,True,True,Archaea;Bacteria;Fungi;Land plants,21,other_taxa_only
 MAR04726,Transport of Hexanoylcarnitine into Cytosol,Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000178537,False,False,True,False,,0,gene_supported_only
 MAR04728,Transport of Adipoyl Carnitine into Cytosol,Fatty acid oxidation,transport,c;x,mapped_not_human,,,ENSG00000178537,False,False,True,False,,0,gene_supported_only
 MAR04729,transport of N-pantothenoylcysteine (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1192,7 +1138,6 @@ MAR04767,bilirubin-glucuronoside:bilirubin-glucuronoside D-glucuronosyltransfera
 MAR04768,uroporphyrin III to uroporphyrinogen III conversion,Porphyrin metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04769,uroporphyrin I to uroporphyrinogen III conversion,Porphyrin metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04770,coproporphyrin III to coproporphyrinogen III conversion,Porphyrin metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR04771,uroporphyrinogen I hydrolysis,Porphyrin metabolism,metabolic,c,mapped_not_human,KEGG:R03166,,,False,False,False,False,,0,no_evidence
 MAR04773,coproporphyrin I to coproporphyrinogen I conversion,Porphyrin metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR04782,Transport of Dimethylnonanoylcarnitine from Peroxisomes to Cytosol,Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000178537,True,False,True,False,,0,rescued_human_proxy
 MAR04783,Transport of Decanoate (N-C10:0) into the E.R. by Diffusion,Fatty acid oxidation,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -1217,8 +1162,6 @@ MAR04828,Exchange of 3-Hydroxy-Tetradecanoyl Carnitine,Exchange/demand reactions
 MAR04829,Exchange of 3-Hydroxy Tetradecenoyl-7-Carnitine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04830,"Exchange of 3-Hydroxy Trans7,10-Hexadecadienoyl Carnitine",Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04831,Lactose:(acceptor) 3-oxidoreductase,Galactose metabolism,metabolic,e,mapped_not_human,KEGG:R01680,EC:1.1.99.13,,False,False,False,True,Bacteria,1,other_taxa_only
-MAR04838,S-Adenosyl-L-methionine:methylethanolamine phosphate N-methyltransferase,Glycerophospholipid metabolism,metabolic,c,mapped_not_human,KEGG:R06868,EC:2.1.1.103,,False,False,False,True,Land plants;Metazoa;Microbial eukaryotes,28,other_taxa_only
-MAR04839,S-Adenosyl-L-methionine:phosphodimethylethanolamine N-methyltransferase,Glycerophospholipid metabolism,metabolic,c,mapped_not_human,KEGG:R06869,EC:2.1.1.103,,False,False,False,True,Land plants;Metazoa;Microbial eukaryotes,28,other_taxa_only
 MAR04845,transport of adenosine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000137860;ENSG00000156222;ENSG00000197506,False,False,True,False,,0,gene_supported_only
 MAR04846,transport of AMP and ATP (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR04847,transport of adenine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000174669,False,False,True,False,,0,gene_supported_only
@@ -1665,7 +1608,6 @@ MAR05377,"Fatty Acid Beta Oxidation (C22:1->C20:1), Peroxisomal",Fatty acid oxid
 MAR05378,"Fatty Acid Beta Oxidation (C22:5->C20:4), Mitochondrial",Fatty acid oxidation,metabolic,m,mapped_not_human,,,ENSG00000084754;ENSG00000138029,False,False,True,False,,0,gene_supported_only
 MAR05379,"Fatty Acid Beta Oxidation (C22:5->C20:4), Peroxisomal",Fatty acid oxidation,metabolic,x,mapped_not_human,,,ENSG00000060971;ENSG00000113790;ENSG00000133835,False,False,True,False,,0,gene_supported_only
 MAR05380,"Fatty Acid Beta Oxidation (C22:5->C22:6), Mitochondrial",Fatty acid oxidation,metabolic,m,mapped_not_human,,EC:1.3.8.-,ENSG00000072778,True,True,True,True,Bacteria;Metazoa;Microbial eukaryotes,15,rescued_human_proxy
-MAR05394,Guanosine aminohydrolase,Nucleotide metabolism,metabolic,c,mapped_not_human,KEGG:R02145,EC:3.5.4.15,,False,False,False,True,Land plants,1,other_taxa_only
 MAR05402,"Isomerization (C22:5), Peroxisomal",Fatty acid oxidation,metabolic,x,mapped_not_human,,,ENSG00000113790;ENSG00000198721,True,False,True,False,,0,rescued_human_proxy
 MAR05403,"Fatty Acid Beta Oxidation (C22:6->C20:5), Mitochondrial",Fatty acid oxidation,metabolic,m,mapped_not_human,,,ENSG00000072778;ENSG00000084754;ENSG00000138029,False,False,True,False,,0,gene_supported_only
 MAR05408,"Fatty Acid Beta Oxidation (C22:6->C22:7), Mitochondrial",Fatty acid oxidation,metabolic,m,mapped_not_human,,EC:1.3.8.-,ENSG00000072778,False,True,True,True,Bacteria;Metazoa;Microbial eukaryotes,15,rescued_human_proxy
@@ -2617,7 +2559,6 @@ MAR06501,8alpha-hydroxytocopherone to alpha-tocopheryl quinone conversion,Vitami
 MAR06502,Transport of Hexadecanedioyl Coa,Fatty acid oxidation,transport,r;x,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
 MAR06503,Transport of 3-Hydroxyisovalerylcoa from Mitochondria into the Cytosol,Fatty acid oxidation,transport,c;m,mapped_not_human,,,ENSG00000155368,False,False,True,False,,0,gene_supported_only
 MAR06505,transport of riboflavin (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR06510,FADH2:NAD+ oxidoreductase,Riboflavin metabolism,metabolic,c,mapped_not_human,KEGG:R09748,EC:1.5.1.38,,False,False,False,True,Bacteria;Fungi;Microbial eukaryotes,15,other_taxa_only
 MAR06512,transport of FAD (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000039123;ENSG00000054148;ENSG00000087053;ENSG00000162407,False,False,True,False,,0,gene_supported_only
 MAR06513,transport of FAD and FADH2 (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR06514,transport of thiocyanate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -2650,9 +2591,7 @@ MAR06605,urate radical hydrolysis,Purine metabolism,metabolic,c,unmappable,,,,Fa
 MAR06606,ascorbate to monodehydroascorbate conversion,Purine metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR06607,urate radical hydrolysis,Purine metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06608,hydroxide to hydroxyl radical conversion,ROS detoxification,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR06609,(S)-allantoin amidohydrolase,Purine metabolism,metabolic,c,mapped_not_human,KEGG:R02425,EC:3.5.2.5,,False,False,False,True,Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,57,other_taxa_only
 MAR06610,5-hydroxyisourate decarboxylation,Purine metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR06611,urate:oxygen oxidoreductase,Purine metabolism,metabolic,c,mapped_not_human,KEGG:R02106,EC:1.7.3.3,,False,False,False,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,41,other_taxa_only
 MAR06617,transport of thioredoxin (cytosol to nucleus),Transport reactions,transport,c;n,unmappable,,,,True,False,False,False,,0,rescued_human_proxy
 MAR06618,transport of thioredoxin (cytosol to mitochondria),Transport reactions,transport,c;i;m,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06619,transport of oxidized thioredoxin (cytosol to nucleus),Transport reactions,transport,c;n,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -2662,7 +2601,6 @@ MAR06629,transport of retinol (cytosol to endoplasmic reticulum),Transport react
 MAR06643,retinol binding protein (retinol),Retinol metabolism,metabolic,c,mapped_not_human,,,ENSG00000114113;ENSG00000114115,False,False,True,False,,0,gene_supported_only
 MAR06645,retinol binding protein (retinol),Retinol metabolism,metabolic,c,mapped_not_human,,,ENSG00000114113;ENSG00000114115,False,False,True,False,,0,gene_supported_only
 MAR06650,retinol binding protein (retinal),Retinol metabolism,metabolic,r,mapped_not_human,,,ENSG00000114113;ENSG00000114115,False,False,True,False,,0,gene_supported_only
-MAR06651,all-trans-Retinal 11-cis-trans-isomerase,Retinol metabolism,metabolic,c,mapped_not_human,KEGG:R02126,,ENSG00000114113;ENSG00000114115,False,False,True,False,,0,gene_supported_only
 MAR06659,9-cis-retinoate to retinoate conversion,Retinol metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR06660,9-cis-retinoate to retinoate conversion,Retinol metabolism,metabolic,r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR06661,13-cis-retinoate to retinoate conversion,Retinol metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -2699,11 +2637,6 @@ MAR06773,Transport of W-Hydroxypalmitic Acid by Diffusion,Fatty acid oxidation,t
 MAR06775,Transport of Pristanoylcoa from Cytosol to Peroxisomes,Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000117528,False,False,True,False,,0,gene_supported_only
 MAR06779,Transport of Phytanoylcoa from Cytosol to Peroxisomes,Transport reactions,transport,c;x,unmappable,,,ENSG00000117528,False,False,True,False,,0,gene_supported_only
 MAR06781,transport of 4-hydroxyphenylpyruvate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR06782,aromatic 2-oxoacid reductase (4-hydroxyphenylpyruvate),"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,,EC:1.1.1.110;EC:1.1.1.237,,False,False,False,True,Bacteria;Fungi;Land plants,14,other_taxa_only
-MAR06783,3-(4-hydroxyphenyl)lactate hydro-lyase (4-coumarate-forming),"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R08766,,,False,False,False,False,,0,no_evidence
-MAR06784,4-Coumarate:CoA ligase (AMP-forming),"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R01616,EC:6.2.1.12,,False,False,False,True,Bacteria;Land plants;Microbial eukaryotes,95,other_taxa_only
-MAR06785,4-coumaroyl-CoA oxidation,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R08767,,,False,False,False,False,,0,no_evidence
-MAR06786,4-Hydroxybenzoyl-CoA hydrolase,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R01301,EC:3.1.2.23,,False,False,False,True,Bacteria,4,other_taxa_only
 MAR06792,4-hydroxy-3-nitrophenylacetate to 4-hydroxyphenylacetate conversion,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR06797,transport of triiodothyronine (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06804,Activation of Sebacic Acidd,Fatty acid oxidation,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -2732,9 +2665,6 @@ MAR06870,Release of Biotin Across the Basolatral Membrane,Transport reactions,tr
 MAR06871,Transport of L-Carnosine by the Apical Pept1 Amino Acid Transporters,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000088386,False,False,True,False,,0,gene_supported_only
 MAR06872,Transport of L-Carnosine by Hpt3 Or Hpt4 Peptide Transporter,Transport reactions,transport,c;l,mapped_not_human,,,ENSG00000110446;ENSG00000139370,False,False,True,False,,0,gene_supported_only
 MAR06873,Release of B12 by SIMPle Diffusion,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR06875,"2-carboxy-2,3-dihydro-5,6-dihydroxyindole to L-dopaquinone conversion","Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R02962,,,False,False,False,False,,0,no_evidence
-MAR06876,"2-carboxy-2,3-dihydro-5,6-dihydroxyindole to L-dopa conversion","Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R03672,,,False,False,False,False,,0,no_evidence
-MAR06877,cysteine and L-dopaquinone to 5-S-cysteinyldopa conversion,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R08848,,,False,False,False,False,,0,no_evidence
 MAR06878,5-(S-L-cysteinyl)-dopaquinone to 5-S-cysteinyldopa conversion,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06879,"1,4-benzothiazine-O-quinonimine hydrolysis","Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06880,"1,4-benzothiazine-O-quinonimine to 3,4-dihydro-1,4-benzothiazine-3... conversion","Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -2772,50 +2702,10 @@ MAR06986,transport of isocitrate (cytosol to peroxisome),Transport reactions,tra
 MAR06987,transport of succinate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR06990,transport of iodide (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR06991,transport of nitrite (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR06997,"benzo[a]pyrene-9,10-oxide to 9-hydroxybenzo[a]pyrene conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07086,,,False,False,False,False,,0,no_evidence
-MAR07006,"naphthalene-1,2-diol to 1,2-naphthoquinone conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07017,,,False,False,False,False,,0,no_evidence
-MAR07007,"1,2-dihydronaphthalene-1,2-diol hydroxylation",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07016,,,False,False,False,False,,0,no_evidence
-MAR07008,"(1R,2S)-naphthalene 1,2-oxide to 1-naphthol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07009,,,False,False,False,False,,0,no_evidence
-MAR07009,1-naphthol hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07018,,,False,False,False,False,,0,no_evidence
-MAR07010,"1,4-dihydroxynaphthalene to 1,4-naphthoquinone conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07019,,,False,False,False,False,,0,no_evidence
-MAR07011,"(1R,2S)-naphthalene 1,2-oxide to 2-naphthol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07011,,,False,False,False,False,,0,no_evidence
-MAR07012,"beta-Naphthol, NADPH:oxygen oxidoreductase (RH-hydroxylating or -epoxidizing)",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07020,,,False,False,False,False,,0,no_evidence
-MAR07015,"(1S,2R)-naphthalene 1,2-oxide to 1-naphthol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07010,,,False,False,False,False,,0,no_evidence
-MAR07016,"(1S,2R)-naphthalene 1,2-oxide to 2-naphthol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07012,,,False,False,False,False,,0,no_evidence
-MAR07024,aflatoxin B1 diol to aflatoxin B1 dialdehyde conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09411,,,False,False,False,False,,0,no_evidence
-MAR07031,TAG epoxide to dichloroacetyl chloride conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07102,,,False,False,False,False,,0,no_evidence
-MAR07032,dichloroacetyl chloride hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07103,,,False,False,False,False,,0,no_evidence
-MAR07034,chloral hydrolysis,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07101,,,False,False,False,False,,0,no_evidence
-MAR07037,trichloroacetate reduction,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07123,,,False,False,False,False,,0,no_evidence
-MAR07043,"bromobenzene-3,4-oxide to 4-bromophenol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07073,,,False,False,False,False,,0,no_evidence
-MAR07045,"4-bromophenol-2,3-epoxide to 4-bromocatechol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07076,,,False,False,False,False,,0,no_evidence
-MAR07046,"4-bromocatechol to 4-bromo-3,5-cyclohexadiene-1,2-dione conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07077,,,False,False,False,False,,0,no_evidence
-MAR07047,"bromobenzene-3,4-dihydrodiol to 4-bromocatechol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07078,,,False,False,False,False,,0,no_evidence
-MAR07049,"2-bromophenol to bromobenzene-2,3-oxide conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07074,,,False,False,False,False,,0,no_evidence
-MAR07062,4-(n-nitrosomethylamino)-1-(3-pyridyl)-1-butanone hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09429,,,False,False,False,False,,0,no_evidence
-MAR07067,4-(methylnitrosamino)-1-(3-pyridyl)-1-butanol hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09430,,,False,False,False,False,,0,no_evidence
-MAR07068,4-[(hydroxymethyl)nitrosoamino]... to 4-(nitrosoamino)-1-(3... conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09431,,,False,False,False,False,,0,no_evidence
-MAR07069,4-(nitrosoamino)-1-(3... to 4-hydroxy-1-(3-pyridinyl)-1... conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09435,,,False,False,False,False,,0,no_evidence
-MAR07070,4-hydroxy-1-(3-pyridinyl)-1-butanone hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09438,,,False,False,False,False,,0,no_evidence
-MAR07071,4-hydroxy-4-(methylnitrosoamino... to 4-oxo-1-(3-pyridyl)-1-butanone conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09433,,,False,False,False,False,,0,no_evidence
 MAR07072,4-oxo-1-(3-pyridyl)-1-butanone hydroxylation,Xenobiotics metabolism,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR07073,1-(methylnitrosoamino)-4-(3... to 5-(3-pyridyl)-2-hydroxytetrahyd... conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09434,,,False,False,False,False,,0,no_evidence
-MAR07074,5-(3-pyridyl)-2-hydroxytetrahydrofuran hydroxylation,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09439,,,False,False,False,False,,0,no_evidence
-MAR07075,"alpha-[3-(nitrosoamino)propyl]... to 1-(3-pyridinyl)-1,4-butanediol conversion",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09436,,,False,False,False,False,,0,no_evidence
-MAR07076,"1-(3-pyridinyl)-1,4-butanediol hydroxylation",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09440,,,False,False,False,False,,0,no_evidence
-MAR07077,alpha-[3-[(hydroxymethyl)nitros... to alpha-[3-(nitrosoamino)propyl]... conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R09432,,,False,False,False,False,,0,no_evidence
-MAR07085,1-nitronaphthalene to 1-nitrosonaphthalene conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07028,,,False,False,False,False,,0,no_evidence
-MAR07086,1-nitrosonaphthalene to N-hydroxy-1-aminonaphthalene conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07029,,,False,False,False,False,,0,no_evidence
-MAR07087,N-hydroxy-1-aminonaphthalene to 1-naphthylamine conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07030,,,False,False,False,False,,0,no_evidence
-MAR07090,"2,2-dichloroacetaldehyde hydrolysis",Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07095,,,False,False,False,False,,0,no_evidence
-MAR07094,2-(S-glutathionyl)acetyl chloride hydrolysis,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07097,,,False,False,False,False,,0,no_evidence
-MAR07095,2-(S-glutathionyl)acetyl glutathione hydrolysis,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07124,,,False,False,False,False,,0,no_evidence
-MAR07098,chloroacetyl chloride hydrolysis,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07096,,,False,False,False,False,,0,no_evidence
 MAR07101,Transport of L-Histidine by Hpt3 Or Hpt4 Peptide Transporters,Transport reactions,transport,c;l,mapped_not_human,,,ENSG00000110446;ENSG00000139370,False,False,True,False,,0,gene_supported_only
 MAR07102,Transport of L-Histidine by Y+Lat1 Or Y+Lat2 Transporters,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000103064;ENSG00000155465;ENSG00000168003,False,False,True,False,,0,gene_supported_only
-MAR07104,glutathione episulfonium ion hydrolysis,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07117,,,False,False,False,False,,0,no_evidence
 MAR07105,Transport of Histidine by Y+Lat1 Or Y+Lat2 with Symporter of H,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000103064;ENSG00000155465;ENSG00000168003,False,False,True,False,,0,gene_supported_only
-MAR07106,S-(formylmethyl)glutathione to S-(2-hydroxyethyl)glutathione conversion,Xenobiotics metabolism,metabolic,c,mapped_not_human,KEGG:R07120,,,False,False,False,False,,0,no_evidence
 MAR07107,Transport of 5-HPETE into the Enterocytes,Transport reactions,transport,c;r,mapped_not_human,,,ENSG00000163586,False,False,True,False,,0,gene_supported_only
 MAR07108,Exchange of benzo[a]pyrene,Exchange/demand reactions,exchange_demand,e,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR07109,transport of benzo[a]pyrene (cytosol to extracellular),Transport reactions,transport,c;e,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -2849,7 +2739,6 @@ MAR07156,Uptake of Octadecenoate,Transport reactions,transport,c;e,mapped_not_hu
 MAR07158,Transport of Phosphatidylcholine,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07159,Binding of Pectins with Deoxycholic Acid,Dietary fiber binding,metabolic,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07165,[protein] to [protein]-L-cysteine conversion,Terpenoid backbone biosynthesis,metabolic,c,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR07169,[protein C terminal]-S-farnesyl-L-cysteine-methyl ester hydrolysis,Terpenoid backbone biosynthesis,metabolic,c,mapped_not_human,KEGG:R09847,,,False,False,False,False,,0,no_evidence
 MAR07173,transport of disialyl-T antigen (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07176,Binding of Pectins with Glycocholate,Dietary fiber binding,metabolic,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07177,Binding of Pectins with Taurocholate,Dietary fiber binding,metabolic,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -2972,7 +2861,6 @@ MAR07637,transport of noradrenaline (cytosol to extracellular),Transport reactio
 MAR07638,transport of H+ (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000102078;ENSG00000109424;ENSG00000153291;ENSG00000175564;ENSG00000175567,False,False,True,False,,0,gene_supported_only
 MAR07639,transport of D-aspartate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000079215;ENSG00000105143;ENSG00000106688;ENSG00000110436;ENSG00000162383,False,False,True,False,,0,gene_supported_only
 MAR07640,transport of D-aspartate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
-MAR07642,alanine racemase,"Alanine, aspartate and glutamate metabolism",metabolic,c,mapped_not_human,KEGG:R00401,,,False,False,False,False,,0,no_evidence
 MAR07643,transport of D-alanine and glutamine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000130876;ENSG00000168003,False,False,True,False,,0,gene_supported_only
 MAR07644,transport of D-alanine and glycine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000130876;ENSG00000168003,False,False,True,False,,0,gene_supported_only
 MAR07645,transport of D-alanine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000123643,False,False,True,False,,0,gene_supported_only
@@ -3005,13 +2893,11 @@ MAR07692,transport of cGMP (cytosol to extracellular),Transport reactions,transp
 MAR07693,transport of CMP and CMP-N-acetylneuraminate (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,ENSG00000164414,False,False,True,False,,0,gene_supported_only
 MAR07694,transport of H+ and K+ (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,ENSG00000065923,False,False,True,False,,0,gene_supported_only
 MAR07695,transport of H+ and Na+ (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,ENSG00000065923;ENSG00000197818,False,False,True,False,,0,gene_supported_only
-MAR07696,dTTP:alpha-D-glucose-1-phosphate thymidylyltransferase,Amino sugar and nucleotide sugar metabolism,metabolic,c,mapped_not_human,KEGG:R02328,,,False,False,False,False,,0,no_evidence
 MAR07699,transport of sulfate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000081800;ENSG00000164707,False,False,True,False,,0,gene_supported_only
 MAR07700,transport of sulfate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000081800,False,False,True,False,,0,gene_supported_only
 MAR07705,transport of glycolate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR07707,transport of glyoxalate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR07708,transport of glyoxalate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR07709,(3R)-3-hydroxybutanoyl-CoA hydro-lyase,Butanoate metabolism,metabolic,m,mapped_not_human,KEGG:R03027,EC:4.2.1.55,ENSG00000121310,False,False,True,True,Archaea;Bacteria,5,other_taxa_only
 MAR07710,transport of adenine (cytosol to lysosome),Transport reactions,transport,c;l,mapped_not_human,,,ENSG00000198246,False,False,True,False,,0,gene_supported_only
 MAR07711,transport of AMP (cytosol to lysosome),Transport reactions,transport,c;l,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07712,transport of AMP (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3138,7 +3024,6 @@ MAR07986,transport of 16-glucuronide-estriol (cytosol to extracellular),Transpor
 MAR07988,transport of 5-alpha-dihydrotestosterone (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07989,transport of 5alpha-dihydrotestosterone-glucuronide (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07990,transport of 5alpha-dihydrotestosterone-glucuronide (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000103222,False,False,True,False,,0,gene_supported_only
-MAR07991,spermidine:(acceptor) oxidoreductase,Beta-alanine metabolism,metabolic,c,mapped_not_human,KEGG:R01914,,,False,False,False,False,,0,no_evidence
 MAR07994,transport of vitamin D2 (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07995,transport of vitamin D2 (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR07997,transport of 25-hydroxyvitamin D2 (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3158,8 +3043,6 @@ MAR08013,previtamin D3 to tachysterol 3 conversion,Vitamin D metabolism,metaboli
 MAR08014,previtamin D3 to vitamin D3 conversion,Vitamin D metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08015,transport of vitamin D3 (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08016,transport of lysine (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
-MAR08017,L-lysine:oxygen 2-oxidoreductase (deaminating),Lysine metabolism,metabolic,x,mapped_not_human,KEGG:R00447,,,False,False,False,False,,0,no_evidence
-MAR08018,6-amino-2-oxohexanoate to delta1-piperideine-2-carboxylate conversion,Lysine metabolism,metabolic,x,mapped_not_human,KEGG:R04175,,,False,False,False,False,,0,no_evidence
 MAR08020,transport of 1-piperideine-6-carboxylate (cytosol to peroxisome),Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,False,False,True,False,,0,gene_supported_only
 MAR08022,transport of AKG and L-2-aminoadipate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000183032,False,False,True,False,,0,gene_supported_only
 MAR08023,transport of [protein]-L-lysine (cytosol to extracellular),Transport reactions,transport,c;e,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -3196,7 +3079,6 @@ MAR08073,transport of deoxyribose (cytosol to extracellular),Transport reactions
 MAR08075,transport of 2-hydroxybutyrate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000118596;ENSG00000141526;ENSG00000155380,False,False,True,False,,0,gene_supported_only
 MAR08076,transport of HCO3- and Na+ (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000033867;ENSG00000080493;ENSG00000113073;ENSG00000188687,False,False,True,False,,0,gene_supported_only
 MAR08077,transport of HCO3- and Na+ (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000033867;ENSG00000080493;ENSG00000113073;ENSG00000188687,False,False,True,False,,0,gene_supported_only
-MAR08078,OAA to 2-methylcitrate conversion,Propanoate metabolism,metabolic,c,mapped_not_human,KEGG:R00931,,,False,False,False,False,,0,no_evidence
 MAR08079,transport of 2-methylcitrate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08080,"transport of 3,4-dihydroxyphenylethyleneglycol (cytosol to extracellular)",Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08081,transport of L-dopa (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000112394,False,False,True,False,,0,gene_supported_only
@@ -3207,8 +3089,6 @@ MAR08089,transport of L-3-amino-isobutanoate (cytosol to mitochondria),Transport
 MAR08090,transport of L-3-amino-isobutanoate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08093,transport of 2-oxo-3-methylvalerate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08095,transport of norepinephrine sulfate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08096,L-1-pyrroline-3-hydroxy-5-carboxylate hydration (spontaneous),Arginine and proline metabolism,metabolic,m,mapped_not_human,KEGG:R04443,,,False,False,False,False,,0,no_evidence
-MAR08098,D-aspartate:2-oxoglutarate aminotransferase,Arginine and proline metabolism,metabolic,m,mapped_not_human,KEGG:R05053,EC:2.6.1.21,ENSG00000125166,False,False,True,True,Bacteria;Land plants,22,other_taxa_only
 MAR08099,transport of 4-methyl-2-oxopentanoate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08100,transport of isocaproic-aldehyde (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08101,transport of 4-nitrophenyl-sulfate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3311,7 +3191,6 @@ MAR08336,transport of III3Fuc-nLc6Cer (cytosol to extracellular),Transport react
 MAR08338,transport of VI3NeuAc-nLc6Cer (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08339,transport of VI3NeuAc-nLc6Cer (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08340,transport of L-arabinose (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08342,L-arabinitol:NAD+ 4-oxidoreductase (L-xylulose-forming),Pentose and glucuronate interconversions,metabolic,c,mapped_not_human,KEGG:R01903,,,False,False,False,False,,0,no_evidence
 MAR08343,transport of L-arabitol (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08345,"D-glucurono-6,3-lactone hydrolysis",Ascorbate and aldarate metabolism,metabolic,r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08347,"transport of L-gulono-1,4-lactone (cytosol to endoplasmic reticulum)",Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3350,14 +3229,12 @@ MAR08423,Exchange of Beta-Glucans,Exchange/demand reactions,exchange_demand,e,ma
 MAR08428,transport of creatine (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08429,transport of creatine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000130821,False,False,True,False,,0,gene_supported_only
 MAR08430,transport of creatine-phosphate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08431,creatine-phosphate to creatinine conversion,Arginine and proline metabolism,metabolic,c,mapped_not_human,KEGG:R07420,,,False,False,False,False,,0,no_evidence
 MAR08438,transport of dimethylglycine (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08442,2-oxobutyrate oxidation,"Glycine, serine and threonine metabolism",metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08447,transport of cytidine (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08475,transport of deoxycytidine (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,ENSG00000112759;ENSG00000174669,False,False,True,False,,0,gene_supported_only
 MAR08476,transport of deoxycytidine (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08481,dADP to dATP conversion,Nucleotide metabolism,metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08484,ATP:inosine 5'-phosphotransferase,Nucleotide metabolism,metabolic,m,mapped_not_human,KEGG:R01131,,,False,False,False,False,,0,no_evidence
 MAR08490,transport of dCMP (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR08491,transport of dAMP (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR08492,transport of dGMP (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
@@ -3379,9 +3256,7 @@ MAR08532,transport of formaldehyde (cytosol to mitochondria),Transport reactions
 MAR08536,transport of tyramine-O-sulfate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08540,"5,6-dihydroxyindole-2-carboxylate to eumelanin conversion",Tyrosine metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08547,leukotriene C4 hydrolysis,Eicosanoid metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08549,leukotriene F4 hydrolysis,Eicosanoid metabolism,metabolic,c,mapped_not_human,KEGG:R05207,,,False,False,False,False,,0,no_evidence
 MAR08551,transport of leukotriene C4 (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000111700;ENSG00000134538,False,False,True,False,,0,gene_supported_only
-MAR08552,LTD4 hydrolysis,Eicosanoid metabolism,metabolic,c,mapped_not_human,KEGG:R05055,,,True,False,False,False,,0,rescued_human_proxy
 MAR08553,transport of LTD4 (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08561,20-OH-LTB4 to 20-COOH-LTB4 conversion,Eicosanoid metabolism,metabolic,r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08562,transport of indole-3-acetaldehyde (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3397,12 +3272,9 @@ MAR08599,transport of perillyl alcohol (cytosol to extracellular),Transport reac
 MAR08600,transport of (+)-alpha-pinene (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08602,transport of alpha-pinene-oxide (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08612,transport of aquacob(III)alamin (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08613,aquacob(III)alamin reduction,Vitamin B12 metabolism,metabolic,c,mapped_not_human,KEGG:R00097,,,False,False,False,False,,0,no_evidence
 MAR08614,transport of cob(II)alamin (cytosol to mitochondria),Transport reactions,transport,c;m,unmappable,,,ENSG00000151611,False,False,True,False,,0,gene_supported_only
 MAR08618,transport of ascorbate (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08619,ascorbate to dehydroascorbic acid conversion,Ascorbate and aldarate metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08622,"2,3-diketo-L-gulonate decarboxylation",Ascorbate and aldarate metabolism,metabolic,c,mapped_not_human,KEGG:R04784,,,False,False,False,False,,0,no_evidence
-MAR08623,"2,3-diketo-L-gulonate decarboxylation",Ascorbate and aldarate metabolism,metabolic,c,mapped_not_human,KEGG:R04515,,,False,False,False,False,,0,no_evidence
 MAR08624,"2,3-diketo-L-gulonate to oxalate conversion",Ascorbate and aldarate metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08625,"2,3-diketo-L-gulonate hydrolysis",Ascorbate and aldarate metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08627,transport of N-acetyl-L-aspartate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3412,7 +3284,6 @@ MAR08632,transport of bilirubin-monoglucuronoside (cytosol to extracellular),Tra
 MAR08633,transport of bilirubin-monoglucuronoside (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000103222,False,False,True,False,,0,gene_supported_only
 MAR08635,transport of bilirubin (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000134538,False,False,True,False,,0,gene_supported_only
 MAR08636,transport of cytosine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000174669,False,False,True,False,,0,gene_supported_only
-MAR08637,Cytosine aminohydrolase,Pyrimidine metabolism,metabolic,c,mapped_not_human,KEGG:R00974,,,False,False,False,False,,0,no_evidence
 MAR08638,transport of se-adenosylselenomethionine (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08642,transport of se-adenosyl-L-selenohomocysteine (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08644,Exchange of carnosine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3432,20 +3303,16 @@ MAR08669,mesaconyl-CoA hydrolysis,C5-branched dibasic acid metabolism,metabolic,
 MAR08670,transport of chloride and formate (cytosol to extracellular),Transport reactions,transport,c;e,unmappable,,,ENSG00000225697,False,False,True,False,,0,gene_supported_only
 MAR08671,transport of chloride and iodide (cytosol to extracellular),Transport reactions,transport,c;e,unmappable,,,ENSG00000091137,False,False,True,False,,0,gene_supported_only
 MAR08673,transport of CO2 (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08674,"dTDP-4-dehydro-6-deoxy-alpha-D-glucose 3,5-epimerase",Amino sugar and nucleotide sugar metabolism,metabolic,c,mapped_not_human,KEGG:R06514,,,False,False,False,False,,0,no_evidence
-MAR08675,dTDP-beta-L-rhamnose:NADP+ 4-oxidoreductase,Amino sugar and nucleotide sugar metabolism,metabolic,c,mapped_not_human,KEGG:R02777,,,False,False,False,False,,0,no_evidence
 MAR08676,transport of L-carnitine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000197208;ENSG00000197375,False,False,True,False,,0,gene_supported_only
 MAR08677,transport of L-carnitine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000004809;ENSG00000163393;ENSG00000197375,False,False,True,False,,0,gene_supported_only
 MAR08678,transport of cortisol (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08679,transport of corticosterone (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08680,transport of corticosterone (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08681,transport of corticosterone (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08682,cystine to cysteine conversion,Cysteine and methionine metabolism,metabolic,c,mapped_not_human,KEGG:R01113,,,False,False,False,False,,0,no_evidence
 MAR08685,3-mercaptolactate oxidation,Cysteine and methionine metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08686,transport of 3-mercaptolactate-cysteine-disulfide (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08687,transport of cystine and serine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000021488;ENSG00000103064;ENSG00000138079,False,False,True,False,,0,gene_supported_only
 MAR08688,transport of D-alanine (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,ENSG00000123643,False,False,True,False,,0,gene_supported_only
-MAR08692,dolichyl-D-glucosyl-phosphate hydrolysis,N-glycan metabolism,metabolic,r,mapped_not_human,KEGG:R01006,,,False,False,False,False,,0,no_evidence
 MAR08695,n4m2masn to n5m2masn conversion,N-glycan metabolism,metabolic,g,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08696,transport of beta-carotene (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08698,retinoate reduction,Retinol metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3486,17 +3353,12 @@ MAR08759,hypotaurine to taurine conversion,Bile acid biosynthesis,metabolic,c,ma
 MAR08760,transport of D-tagatose (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08763,transport of lactose (cytosol to lysosome),Transport reactions,transport,c;l,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR08765,transport of galactose (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR08767,UTP:alpha-D-galactose-1-phosphate uridylyltransferase,Galactose metabolism,metabolic,c,mapped_not_human,KEGG:R00502,EC:2.7.7.10,ENSG00000169764,False,False,True,False,,0,gene_supported_only
 MAR08771,transport of GSH (cytosol to mitochondria),Transport reactions,transport,c;m,unmappable,,,ENSG00000013306;ENSG00000075303,True,False,True,False,,0,rescued_human_proxy
-MAR08774,hydroxypyruvate carboxy-lyase (glycolaldehyde-forming),Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,metabolic,c,mapped_not_human,KEGG:R01393,,,False,False,False,False,,0,no_evidence
 MAR08776,transport of hydroxypyruvate (cytosol to mitochondria),Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08777,hydroxypyruvate carboxy-lyase (glycolaldehyde-forming),Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism,metabolic,m,mapped_not_human,KEGG:R01393,,,False,False,False,False,,0,no_evidence
 MAR08785,transport of imidazole-4-acetaldehyde (cytosol to mitochondria),Transport reactions,transport,c;m,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR08789,transport of nicotinamide D-ribonucleotide (cytosol to nucleus),Transport reactions,transport,c;n,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08792,pantetheine-4'-phosphate phosphohydrolase,Pantothenate and CoA metabolism,metabolic,c,mapped_not_human,KEGG:R10748,EC:3.1.3.110,ENSG00000157881,False,False,True,True,Bacteria,1,other_taxa_only
 MAR08793,transport of PAP (cytosol to Golgi apparatus),Transport reactions,transport,c;g,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08794,Phenylacetate:CoA ligase,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R02539,,,False,False,False,False,,0,no_evidence
-MAR08795,Phenylacetyl-CoA:L-glutamine alpha-N-phenylacetyltransferase,"Phenylalanine, tyrosine and tryptophan biosynthesis",metabolic,c,mapped_not_human,KEGG:R02576,,,False,False,False,False,,0,no_evidence
 MAR08797,transport of phenylacetylglutamine (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08798,Transport of phenylacetylglycine,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08806,"1D-myo-inositol-1,4-bisphosphate hydrolysis",Inositol phosphate metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -3625,7 +3487,6 @@ MAR08967,Exchange of ubiquinol,Exchange/demand reactions,exchange_demand,e,mappe
 MAR08970,Transport of Farnesyl Diphosphate into the Endoplasmic Reticulum,Transport reactions,transport,c;r,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR08972,Glutamate Intake by System Asct-1 Transporter,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08974,"Hypotaurine Oxidase, Extracellular",Cysteine and methionine metabolism,metabolic,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR08975,Insosine Kinase,Purine metabolism,metabolic,c,mapped_not_human,KEGG:R01131,,,False,False,False,False,,0,no_evidence
 MAR08976,K Transport,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR08977,Lactate Transport,Transport reactions,transport,c;x,mapped_not_human,,,ENSG00000176894,True,False,True,False,,0,rescued_human_proxy
 MAR08978,Lysosomal Acid Phosphorylase (CoA),Pantothenate and CoA metabolism,metabolic,e,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
@@ -4106,7 +3967,6 @@ MAR09463,Exchange of glycodeoxycholate,Exchange/demand reactions,exchange_demand
 MAR09478,angiotensin I converting enzyme (beta-casomorphin),Isolated,isolated,c,mapped_not_human,,EC:3.4.15.-,ENSG00000130234,True,True,True,False,,0,rescued_human_proxy
 MAR09479,angiotensin I converting enzyme (neocasomorphin),Isolated,isolated,c,mapped_not_human,,EC:3.4.15.-,ENSG00000130234,True,True,True,False,,0,rescued_human_proxy
 MAR09480,angiotensin I converting enzyme (apelin-13),Isolated,isolated,c,mapped_not_human,,EC:3.4.15.-,ENSG00000130234,True,True,True,False,,0,rescued_human_proxy
-MAR09486,O-phospho-L-homoserine phosphate-lyase (adding water,"Glycine, serine and threonine metabolism",metabolic,c,mapped_not_human,KEGG:R01466,EC:4.2.3.1,ENSG00000185875,False,False,True,True,Archaea;Bacteria;Fungi;Land plants;Microbial eukaryotes,36,other_taxa_only
 MAR09507,5'-Phosphopolynucleotide 5'-phosphohydrolase,Isolated,isolated,c,mapped_not_human,KEGG:R02249,EC:3.1.3.33,ENSG00000111880,False,False,True,False,,0,gene_supported_only
 MAR09526,Transport of 3-Ureidopropionate,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09533,Transport of 3-Ureidopropionate,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -4247,8 +4107,6 @@ MAR09713,Exchange of 4-hydroxyretinoic acid,Exchange/demand reactions,exchange_d
 MAR09714,Exchange of m3gacpail_prot heparan sulfate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09715,Exchange of spermine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09716,transport of deoxycholoyl-CoA (cytosol to endoplasmic reticulum),Transport reactions,transport,c;r,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR09717,globin to hemoglobin conversion,Porphyrin metabolism,metabolic,c,mapped_not_human,KEGG:R03684,,,False,False,False,False,,0,no_evidence
-MAR09718,ATP:L-homoserine O-phosphotransferase,"Glycine, serine and threonine metabolism",metabolic,c,mapped_not_human,KEGG:R01771,EC:2.7.1.39,,False,False,False,True,Archaea;Bacteria;Fungi;Land plants;Microbial eukaryotes,441,other_taxa_only
 MAR09720,transport of dolichol (cytosol to extracellular),Transport reactions,transport,c;e,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR09721,Exchange of dolichol,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09723,Transport of 3-Hydroxyanthranilate,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -4321,9 +4179,6 @@ MAR09793,transport of stearidonic acid (cytosol to lysosome),Transport reactions
 MAR09794,transport of tricosanoic acid (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR09795,transport of tridecylic acid (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
 MAR09796,transport of ximenic acid (cytosol to lysosome),Transport reactions,transport,c;l,unmappable,,,,False,False,False,False,,0,no_evidence
-MAR09797,Adenine aminohydrolase,Purine metabolism,metabolic,c,mapped_not_human,KEGG:R01244,,,False,False,False,False,,0,no_evidence
-MAR09798,Formation of Alanylalanine,Isolated,isolated,c,mapped_not_human,KEGG:R01150,EC:6.3.2.4,,False,False,False,True,Bacteria;Other,594,other_taxa_only
-MAR09803,3-oxopropionyl-CoA:NAD+ oxidoreductase,Propanoate metabolism,metabolic,m,mapped_not_human,KEGG:R00744,,,False,False,False,False,,0,no_evidence
 MAR09808,Exchange of propanoate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09809,Exchange of butyrate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR09810,Exchange of valeric acid,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -4830,7 +4685,6 @@ MAR10402,"Transport of Cis-5, 8-Tetradecadienoic Acid, Diffusion",Transport reac
 MAR10403,Acetylation of Threonine,"Glycine, serine and threonine metabolism",metabolic,m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR10404,Transport of L-Threonate by Active Transport,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR10405,"Transport of N6, N6, N6-Trimethyl-L-Lysine, Diffusion",Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR10406,Formation of Thromboxane B2,Eicosanoid metabolism,metabolic,c,mapped_not_human,KEGG:R03878,,,False,False,False,False,,0,no_evidence
 MAR10407,Transport of Thromboxane B2,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR10408,Transport of Urocanate,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR10409,"Transport of W-Hydroxyl Arachidonic Acid, Active Transport",Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -5697,7 +5551,6 @@ MAR11288,Intracellular Transport for Benzoyl-Glycine,Transport reactions,transpo
 MAR11289,"Transport of Phenylacetylglycine, Mitochondrial",Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11290,"Transport of Hexanoate (N-C6:0), Mitochondrial",Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11291,"Transport of Hexanoate (N-C6:0), Peroxisome",Transport reactions,transport,c;x,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR11295,"phenylacetate-CoA ligase, mitochondrial",Phenylalanine metabolism,metabolic,m,mapped_not_human,KEGG:R02539,,,False,False,False,False,,0,no_evidence
 MAR11296,Intracellular Transport of Pacald,Transport reactions,transport,c;m,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11297,Intracellular Transport of Benzoate,Transport reactions,transport,c;m,mapped_not_human,,,,True,False,False,False,,0,rescued_human_proxy
 MAR11298,Extracellular Transport of gncore 1,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
@@ -5783,7 +5636,6 @@ MAR11390,Exchange of 7-Ketolithocholate,Exchange/demand reactions,exchange_deman
 MAR11391,Exchange of 2-oxobutyrate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11392,Exchange of Glutarate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11393,Exchange of D-gluconic acid,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR11394,acetate-CoA ligase (adp-forming),Propanoate metabolism,metabolic,c,mapped_not_human,KEGG:R00920,EC:6.2.1.13,ENSG00000131069,False,False,True,True,Archaea;Fungi;Microbial eukaryotes,13,other_taxa_only
 MAR11395,Adenosine Transport Cnt3,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000164638;ENSG00000197506,False,False,True,False,,0,gene_supported_only
 MAR11396,"Butyrate Transport via Proton Symport, Reversible",Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000155380,False,False,True,False,,0,gene_supported_only
 MAR11397,"Cytidine Transport in via Proton Symport, Reversible",Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000197506,False,False,True,False,,0,gene_supported_only
@@ -5808,7 +5660,6 @@ MAR11425,Exchange of maltohexaose,Exchange/demand reactions,exchange_demand,e,ma
 MAR11426,Exchange of putrescine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11427,Exchange of spermidine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11428,Exchange of xanthine,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR11429,2-Methylisocitrate Dehydratase,Propanoate metabolism,metabolic,c,mapped_not_human,KEGG:R04425,EC:4.2.1.99,,False,False,False,True,Bacteria,36,other_taxa_only
 MAR11431,Exchange of 4-hydroxybenzoate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11432,"Exchange of 3,4-dihydroxyphenylacetate",Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR11433,Thiamine Transport in via Proton Antiport,Transport reactions,transport,c;e,mapped_not_human,,,ENSG00000117479;ENSG00000135917,True,False,True,False,,0,rescued_human_proxy
@@ -6207,7 +6058,6 @@ MAR12006,Dopamine 4-0-Sulfate Transport (Diffusion),Transport reactions,transpor
 MAR12007,Exchange of Dopamine 4-O-Sulphate,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR12009,Exchange of Dopamine-4-O-Glucuronide,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR12011,Exchange of Dopamine-3-O-Glucuronide,Exchange/demand reactions,exchange_demand,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
-MAR12012,L-Dopachrome Decarboxylation,Tyrosine metabolism,metabolic,c,mapped_not_human,KEGG:R03674,,,False,False,False,False,,0,no_evidence
 MAR12015,Cysteinylglycine Dipeptidase,Tyrosine metabolism,metabolic,e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR12016,Transport of 5-S-Cysteinyldopa,Transport reactions,transport,c;e,mapped_not_human,,,,False,False,False,False,,0,no_evidence
 MAR12017,Dopamine-O-Quinone Oxidase,Tyrosine metabolism,metabolic,c,mapped_not_human,,,,False,False,False,False,,0,no_evidence

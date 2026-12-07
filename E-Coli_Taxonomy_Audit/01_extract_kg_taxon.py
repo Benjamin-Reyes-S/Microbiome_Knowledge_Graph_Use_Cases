@@ -57,6 +57,9 @@ r = add_routes(r, q.REACTIONS, {"R1_enzyme_protein": "R1_enzyme_protein", "R2_ko
                                 "R3_module_pathway": "R3_module_pathway", "R3b_pathway_direct": "R3b_pathway_direct"})
 r["strong_taxon"] = r.R1_enzyme_protein | r.R2_ko_protein
 r["strong_taxon_species"] = r.R1_enzyme_protein_species | r.R2_ko_protein_species
+# ANY query route (R1, R2, R3, R3b) = evidence used by 03 for the match; strong_taxon keeps the enzyme / ortholog routes only
+r["any_taxon"] = r.R1_enzyme_protein | r.R2_ko_protein | r.R3_module_pathway | r.R3b_pathway_direct
+r["any_taxon_species"] = r.R1_enzyme_protein_species | r.R2_ko_protein_species | r.R3_module_pathway_species | r.R3b_pathway_direct_species
 r.to_csv(c.RESULTS / "KG_taxon_reactions.csv", index=False)
 write_xref(q.REACTIONS, ["R_XREF_BIGG", "R_XREF_METANETX"], "KG_xref_reactions.csv")
 

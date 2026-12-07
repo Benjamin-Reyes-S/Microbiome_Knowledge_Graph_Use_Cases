@@ -107,7 +107,7 @@ print("top subsystems of the residual no-evidence reactions:\n", un[un.final_cat
 
 # ---- plots ----
 plt = ps.plt
-order = ["metabolic", "isolated", "transport", "exchange_demand", "artificial"]
+order = [x for x in ["metabolic", "isolated", "transport", "exchange_demand", "artificial"] if x in ct.index]
 c2 = ct.loc[order]
 fig, ax = plt.subplots(figsize=(8.5, 3.8))
 ps.stacked_h(ax, c2.index.tolist(), c2[CAT].values, CAT, totals=c2.total.tolist(), colors=COL, nice=NICE)

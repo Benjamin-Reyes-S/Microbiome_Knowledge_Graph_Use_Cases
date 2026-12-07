@@ -1,7 +1,5 @@
 id,name,reaction_class,compartments,status,kegg_reaction,ec,genes,copy,ec_hier,gene,other_taxa,other_taxa_groups,other_taxa_proteins,final_category
 ALATA_L2,Alanine transaminase,metabolic,c,mapped_not_taxon,,,b0870;b2551,False,False,True,False,,0,gene_supported_only
-NDP3,Nucleoside diphosphatase  GDP,metabolic,c,mapped_not_taxon,KEGG:R00328,EC:3.6.1.42;EC:3.6.1.5;EC:3.6.1.6,b1134;b3614,False,False,True,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,202,other_taxa_only
-CDPPH,CDP phosphohydrolase,metabolic,c,mapped_not_taxon,KEGG:R00514,EC:3.6.1.5;EC:3.6.1.6,b3614,False,False,True,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,190,other_taxa_only
 EX_pi_e,Phosphate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 ALATA_D2,D-alanine transaminase,metabolic,c,mapped_not_taxon,KEGG:R01147,,b0870;b2551,False,False,True,False,,0,gene_supported_only
 EX_co2_e,CO2 exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -27,7 +25,6 @@ EX_leu__L_e,L-Leucine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False
 EX_glcn_e,D-Gluconate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_no3_e,Nitrate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_h_e,H+ exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-DMATT,Dimethylallyltranstransferase,metabolic,c,mapped_not_taxon,KEGG:R01658,EC:2.5.1.1,b0421,False,False,True,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes;Viruses,118,other_taxa_only
 EX_orn_e,Ornithine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_gln__L_e,L-Glutamine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_pro__L_e,L-Proline exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -59,7 +56,6 @@ EX_thym_e,Thymine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,Fal
 EX_xtsn_e,Xanthosine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 NTPTP2,Nucleoside triphosphate tripolyhydrolase,metabolic,c,mapped_not_taxon,,,b0160,False,False,True,False,,0,gene_supported_only
 EX_fe2_e,Fe2+ exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-LYSAM,"Lysine 2,3-aminomutase",metabolic,c,mapped_not_taxon,KEGG:R00461,EC:5.4.3.2,b4146,False,False,True,True,Archaea;Bacteria,10,other_taxa_only
 EX_glc__D_e,D-Glucose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_alltn_e,Allantoin exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 G3PD7,Glycerol-3-phosphate dehydrogenase (demethylmenaquinone-8),metabolic,c,mapped_not_taxon,,EC:1.1.99.5,b2241;b2242;b2243,False,False,True,False,,0,gene_supported_only
@@ -72,7 +68,6 @@ EX_xan_e,Xanthine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,Fal
 EX_dgsn_e,Deoxyguanosine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_arab__L_e,L-Arabinose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_fru_e,D-Fructose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-HEX4,Hexokinase (D-mannose:ATP),metabolic,c,mapped_not_taxon,KEGG:R01326,EC:2.7.1.1;EC:2.7.1.7,,False,False,False,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,105,other_taxa_only
 EX_gal_e,D-Galactose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_xyl__D_e,D-Xylose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_duri_e,Deoxyuridine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -99,7 +94,6 @@ EX_tre_e,Trehalose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,Fa
 EX_zn2_e,Zinc exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 URIC,Uricase,metabolic,c,mapped_not_taxon,,EC:1.7.3.3,,False,False,False,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,41,other_taxa_only
 DHORD2,Dihydoorotic acid dehydrogenase (quinone8),metabolic,c,mapped_not_taxon,,,b0945,False,False,True,False,,0,gene_supported_only
-ALCD19,Alcohol dehydrogenase (glycerol),metabolic,c,mapped_not_taxon,KEGG:R01036,EC:1.1.1.21;EC:1.1.1.72,b1241;b1478,False,False,True,True,Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,29,other_taxa_only
 EX_hdcea_e,Hexadecenoate (n-C16:1) exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 DMSOR1,Dimethyl sulfoxide reductase (Menaquinol 8),metabolic,c,mapped_not_taxon,,,b0894;b0895;b0896;b1587;b1588;b1589;b1590,False,False,True,False,,0,gene_supported_only
 2DGULRx,2-dehydro-L-gulonate reductase (NADH),metabolic,c,mapped_not_taxon,,,b3553,False,False,True,False,,0,gene_supported_only
@@ -111,7 +105,6 @@ EX_ttdcea_e,Tetradecenoate (n-C14:1) exchange,exchange_demand,e,mapped_not_taxon
 F6PA,Fructose 6-phosphate aldolase,metabolic,c,mapped_not_taxon,,EC:4.1.2,b0825;b3946,False,False,True,False,,0,gene_supported_only
 EX_h2s_e,Hydrogen sulfide exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_gthrd_e,Reduced glutathione exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-FADRx,FAD reductase,metabolic,c,mapped_not_taxon,KEGG:R09748,EC:1.5.1.36;EC:1.5.1.37;EC:1.5.1.45,b3844,False,False,True,True,Bacteria;Fungi,32,other_taxa_only
 DMPPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (dmpp),metabolic,c,mapped_not_taxon,,EC:1.17.1.2,b0029,False,False,True,False,,0,gene_supported_only
 EX_26dap__M_e,"Meso-2,6-Diaminoheptanedioate exchange",exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 IPDPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (ipdp),metabolic,c,mapped_not_taxon,,EC:1.17.1.2,b0029,False,False,True,False,,0,gene_supported_only
@@ -134,10 +127,8 @@ EX_urea_e,Urea exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,
 ACCOAL,Acetate-CoA ligase (ADP-forming),metabolic,c,mapped_not_taxon,,EC:6.2.1.13,b0335;b4069,False,False,True,True,Archaea;Fungi;Microbial eukaryotes,13,other_taxa_only
 EX_f6p_e,D-fructose 6-phosphate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 AACPS4,Acyl-[acyl-carrier-protein] synthetase  (n-C16:1),metabolic,c,mapped_not_taxon,,,b1094;b2836,False,False,True,False,,0,gene_supported_only
-UGLYCH,Ureidoglycolate hydrolase,metabolic,c,mapped_not_taxon,KEGG:R00469,EC:3.5.1.116;EC:3.5.3.19,b0505,False,False,True,True,Land plants,2,other_taxa_only
 EX_rmn_e,L-Rhamnose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_ttdca_e,Tetradecanoate (n-C14:0) exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-G5SADs,L-glutamate 5-semialdehyde dehydratase (spontaneous),metabolic,c,mapped_not_taxon,KEGG:R03314,,s0001,False,False,False,False,,0,no_evidence
 PPCSCT,Propanoyl-CoA: succinate CoA-transferase,metabolic,c,mapped_not_taxon,,EC:2.8.3.1,b2920,False,False,True,True,Bacteria,2,other_taxa_only
 DHDPS,Dihydrodipicolinate synthase,metabolic,c,mapped_not_taxon,,,b2478,False,False,True,False,,0,gene_supported_only
 EX_glyclt_e,Glycolate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -157,7 +148,6 @@ ENTCS,Enterochelin synthase,metabolic,c,mapped_not_taxon,,,b0583,False,False,Tru
 MANPGH,2-O-alpha-mannosyl-6-phosphate-D-glycerate hydrolase,metabolic,c,mapped_not_taxon,KEGG:R09645,EC:3.2.1.170,b0732,False,False,True,True,Bacteria;Land plants,5,other_taxa_only
 EX_3hcinnm_e,3-hydroxycinnamic acid exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_acac_e,Acetoacetate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-MAN1PT2,Mannose-1-phosphate guanylyltransferase (GDP),metabolic,c,mapped_not_taxon,KEGG:R00883,EC:2.7.7.22,b2049,False,False,True,True,Archaea;Land plants,3,other_taxa_only
 EX_acmana_e,N-Acetyl-D-mannosamine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_galur_e,D-Galacturonate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 DM_amob_c,Sink needed to allow S-Adenosyl-4-methylthio-2-oxobutanoate to leave system,exchange_demand,c,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -171,7 +161,6 @@ EX_but_e,Butyrate (n-C4:0) exchange,exchange_demand,e,mapped_not_taxon,,,,False,
 EX_lcts_e,Lactose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_ocdca_e,Octadecanoate (n-C18:0) exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_cbl1_e,Cob(I)alamin exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-FTHFLi,Formate-tetrahydrofolate ligase,metabolic,c,mapped_not_taxon,KEGG:R00943,EC:6.3.4.3,,False,False,False,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Unclassified,343,other_taxa_only
 EX_nac_e,Nicotinate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 SERASr,(L-seryl)adenylate synthase,metabolic,c,mapped_not_taxon,,,b0586,False,False,True,False,,0,gene_supported_only
 26DAHtex,"Meso-2,6-Diaminoheptanedioate transport via diffusion (extracellular to periplasm)",transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
@@ -424,7 +413,6 @@ NO2tex,Nitrite transport via diffusion (extracellular to periplasm),transport,e;
 FEOXAMUtex,Ferroxamine (minus Fe3) secretion (to extracellular),transport,c;e;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 ARBTNtpp,Aerobactin secretion (to periplasm),transport,c;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 ARBTNtex,Aerobactin secretion (to extracellular),transport,c;e;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-LYXI,Lyxose isomerase,metabolic,c,mapped_not_taxon,KEGG:R01906,EC:5.3.1.-,b3903,False,True,True,True,Bacteria;Fungi,27,rescued_taxon_proxy
 BUTt2rpp,"Butyrate transport via proton symport, reversible (periplasm)",transport,c;p,mapped_not_taxon,,,b2223,False,False,True,False,,0,gene_supported_only
 CADVtpp,Lysine/Cadaverine antiporter (periplasm),transport,c;p,mapped_not_taxon,,,b4132,False,False,True,False,,0,gene_supported_only
 23CAMPtex,23cAMP transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
@@ -505,7 +493,6 @@ LA4NTpp,"4-amino-4-deoxy-L-arabinotransferase (LPS lipid A modification, peripla
 SERtex,L-serine transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 NOtex,Nitric oxide transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 NOtpp,NO transport (diffusion),transport,c;p,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
-NHFRBO,NADH:flavorubredoxin oxidoreductase,metabolic,c,mapped_not_taxon,KEGG:R02492,EC:1.7.1.14,b2710;b2711,False,False,True,True,Fungi,2,other_taxa_only
 N2Otpp,Nitrious oxide transport (diffusion),transport,c;p,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
 N2Otex,Nitrious oxide transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 CRNt8pp,L-carnitine/D-carnitine antiporter (periplasm),transport,c;p,mapped_not_taxon,,,b0040,False,False,True,False,,0,gene_supported_only
@@ -646,7 +633,6 @@ SUCCt2_3pp,Succintate transport via proton symport (3 H) (periplasm),transport,c
 MNLptspp,Mannitol transport via PEP:Pyr PTS (periplasm),metabolic,c;p,mapped_not_taxon,,,b2415;b2416;b2702;b2703;b2704;b2933;b2934;b3599,False,False,True,False,,0,gene_supported_only
 NAt3_1p5pp,Sodium proton antiporter (H:NA is 1.5) (periplasm),transport,c;p,mapped_not_taxon,,,b1186,False,False,True,False,,0,gene_supported_only
 ATPHs,ATP amine hydrolysis (spontaneous),metabolic,c,mapped_not_taxon,KEGG:R00088,EC:3.5.4.17;EC:3.5.4.18,s0001,False,False,False,False,,0,no_evidence
-SARCOX,Sarcosine oxidase,metabolic,c,mapped_not_taxon,KEGG:R00610,EC:1.5.3.1,b1059,False,False,True,True,Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,19,other_taxa_only
 GTPHs,GTP amine hydrolysis (spontaneous),metabolic,c,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
 MN6PP,Mannose 6-phosphate phosphatase,metabolic,c,mapped_not_taxon,,,b0822;b1727;b3697;b3826,False,False,True,False,,0,gene_supported_only
 NAt3_2pp,Sodium proton antiporter (H:NA is 2) (periplasm),transport,c;p,mapped_not_taxon,,,b0019,False,False,True,False,,0,gene_supported_only
@@ -715,7 +701,6 @@ MANGLYCtex,2-O-alpha-mannosyl-D-glycerate transport via diffusion (extracellular
 EX_frulys_e,Fructoselysine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 AMPtex,AMP transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 METOX1s,Methionine oxidation (spontaneous),metabolic,c,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
-XTSNH,Xanthosine hydrolase,metabolic,c,mapped_not_taxon,KEGG:R02143,EC:3.2.2.1,b0030,False,False,True,True,Archaea;Bacteria;Land plants;Metazoa;Microbial eukaryotes,12,other_taxa_only
 METOX2s,Methionine oxidation 2 (spontaneous),metabolic,c,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
 FRUURt2rpp,"D-fructuronate transport via proton symport, reversible (periplasm)",transport,c;p,mapped_not_taxon,,,b4321,False,False,True,False,,0,gene_supported_only
 FRUURtex,D-fructuronate transport via diffusion (extracellular),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
@@ -779,12 +764,10 @@ ARBt3ipp,L-arabinose transport via proton antiport (periplasm),transport,c;p,map
 DINStex,Deoxyinosine transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 DHPTPE,Dihydroneopterin triphosphate 2'-epimerase,metabolic,c,mapped_not_taxon,,EC:5.1.99.d,b2303,False,False,True,False,,0,gene_supported_only
 PPDOy,"Propane-1,2-diol:NADP+ 1-oxidoreductase",metabolic,c,mapped_not_taxon,,EC:1.1.1,b0325,False,False,True,False,,0,gene_supported_only
-FALGTHLs,Formaldehyde glutathione ligase (spontaneous),metabolic,c,mapped_not_taxon,KEGG:R06982,EC:4.4.1.22,s0001,False,False,False,True,Bacteria;Fungi;Other,30,other_taxa_only
 DIMPtex,DIMP transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 EX_hdca_e,Hexadecanoate (n-C16:0) exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_glcr_e,D-Glucarate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 DMStex,Dimethyl sulfide transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
-FHL,Formate-hydrogen lyase,metabolic,c,mapped_not_taxon,,,b2481;b2482;b2483;b2484;b2485;b2486;b2487;b2488;b2489;b2490;b2719;b2720;b2721;b2722;b2723;b2724;b4079,False,False,True,False,,0,gene_supported_only
 GALTptspp,Galactitol transport via PEP:Pyr PTS (periplasm),metabolic,c;p,mapped_not_taxon,,,b2092;b2093;b2094;b2415;b2416,False,False,True,False,,0,gene_supported_only
 GALURt2rpp,"D-galacturonate transport via proton symport, reversible (periplasm)",transport,c;p,mapped_not_taxon,,,b3093,False,False,True,False,,0,gene_supported_only
 ZN2abcpp,"Zinc (Zn+2) ABC transporter, efflux (periplasm)",metabolic,c;p,mapped_not_taxon,,EC:3.6.3.5,b3469,False,False,True,False,,0,gene_supported_only
@@ -863,8 +846,6 @@ EX_cmp_e,CMP exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,Fa
 EX_malthx_e,Maltohexaose exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_csn_e,Cytosine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_etoh_e,Ethanol exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-G6PP,Glucose-6-phosphate phosphatase,metabolic,c,mapped_not_taxon,KEGG:R00303,EC:3.1.3.58;EC:3.1.3.9,b0822;b2293;b3826,False,False,True,True,Bacteria;Metazoa,23,other_taxa_only
-MMCD,Methylmalonyl-CoA decarboxylase,metabolic,c,mapped_not_taxon,KEGG:R00923,EC:4.1.1.41;EC:4.1.1.9,b2919,False,False,True,True,Bacteria;Metazoa,9,other_taxa_only
 TYMtex,Tyramine transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 EX_g3pe_e,Sn-Glycero-3-phosphoethanolamine exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_pacald_e,Phenylacetaldehyde exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
@@ -912,7 +893,6 @@ G3PCtex,Glycero-3-phosphocholine transport via diffusion (extracellular to perip
 MOAT3C,3-deoxy-D-manno-octulosonic acid transferase III (LPS core biosynthesis),metabolic,c,mapped_not_taxon,,,b3624,False,False,True,False,,0,gene_supported_only
 UMPtex,UMP transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 G1Ptex,D-glucose 1-phosphate transport via diffusion,transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
-ADNK1,Adenosine kinase,metabolic,c,mapped_not_taxon,KEGG:R00185,EC:2.7.1.20;EC:2.7.1.74,b0474,False,False,True,True,Archaea;Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes;Viruses,39,other_taxa_only
 CUt3,Copper transport out via proton antiport,transport,c;e,mapped_not_taxon,,,b0572;b0573;b0574;b0575,False,False,True,False,,0,gene_supported_only
 ZN2t3pp,Zinc (Zn+2) transport out via proton antiport (periplasm),transport,c;p,mapped_not_taxon,,,b0752;b3915,False,False,True,False,,0,gene_supported_only
 SKMtex,Shikimate transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
@@ -943,7 +923,6 @@ EX_pser__L_e,O-Phospho-L-serine exchange,exchange_demand,e,mapped_not_taxon,,,,F
 R5PP,Ribose 5-phosphate phosphatase,metabolic,c,mapped_not_taxon,,,b0675;b0822;b2293;b2690;b3697,False,False,True,False,,0,gene_supported_only
 EX_xmp_e,Xanthosine 5'-phosphate exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_damp_e,DAMP exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-CYSSADS,L-cysteine sulfinic acid desulfurase,metabolic,c,mapped_not_taxon,KEGG:R00863,EC:4.1.1.12;EC:4.4.1.1,b1680;b2810,False,False,True,True,Bacteria;Fungi;Land plants;Metazoa;Microbial eukaryotes,33,other_taxa_only
 EX_dimp_e,DIMP exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_isetac_e,Isethionic acid exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 AGM3PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide beta -1,4-N-acetylglucosaminidase",metabolic,c,mapped_not_taxon,,,b1107,False,False,True,False,,0,gene_supported_only
@@ -971,7 +950,6 @@ DGMPtex,DGMP transport via diffusion (extracellular to periplasm),transport,e;p,
 DTMPtex,DTMP transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 ACSERtpp,O-Acetyl-L-serine export via facilitated transport,transport,c;p,mapped_not_taxon,,,b1533;b2578,False,False,True,False,,0,gene_supported_only
 ACSERtex,O-Acetyl-L-serine transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
-LALDO3,L-Lactaldehyde:NADP+ 1-oxidoreductase,metabolic,c,mapped_not_taxon,KEGG:R02260,EC:1.1.1.283;EC:1.2.1.49,,False,False,False,True,Bacteria;Fungi;Microbial eukaryotes,11,other_taxa_only
 GDMANE,GDP-4-dehydro-6-deoxy-D-mannose epimerase,metabolic,c,mapped_not_taxon,,EC:5,b2052,False,False,True,False,,0,gene_supported_only
 LPLIPAL2ATG120,"Lysophospholipase L2 (acyltransferase, 2-acyl-glycerophosphoglycerol, n-C12:0)",metabolic,c,mapped_not_taxon,,,b3825,False,False,True,False,,0,gene_supported_only
 PLIPA1E140pp,"Phospholipase A1 (phosphatidylethanolamine, n-C14:0) (periplasm)",metabolic,p,mapped_not_taxon,,,b3821,False,False,True,False,,0,gene_supported_only
@@ -1148,7 +1126,6 @@ GLCtex_copy2,Glucose transport via diffusion (extracellular to periplasm),transp
 NAt3pp,Sodium transport out via proton antiport (cytoplasm to periplasm),transport,c;p,mapped_not_taxon,,,b0842;b1216,False,False,True,False,,0,gene_supported_only
 MINOHPtexi,Myo-inositol phosphate transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 12PPDRtpp,"(R)-Propane-1,2-diol facilitated transport (periplasm)",transport,c;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
-DHORDfum,Fumarate dependent DHORD,metabolic,c,mapped_not_taxon,KEGG:R01867,EC:1.3.98.1,,False,False,False,True,Archaea;Bacteria;Fungi;Microbial eukaryotes,48,other_taxa_only
 K2L4Aabcpp,KDO(2)-lipid IV A transport via ABC system (periplasm),metabolic,c;p,mapped_not_taxon,,,b0914,False,False,True,False,,0,gene_supported_only
 DSBCGT,DsbC:glutathione thiotransferase,metabolic,p,mapped_not_taxon,,,b2893,False,False,True,False,,0,gene_supported_only
 DSBGGT,DsbG:glutathione thiotransferase,metabolic,p,mapped_not_taxon,,,b0604,False,False,True,False,,0,gene_supported_only
@@ -1166,7 +1143,6 @@ COLIPAabcpp,Core oligosaccharide lipid A transport via ABC system (periplasm),me
 LPLIPAL1G141pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C14:1) (periplasm)",metabolic,p,mapped_not_taxon,,,b0494,False,False,True,False,,0,gene_supported_only
 LPLIPAL1G180pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C18:0) (periplasm)",metabolic,p,mapped_not_taxon,,,b0494,False,False,True,False,,0,gene_supported_only
 LPLIPAL1G181pp,"Lysophospholipase L1 (2-acylglycerophosphoglycerol, n-C18:1) (periplasm)",metabolic,p,mapped_not_taxon,,,b0494,False,False,True,False,,0,gene_supported_only
-ACONIs,Aconitate isomerase (spontaneous),metabolic,c,mapped_not_taxon,KEGG:R02244,EC:5.3.3.7,s0001,False,False,False,True,Bacteria,3,other_taxa_only
 F6Pt6_2pp,Fructose-6-phosphate transport via phosphate antiport (periplasm),transport,c;p,mapped_not_taxon,,,b3666,False,False,True,False,,0,gene_supported_only
 PPALtpp,Propanal transport via channel (periplasm),transport,c;p,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 GAM6Pt6_2pp,D-Glucosamine 6-phosphate transport via phosphate antiport (periplasm),transport,c;p,mapped_not_taxon,,,b3666,False,False,True,False,,0,gene_supported_only
@@ -1181,7 +1157,6 @@ CUtex,Copper (Cu+1) transport via diffusion (extracellular to periplasm),transpo
 PLIPA2G160pp,"Phospholipase A2 (phosphatidylglycerol, n-C16:0) (periplasm)",metabolic,p,mapped_not_taxon,,,b3821,False,False,True,False,,0,gene_supported_only
 PLIPA2G181pp,"Phospholipase A2 (phosphatidylglycerol, n-C18:1) (periplasm)",metabolic,p,mapped_not_taxon,,,b3821,False,False,True,False,,0,gene_supported_only
 SUCDi,Succinate dehydrogenase (irreversible),metabolic,c,mapped_not_taxon,,,b0721;b0722;b0723;b0724,False,False,True,False,,0,gene_supported_only
-FADRx2,FAD reductase,metabolic,c,mapped_not_taxon,KEGG:R09520,EC:1.5.1.30;EC:1.5.1.45,b2763;b2764,False,False,True,True,Bacteria;Metazoa;Microbial eukaryotes,14,other_taxa_only
 LPLIPAL1E141pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C14:1) (periplasm)",metabolic,p,mapped_not_taxon,,,b0494,False,False,True,False,,0,gene_supported_only
 12PPDRtex,"(R)-Propane-1,2-diol transport via diffusion (extracellular to periplasm)",transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 LPLIPAL1E160pp,"Lysophospholipase L1 (2-acylglycerophosphoethanolamine, n-C16:0) (periplasm)",metabolic,p,mapped_not_taxon,,,b0494,False,False,True,False,,0,gene_supported_only
@@ -1420,7 +1395,6 @@ CLt3_2pp,Chloride transport out via proton antiport (2:1) (periplasm),transport,
 EX_ppal_e,Propanal exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 POR5,Pyruvate synthase,metabolic,c,mapped_not_taxon,,,b0684;b1378;b2895,False,False,True,False,,0,gene_supported_only
 MTHTHFSs,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran synthesis (spontaneous)",metabolic,c,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
-SELGTHR,Selenate glutathione reductase,metabolic,c,mapped_not_taxon,KEGG:R09367,,,False,False,False,False,,0,no_evidence
 SELGTHR3,Selenate glutathione reductase III,metabolic,c,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 EX_slnt_e,Selenite exchange,exchange_demand,e,mapped_not_taxon,,,,False,False,False,False,,0,no_evidence
 MALCOAMT,Malonyl-CoA methyltransferase,metabolic,c,mapped_not_taxon,,,b0777,False,False,True,False,,0,gene_supported_only
@@ -1458,7 +1432,6 @@ FUSAtpp,Fusidic acid transport via TolC system,transport,c;e;p,mapped_not_taxon,
 APG3PAT181,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C18:1),metabolic,c,mapped_not_taxon,,,b3059,False,False,True,False,,0,gene_supported_only
 APH140,Acylphosphatase (C14:0),metabolic,c,mapped_not_taxon,,,b0968,False,False,True,False,,0,gene_supported_only
 APH160,Acylphosphatase (C16:0),metabolic,c,mapped_not_taxon,,,b0968,False,False,True,False,,0,gene_supported_only
-EPMEACPR,Enoylpimeloyl-[ACP] methyl ester reductase,metabolic,c,mapped_not_taxon,KEGG:R10122,EC:1.3.1.10,b1288,False,False,True,True,Bacteria;Fungi,6,other_taxa_only
 RFAMPtex,Rifampin transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
 MINCYCtex,Minocycline transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 MINCYCtpp,Minocycline transport via TolC system,transport,c;e;p,mapped_not_taxon,,,b0462;b0463;b2470;b3035,False,False,True,False,,0,gene_supported_only
@@ -1471,7 +1444,6 @@ S2FE2SS,SUF [2Fe-2S] Synthesis,metabolic,c,mapped_not_taxon,,,b1679;b1680;b1681;
 S4FE4SR,SUF [4Fe-4S] Reduction,metabolic,c,mapped_not_taxon,,,b1681;b1682;b1683,False,False,True,False,,0,gene_supported_only
 SELtex,Selenate transport via diffusion (extracellular to periplasm),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
 SELR,Selenate reductase,metabolic,c,mapped_not_taxon,,,b1587;b1588;b1589;b1590,False,False,True,False,,0,gene_supported_only
-EGMEACPR,Enoylglutaryl-[ACP] methyl ester reductase,metabolic,c,mapped_not_taxon,KEGG:R10118,EC:1.3.1.10,b1288,False,False,True,True,Bacteria;Fungi,6,other_taxa_only
 OPMEACPR,3-Oxo-pimeloyl-[ACP] methyl ester reductase,metabolic,c,mapped_not_taxon,,,b1093,False,False,True,False,,0,gene_supported_only
 ETOHtrpp,Ethanol reversible transport via diffusion (periplasm),transport,c;p,mapped_not_taxon,,,s0001,False,False,False,False,,0,no_evidence
 REPHACCOAI,"Ring 1,2-epoxyphenylacetyl-CoA isomerase (oxepin-CoA forming)",metabolic,c,mapped_not_taxon,,,b1394,False,False,True,False,,0,gene_supported_only
@@ -1688,7 +1660,6 @@ I2FE2SR,ISC [2Fe-2S] regeneration,metabolic,c,mapped_not_taxon,,,b2529;b2530,Fal
 GAPP,Glyceraldehyde-3-phosphate phosphatase,metabolic,c,mapped_not_taxon,,,b1727,False,False,True,False,,0,gene_supported_only
 METGLCURt2pp,1-O-methyl-Beta-D-glucuronate transport via proton symport (periplasm),transport,c;p,mapped_not_taxon,,,b1616,False,False,True,False,,0,gene_supported_only
 METGLCURtex,1-O-methyl-Beta-D-glucuronate via diffusion (extracellular),transport,e;p,mapped_not_taxon,,,b0241;b0929;b1377;b2215,False,False,True,False,,0,gene_supported_only
-INOSTO,Myo-Inositol:oxygen oxidoreductase,metabolic,c,mapped_not_taxon,KEGG:R01184,EC:1.13.99.1,b3488,False,False,True,True,Fungi;Land plants;Metazoa;Microbial eukaryotes,19,other_taxa_only
 THZPSN3,Thiazole phosphate synthesis,metabolic,c,mapped_not_taxon,,,b0423;b2530;b3990;b3992;b4407,False,False,True,False,,0,gene_supported_only
 HPYRP,3-phosphohydroxypyruvate phosphatase,metabolic,c,mapped_not_taxon,,,b1813,False,False,True,False,,0,gene_supported_only
 PSURIK,Pseudouridine kinase,metabolic,c,mapped_not_taxon,,,b2166,False,False,True,False,,0,gene_supported_only

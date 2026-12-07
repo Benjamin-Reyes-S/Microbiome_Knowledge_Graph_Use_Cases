@@ -1,6 +1,4 @@
 id,taxon_group,n_proteins,n_taxa
-EC:1.1.1.381,Fungi,2,3
-EC:1.1.1.381,Bacteria,6,7
 EC:1.6.5.9,Bacteria,20,22
 EC:1.6.5.9,Land plants,11,2
 EC:1.6.5.9,Fungi,6,5

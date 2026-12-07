@@ -5,7 +5,8 @@ Scripts import these strings and run them unchanged (read-only, see common.cyphe
 Parameter  $h = 'NCBITaxon:9606' (Homo sapiens).
 Pattern of each section:  *_NODES  -> every KG node of the type (+ matching ids/xrefs), one row per node
                           route R*/G*  -> nodes connected to human by that route (id [, n_support])
-Routes are never merged; strong = R1, R2, G1, G2, G3 (G3 = direct Gene-BELONGS_TO->Taxon edge); weak or supporting routes are reported separately.
+Routes are never merged in the KG tables (one column per route). For the match in 03 EVERY route counts as human evidence: reactions R1, R2, R3, R3b, R4 or
+the model EC with a human protein (E_human); genes G1, G2, G3 (G3 = direct Gene-BELONGS_TO->Taxon edge). 03 reports which route(s) gave each match.
 Taxon edges: Protein -BELONGS_TO-> Taxon (main), Gene(NCBIGene/EMBLCDS/LocusTag) -BELONGS_TO-> Taxon (8,694 human NCBIGene nodes), Gene -ENCODES-> Protein.
 Transcript has NO human nodes in this KG. MetabolicModel / ModelGene (BIGG.MODEL, BIGG.GENE) are NOT used.
 

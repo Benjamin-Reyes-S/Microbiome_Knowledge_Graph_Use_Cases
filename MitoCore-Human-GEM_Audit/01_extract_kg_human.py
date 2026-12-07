@@ -51,7 +51,8 @@ r["bigg_ids"], r["metanetx_ids"] = r.bigg_ids.map(join), r.metanetx_ids.map(join
 r = add_routes(r, q.REACTIONS, {"R1_enzyme_protein": "R1_enzyme_protein", "R2_ko_protein": "R2_ko_protein",
                                 "R3_module_pathway": "R3_module_pathway", "R3b_pathway_direct": "R3b_pathway_direct",
                                 "R4_ko_hsa_gene": "R4_ko_hsa_gene"})
-r["strong_human"] = r.R1_enzyme_protein | r.R2_ko_protein
+r["strong_human"] = r.R1_enzyme_protein | r.R2_ko_protein                                                   # enzyme / ortholog routes only
+r["human_any"] = r.R1_enzyme_protein | r.R2_ko_protein | r.R3_module_pathway | r.R3b_pathway_direct | r.R4_ko_hsa_gene   # ANY query route (used by 03)
 r.to_csv(c.RESULTS / "KG_human_reactions.csv", index=False)
 write_xref(q.REACTIONS, ["R_XREF_BIGG", "R_XREF_METANETX"], "KG_xref_reactions.csv")
 

@@ -1,5 +1,5 @@
 """Diagram of every KG mapping query of kg_queries.py (reactions and genes only), one row per route: node boxes and typed edges.
-Reads nothing from the KG; the route table below mirrors kg_queries.py. Writes figures/fig11_query_paths.png and .svg."""
+Reads nothing from the KG; the route table below mirrors kg_queries.py. Writes figures/fig11_query_paths.png."""
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 import plotstyle as ps
@@ -8,17 +8,17 @@ COL = {"Reaction": "#eb6834", "Enzyme": "#1baf7a", "KeggOrthology": "#1baf7a", "
        "Taxon": "#7a5cc4", "Module": "#9a9a95", "Pathway": "#9a9a95"}
 # (id, caption, [nodes], [edge labels], edge direction ('>' left->right, '<' right->left), note)
 REACT = [
- ("R1", "enzyme route (strong)", ["Reaction", "Enzyme", "Protein", "Taxon"], ["CATALYZED_BY", "HAS_EC", "BELONGS_TO"], ">< >".replace(" ", ""), ""),
- ("R2", "ortholog route (strong)", ["Reaction", "KeggOrthology", "Protein", "Taxon"], ["CATALYZED_BY", "MEMBER_OF", "BELONGS_TO"], "><>", "sparse in this KG (20,639 Protein-KO edges)"),
- ("E_human", "model EC matched directly (strong)", ["Enzyme", "Protein", "Taxon"], ["HAS_EC", "BELONGS_TO"], "<>", ""),
- ("R3", "module-pathway (weak)", ["Reaction", "Module", "Pathway", "Taxon"], ["HAS_REACTION", "PART_OF", "HAS_PATHWAY"], "<><", "supporting only"),
- ("R3b", "direct pathway (weak)", ["Reaction", "Pathway", "Taxon"], ["PARTICIPATES_IN", "HAS_PATHWAY"], "><", "supporting only"),
- ("R4", "KO <- KEGG hsa gene (supporting)", ["Reaction", "KeggOrthology", "Gene"], ["CATALYZED_BY", "MEMBER_OF"], "><", "Gene.id starts with KEGG:hsa: (no taxon edge)"),
+ ("R1", "enzyme route", ["Reaction", "Enzyme", "Protein", "Taxon"], ["CATALYZED_BY", "HAS_EC", "BELONGS_TO"], ">< >".replace(" ", ""), ""),
+ ("R2", "ortholog route", ["Reaction", "KeggOrthology", "Protein", "Taxon"], ["CATALYZED_BY", "MEMBER_OF", "BELONGS_TO"], "><>", "sparse in this KG (20,639 Protein-KO edges)"),
+ ("E_human", "model EC matched directly", ["Enzyme", "Protein", "Taxon"], ["HAS_EC", "BELONGS_TO"], "<>", ""),
+ ("R3", "module-pathway", ["Reaction", "Module", "Pathway", "Taxon"], ["HAS_REACTION", "PART_OF", "HAS_PATHWAY"], "<><", "all routes count as human evidence"),
+ ("R3b", "direct pathway", ["Reaction", "Pathway", "Taxon"], ["PARTICIPATES_IN", "HAS_PATHWAY"], "><", "all routes count as human evidence"),
+ ("R4", "KO <- KEGG hsa gene", ["Reaction", "KeggOrthology", "Gene"], ["CATALYZED_BY", "MEMBER_OF"], "><", "Gene.id starts with KEGG:hsa: (no taxon edge)"),
 ]
 GENES = [
- ("G1", "UniProt id (strong)", ["Protein", "Taxon"], ["BELONGS_TO"], ">", ""),
- ("G2", "Gene encodes protein (strong)", ["Gene", "Protein", "Taxon"], ["ENCODES", "BELONGS_TO"], ">>", "Gene = NCBIGene:<entrez>"),
- ("G3", "Gene taxon edge (strong, direct)", ["Gene", "Taxon"], ["BELONGS_TO"], ">", "8,694 human NCBIGene nodes"),
+ ("G1", "UniProt id", ["Protein", "Taxon"], ["BELONGS_TO"], ">", ""),
+ ("G2", "Gene encodes protein", ["Gene", "Protein", "Taxon"], ["ENCODES", "BELONGS_TO"], ">>", "Gene = NCBIGene:<entrez>"),
+ ("G3", "Gene taxon edge (direct edge)", ["Gene", "Taxon"], ["BELONGS_TO"], ">", "8,694 human NCBIGene nodes"),
 ]
 X0, DX, W, H, DY = 4.2, 3.0, 2.2, 0.62, 1.0
 
@@ -57,5 +57,4 @@ section("GENES  (script 01 -> match 03)")
 for r in GENES: route(*r)
 fig.suptitle("KG paths used to give Human-GEM reactions and genes a human taxon (Taxon = NCBITaxon:9606, KG port 8044)", x=0.01, ha="left", fontsize=12)
 fig.savefig(c_out := ps.FIGURES / "fig11_query_paths.png", dpi=150, bbox_inches="tight")
-fig.savefig(ps.FIGURES / "fig11_query_paths.svg", bbox_inches="tight")
 print("figure:", c_out)
