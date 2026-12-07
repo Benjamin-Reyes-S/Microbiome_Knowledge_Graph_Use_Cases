@@ -16,7 +16,8 @@ echo "KG endpoint: $NEO4J_URL"
 
 # 02 first: 01 looks up only the model's gene ids in the KG
 for s in 02_extract_model.py 01_extract_kg_human.py 03_match_model_to_kg.py \
-         04_rescue_unmatched_reactions.py 05_xref_profile_unmatched.py; do
+         04_rescue_unmatched_reactions.py 05_xref_profile_unmatched.py \
+         06_plot_query_paths.py; do
     echo "=== $s ==="
     python "$s"
 done

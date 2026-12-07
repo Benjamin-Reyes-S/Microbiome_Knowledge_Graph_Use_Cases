@@ -1,15 +1,14 @@
-"""Match MitoCore genes, reactions and metabolites to the human components of the KG (the six CSVs of 01/02), then show what
+"""Match MitoCore genes and reactions to the human components of the KG (the CSVs of 01/02; metabolites are not part of the audit), then show what
 does NOT match and which reaction types / subsystems those are.
 
-Match levels (same wording for all three entity types):
+Match levels (same wording for both entity types):
   matched_human      the entity maps to a KG node that has a STRONG human route
   mapped_not_human   the entity maps to a KG node, but the KG has no strong human route for it
   unmappable         no identifier of the entity exists in the KG
-Strong routes: reactions R1/R2 (KEGG id) or human EC (exact id), genes G1 (UniProt Protein is human), metabolites M1a/M1b/M3.
+Strong routes: reactions R1/R2 (KEGG id) or human EC (exact id), genes G1 (UniProt Protein is human), G2 (Gene ENCODES human Protein), G3 (Gene BELONGS_TO human).
 Identifiers used for the match (all exact; an id counts when ANY KG node carrying it has a strong human route):
   reactions    KEGG R id, EC, BiGG reaction id, MetaNetX reaction id   (BiGG / MetaNetX are ARRAYS in the KG: one model id can hit several
                 nodes, KEGG:R.. and/or BIGG.R:..; see KG_xref_reactions.csv; BIGG.R nodes have no human route of their own)
-  metabolites  KEGG C id, ChEBI id, BiGG metabolite id, MetaNetX chemical id   (union over the compartment copies of a unique compound)
   `status_kegg_ec` keeps the old KEGG+EC-only status of the reactions, to show what the new identifiers add.
 Rescue attempts (weaker evidence) are in 04.
 """
@@ -19,9 +18,9 @@ import kg_queries as q
 import plotstyle as ps
 
 R = c.RESULTS
-mr, mg, mm = (pd.read_csv(R / f"Model_{n}.csv").fillna("") for n in ("reactions", "genes", "metabolites"))
-kr, kg, km = (pd.read_csv(R / f"KG_human_{n}.csv", low_memory=False).fillna("") for n in ("reactions", "genes", "metabolites"))
-xr, xm = (pd.read_csv(R / f"KG_xref_{n}.csv").fillna("") for n in ("reactions", "metabolites"))
+mr, mg = (pd.read_csv(R / f"Model_{n}.csv").fillna("") for n in ("reactions", "genes"))
+kr, kg, kp = (pd.read_csv(R / f"KG_human_{n}.csv", low_memory=False).fillna("") for n in ("reactions", "genes", "proteins"))
+xr = pd.read_csv(R / "KG_xref_reactions.csv").fillna("")
 xmap = lambda x, ns: x[x.namespace == ns].groupby("xref").id.apply(list).to_dict()      # xref -> all KG nodes carrying it (1:n)
 hit = lambda ids, d: sorted({n for i in ids for n in d.get(i, [])})
 split = lambda s: [x for x in s.split(";") if x]
@@ -29,45 +28,21 @@ STATUS = ["matched_human", "mapped_not_human", "unmappable"]
 
 # ---------------- genes ----------------
 kg_gene_strong = dict(zip(kg.id, kg.strong_human.astype(bool)))
+kg_prot_strong = dict(zip(kp.id, kp.strong_human.astype(bool)))
 accs = sorted({u.split(":")[1] for s in mg.uniprot for u in split(s)})
 prot = {}
 for i in range(0, len(accs), 500):
     for row in c.cypher(q.GENES["P_by_uniprot"], ids=accs[i:i + 500]):
         prot[row["uniprot"]] = c.HUMAN in row["taxa"]
 mg["in_kg_gene"] = mg.kg_gene.map(lambda s: any(x in kg_gene_strong for x in split(s)))
-mg["G1_human_gene"] = mg.kg_gene.map(lambda s: any(kg_gene_strong.get(x, False) for x in split(s)))
+mg["G_gene_human"] = mg.kg_gene.map(lambda s: any(kg_gene_strong.get(x, False) for x in split(s)))     # G2 or G3
+mg["G1_uniprot_human"] = mg.uniprot.map(lambda s: any(kg_prot_strong.get(x, False) for x in split(s)))
 mg["uniprot_in_kg"] = mg.uniprot.map(lambda s: any(u.split(":")[1] in prot for u in split(s)))
-mg["uniprot_human"] = mg.uniprot.map(lambda s: any(prot.get(u.split(":")[1], False) for u in split(s)))
 mg["status"] = "unmappable"
 mg.loc[mg.in_kg_gene | mg.uniprot_in_kg, "status"] = "mapped_not_human"
-mg.loc[mg.G1_human_gene | mg.uniprot_human, "status"] = "matched_human"
+mg.loc[mg.G_gene_human | mg.G1_uniprot_human, "status"] = "matched_human"
 mg.to_csv(R / "match_genes.csv", index=False)
 gene_ok = set(mg.id[mg.status == "matched_human"])
-
-# ---------------- metabolites (one row per unique compound; compartment copies collapsed, ids = union over the copies) ----------------
-kc = km.set_index("id")
-u = mm.drop_duplicates("unique_id").copy()
-NS = {"kegg": ("kegg_compound", None), "chebi": ("chebi", "chebi"), "bigg": ("bigg_metabolite", "bigg.metabolite"),
-      "mnx": ("metanetx_chemical", "metanetx.chemical")}
-for tag, (col, ns) in NS.items():
-    u[col] = u.unique_id.map(mm.groupby("unique_id")[col].agg(lambda s: ";".join(sorted({x for v in s for x in split(v)}))))
-    d = None if ns is None else xmap(xm, ns)
-    nodes = u[col].map(lambda s: [x for x in split(s) if x in kc.index] if d is None else hit(split(s), d))
-    u[f"{tag}_nodes"] = nodes.map(";".join)
-    u[f"{tag}_in_kg"] = nodes.map(bool)
-    u[f"{tag}_human"] = nodes.map(lambda l: any(bool(kc.strong_human.get(x, False)) for x in l))
-u["in_kg"] = u[[f"{t}_in_kg" for t in NS]].any(axis=1)
-u["M1_human"] = u[[f"{t}_human" for t in NS]].any(axis=1)
-u["M2_pathway"] = u[[f"{t}_nodes" for t in NS]].apply(lambda r: any(bool(kc.M2_pathway.get(x, False)) for v in r for x in split(v)), axis=1)
-u["has_kegg_id"] = u.kegg_compound != ""
-u["has_any_kg_id"] = u[[v[0] for v in NS.values()]].ne("").any(axis=1)
-u["status_kegg"] = "unmappable"
-u.loc[u.kegg_in_kg, "status_kegg"] = "mapped_not_human"
-u.loc[u.kegg_human, "status_kegg"] = "matched_human"
-u["status"] = "unmappable"
-u.loc[u.in_kg, "status"] = "mapped_not_human"
-u.loc[u.M1_human, "status"] = "matched_human"
-u.to_csv(R / "match_metabolites.csv", index=False)
 
 # ---------------- reactions ----------------
 kr_idx = kr.set_index("id")
@@ -98,7 +73,7 @@ mr.to_csv(R / "match_reactions.csv", index=False)
 
 # ---------------- summary ----------------
 summ = []
-for ent, d in (("genes", mg), ("reactions", mr), ("metabolites (unique)", u)):
+for ent, d in (("genes", mg), ("reactions", mr)):
     vc = d.status.value_counts()
     summ.append(dict(entity=ent, total=len(d), **{s: int(vc.get(s, 0)) for s in STATUS},
                      pct_matched_human=round(100 * vc.get("matched_human", 0) / len(d), 1)))
@@ -107,17 +82,13 @@ summ.to_csv(R / "match_summary.csv", index=False)
 print(summ.to_string(index=False))
 gain = pd.DataFrame([
     dict(entity="reactions", ids="KEGG+EC only", matched_human=int((mr.status_kegg_ec == "matched_human").sum()), mapped=int((mr.status_kegg_ec != "unmappable").sum())),
-    dict(entity="reactions", ids="+ BiGG + MetaNetX", matched_human=int((mr.status == "matched_human").sum()), mapped=int((mr.status != "unmappable").sum())),
-    dict(entity="metabolites", ids="KEGG only", matched_human=int((u.status_kegg == "matched_human").sum()), mapped=int((u.status_kegg != "unmappable").sum())),
-    dict(entity="metabolites", ids="+ ChEBI + BiGG + MetaNetX", matched_human=int((u.status == "matched_human").sum()), mapped=int((u.status != "unmappable").sum()))])
+    dict(entity="reactions", ids="+ BiGG + MetaNetX", matched_human=int((mr.status == "matched_human").sum()), mapped=int((mr.status != "unmappable").sum()))])
 gain.to_csv(R / "match_id_gain.csv", index=False)
 print("\nwhat the new identifiers add:\n", gain.to_string(index=False))
 print("reactions: model ids hitting >1 KG node  BiGG", int(mr.bigg_nodes.str.contains(";").sum()), "| MetaNetX", int(mr.mnx_nodes.str.contains(";").sum()),
       "| mapped only to a BIGG.R node (no human route possible):", int((mr.bigg_in_kg & ~mr.kegg_in_kg & ~mr.ec_in_kg & ~mr.bigg_human & ~mr.mnx_human).sum()))
-print("metabolites human per identifier:", {t: int(u[f"{t}_human"].sum()) for t in NS}, "| in KG:", {t: int(u[f"{t}_in_kg"].sum()) for t in NS})
-print("\ngenes: in KG as gene node", int(mg.in_kg_gene.sum()), "| human via KG gene", int(mg.G1_human_gene.sum()),
-      "| UniProt is human Protein", int(mg.uniprot_human.sum()))
-print("metabolites: with KEGG id", int(u.has_kegg_id.sum()), "of", len(u), "| with any KG-usable id", int(u.has_any_kg_id.sum()), "| in KG (any id)", int(u.in_kg.sum()))
+print("\ngenes: in KG as gene node", int(mg.in_kg_gene.sum()), "| human via KG gene (G2/G3)", int(mg.G_gene_human.sum()),
+      "| human via UniProt Protein (G1)", int(mg.G1_uniprot_human.sum()))
 print("reactions by route:", mr[mr.status == "matched_human"].route.value_counts().to_dict(), "| gene-supported among unmatched:",
       int(mr[mr.status != "matched_human"].gene_human.sum()))
 

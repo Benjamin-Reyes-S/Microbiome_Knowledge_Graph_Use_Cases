@@ -81,13 +81,6 @@ RETURN e.id AS id, count(DISTINCT CASE WHEN t.id IN $taxa THEN p END) AS n_suppo
 """
 
 # --- evidence for rescue / other taxa (script 04); batch with $ids ----------------------------------------------------
-# compounds of every Reaction node (to match a model reaction by its participants)
-REACTIONS["R_compounds"] = """
-MATCH (r:Reaction)
-OPTIONAL MATCH (r)-[:HAS_REACTANT|HAS_PRODUCT]->(x:Compound)
-RETURN r.id AS id, collect(DISTINCT x.id) AS compounds
-"""
-
 # EC ids -> taxon groups of the proteins annotated with them, EXCLUDING the target taxa (other-taxa evidence)
 REACTIONS["E_other_taxa"] = """
 UNWIND $ids AS i

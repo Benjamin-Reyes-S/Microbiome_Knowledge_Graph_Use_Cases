@@ -4,8 +4,6 @@ links them to OTHER taxa.
 Rescue attempts (each is its own column, none is merged into the strict match of 03):
   copy          same compartment-free stoichiometry as a reaction that 03 matched (a compartment copy)      [proxy for human]
   ec_hier       partial EC (e.g. EC:2.4.1.-) with a human enzyme below it in the EC hierarchy (Enzyme-CHILD_OF->Enzyme)
-  participants  all non-ubiquitous compounds of the reaction (KEGG ids) equal the compound set of one KG Reaction node,
-                which has a strong human route (R1/R2)                                                        [proxy for human]
   gene          at least one GPR gene is human in the KG (G1): supports the reaction but does not identify it
 Other taxa: proteins of non-human taxa annotated with the reaction's EC (Enzyme) or KEGG reaction (via KO), grouped by Protein.taxon_group.
 """
@@ -16,10 +14,8 @@ import plotstyle as ps
 
 R = c.RESULTS
 mr = pd.read_csv(R / "match_reactions.csv").fillna("")
-mm = pd.read_csv(R / "match_metabolites.csv").fillna("")
 kr = pd.read_csv(R / "KG_human_reactions.csv").fillna("")
 split = lambda s: [x for x in s.split(";") if x] if isinstance(s, str) else []
-UBIQ = {"KEGG:C00001", "KEGG:C00080"}                       # water, proton (not decisive for reaction identity)
 
 un = mr[mr.status != "matched_human"].copy()
 print(f"unmatched reactions: {len(un)} of {len(mr)}")
@@ -39,38 +35,11 @@ for e in human_ec:
         anc.add(e)
 un["ec_hier"] = un.ec.map(lambda s: any(e.endswith("-") and e in anc for e in split(s)))
 
-# ---- participants: compound-set equality with a KG reaction ----
-kgc = {x["id"]: set(x["compounds"]) - UBIQ for x in c.cypher(q.REACTIONS["R_compounds"])}
-by_set = {}
-for rid, s in kgc.items():
-    if len(s) >= 2:
-        by_set.setdefault(frozenset(s), []).append(rid)
-uid2k = {r.unique_id: set(split(r.kegg_compound)) for r in mm.itertuples()}
-strong = set(kr.id[kr.strong_human.astype(bool)])
-
-
-def participants(r):
-    if r.reaction_class not in ("metabolic", "isolated"):
-        return []
-    ks = set()
-    for uid in split(r.uids):
-        k = uid2k.get(uid, set())
-        if k and k <= UBIQ:
-            continue
-        if not k:
-            return []                                        # a non-ubiquitous metabolite has no KEGG id -> set incomplete
-        ks |= k
-    return by_set.get(frozenset(ks - UBIQ), []) if len(ks - UBIQ) >= 2 else []
-
-
-un["part_cands"] = un.apply(participants, axis=1)
-un["participants"] = un.part_cands.map(lambda l: any(x in strong for x in l))
-un["part_cands"] = un.part_cands.map(";".join)
 un["gene"] = un.gene_human.astype(bool)
 
 # ---- other taxa ----
 ecs = sorted({e for s in un.ec for e in split(s)} & set(enz.id))
-kegg_ids = sorted({k for s in un.kegg_reaction for k in split(s)} | {k for s in un.part_cands for k in split(s)})
+kegg_ids = sorted({k for s in un.kegg_reaction for k in split(s)})
 
 
 def batched(name, ids, n=100):
@@ -95,7 +64,7 @@ def other(r):
     g, n = set(), 0
     for e in split(r.ec):
         g |= groups_ec.get(e, set()); n += int(prot_ec.get(e, 0))
-    for k in split(r.kegg_reaction) + split(r.part_cands):
+    for k in split(r.kegg_reaction):
         g |= groups_k.get(k, set()); n += int(prot_k.get(k, 0))
     return pd.Series(dict(other_taxa_groups=";".join(sorted(g)), other_taxa_proteins=n))
 
@@ -105,13 +74,13 @@ un["other_taxa"] = un.other_taxa_groups != ""
 
 # ---- final category (first applicable) ----
 CAT = ["rescued_human_proxy", "other_taxa_only", "gene_supported_only", "no_evidence"]
-NICE = {"rescued_human_proxy": "human by proxy (copy / EC hierarchy / participants)", "other_taxa_only": "KG knows it in other taxa only",
+NICE = {"rescued_human_proxy": "human by proxy (copy / EC hierarchy)", "other_taxa_only": "KG knows it in other taxa only",
         "gene_supported_only": "only a human GPR gene supports it", "no_evidence": "no KG evidence"}
 COL = {"rescued_human_proxy": "#2a78d6", "other_taxa_only": "#eb6834", "gene_supported_only": "#1baf7a", "no_evidence": "#9a9a95"}
 
 
 def final(r):
-    if r["copy"] or r.ec_hier or r.participants: return "rescued_human_proxy"
+    if r["copy"] or r.ec_hier: return "rescued_human_proxy"
     if r.other_taxa: return "other_taxa_only"
     if r.gene: return "gene_supported_only"
     return "no_evidence"
@@ -119,14 +88,14 @@ def final(r):
 
 un["final_category"] = un.apply(final, axis=1)
 cols = ["id", "name", "subsystem", "reaction_class", "compartments", "status", "kegg_reaction", "ec", "genes", "copy", "ec_hier",
-        "participants", "part_cands", "gene", "other_taxa", "other_taxa_groups", "other_taxa_proteins", "final_category"]
+        "gene", "other_taxa", "other_taxa_groups", "other_taxa_proteins", "final_category"]
 un[cols].to_csv(R / "unmatched_reactions.csv", index=False)
 
 # ---- summaries ----
 ct = pd.crosstab(un.reaction_class, un.final_category).reindex(columns=CAT, fill_value=0)
 ct["total"] = ct.sum(axis=1)
 ct.to_csv(R / "rescue_summary.csv")
-print("\nrescue flags among unmatched:", {k: int(un[k].sum()) for k in ("copy", "ec_hier", "participants", "gene", "other_taxa")})
+print("\nrescue flags among unmatched:", {k: int(un[k].sum()) for k in ("copy", "ec_hier", "gene", "other_taxa")})
 print("\n", ct.to_string())
 tg = un[un.other_taxa].other_taxa_groups.map(split).explode().value_counts()
 tg.rename_axis("taxon_group").reset_index(name="n_reactions").to_csv(R / "other_taxa_groups_summary.csv", index=False)
