@@ -1,0 +1,561 @@
+id,name,reaction_class,path
+EX_2hb_e,EX_2hb_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ac_e,EX_ac_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_acac_e,EX_acac_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_akg_e,EX_akg_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ala_B_e,EX_ala_B_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ala_L_e,EX_ala_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_arg_L_e,EX_arg_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_argsuc_e,EX_argsuc_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_asn_L_e,EX_asn_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_asp_L_e,EX_asp_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_bhb_e,EX_bhb_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_bilirub_e,EX_bilirub_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_biomass_e,EX_biomass_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_but_e,EX_but_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_chol_e,EX_chol_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_cit_e,EX_cit_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_citr_L_e,EX_citr_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_co_e,EX_co_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_co2_e,EX_co2_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_creat_e,EX_creat_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_cyan_e,EX_cyan_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_cys_L_e,EX_cys_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_etoh_e,EX_etoh_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_fe2_e,EX_fe2_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_for_e,EX_for_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_fum_e,EX_fum_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_glc_D_e,EX_glc_D_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_gln_L_e,EX_gln_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_glu_L_e,EX_glu_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_gly_e,EX_gly_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_glyc_e,EX_glyc_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_h_e,EX_h_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_h2o_e,EX_h2o_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_HC00250_e,EX_HC00250_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_hco3_e,EX_hco3_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_hdca_e,EX_hdca_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_his_L_e,EX_his_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_icit_e,EX_icit_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ile_L_e,EX_ile_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_lac_L_e,EX_lac_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_leu_L_e,EX_leu_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_lys_L_e,EX_lys_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_mal_L_e,EX_mal_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_mercplac_e,EX_mercplac_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_met_L_e,EX_met_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_nad_e,EX_nad_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_nadh_e,EX_nadh_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_nh4_e,EX_nh4_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_no_e,EX_no_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_o2_e,EX_o2_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_oaa_e,EX_oaa_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_pchol_hs_e,EX_pchol_hs_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_pcreat_e,EX_pcreat_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_pe_hs_e,EX_pe_hs_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_phe_L_e,EX_phe_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_pi_e,EX_pi_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ppa_e,EX_ppa_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_pro_L_e,EX_pro_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ps_hs_e,EX_ps_hs_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_ser_L_e,EX_ser_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_so3_e,EX_so3_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_succ_e,EX_succ_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_tcynt_e,EX_tcynt_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_thr_L_e,EX_thr_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_trp_L_e,EX_trp_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_tsul_e,EX_tsul_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_tyr_L_e,EX_tyr_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_urea_e,EX_urea_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_val_L_e,EX_val_L_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+EX_fol_e,EX_fol_e,exchange_demand,All reactions > Non-metabolic > exchange_demand
+OF_ATP_MitoCore,R_OF_ATP_MitoCore Maximum ATP production (ATP hydrolysis),artificial,All reactions > Non-metabolic > artificial
+OF_HEME_MitoCore,R_OF_HEME_MitoCore Maximum Heme production,artificial,All reactions > Non-metabolic > artificial
+OF_LIPID_MitoCore,R_OF_LIPID_MitoCore Maximum lipid synthesis (Mito Inner Membrane),artificial,All reactions > Non-metabolic > artificial
+OF_PROTEIN_MitoCore,R_OF_PROTEIN_MitoCore Maxmium production of amino acids for protein synthesis,artificial,All reactions > Non-metabolic > artificial
+HEX1,R_HEX1 ATP + alpha-D-Glucose --> ADP + alpha-D-Glucose 6-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+G6PPer,R_G6PPer alpha-D-Glucose 6-phosphate + H2O --> alpha-D-Glucose + Orthophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGI,R_PGI alpha-D-Glucose 6-phosphate --> beta-D-Fructose 6-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PFK,"R_PFK ATP + beta-D-Fructose 6-phosphate --> ADP + beta-D-Fructose 1,6-bisphosphate",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FBP,"R_FBP beta-D-Fructose 1,6-bisphosphate + H2O --> beta-D-Fructose 6-phosphate + Orthophosphate",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FBA,"R_FBA beta-D-Fructose 1,6-bisphosphate --> Glycerone phosphate + D-Glyceraldehyde 3-phosphate",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TPI,R_TPI D-Glyceraldehyde 3-phosphate --> Glycerone phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GAPD,R_GAPD D-Glyceraldehyde 3-phosphate + Orthophosphate + NAD+ --> 3-Phospho-D-glyceroyl phosphate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGK,R_PGK ATP + 3-Phospho-D-glycerate --> ADP + 3-Phospho-D-glyceroyl phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGM,R_PGM 2-Phospho-D-glycerate --> 3-Phospho-D-glycerate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ENO,R_ENO 2-Phospho-D-glycerate --> Phosphoenolpyruvate + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PYK,R_PYK ADP + Phosphoenolpyruvate --> ATP + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0122,R_r0122  GDP + Phosphoenolpyruvate --> GTP + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PEPCK,R_PEPCK GTP + oxaloacetate --> GDP + phosphoenolpyruvate + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LDH_L,R_LDH_L (S)-Lactate + NAD+ --> Pyruvate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+G6PDH2r,"R_G6PDH2r beta-D-Glucose 6-phosphate + NADP+ --> D-Glucono-1,5-lactone 6-phosphate + NADPH + H+",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGL,"R_PGL D-Glucono-1,5-lactone 6-phosphate + H2O --> 6-Phospho-D-gluconate",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GND,R_GND 6-Phospho-D-gluconate + NADP+ --> D-Ribulose 5-phosphate + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+RPI,R_RPI D-Ribose 5-phosphate --> D-Ribulose 5-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+RPE,R_RPE D-Ribulose 5-phosphate --> D-Xylulose 5-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TKT1,R_TKT1 D-Ribose 5-phosphate + D-Xylulose 5-phosphate --> Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TALA,R_TALA Sedoheptulose 7-phosphate + D-Glyceraldehyde 3-phosphate --> D-Erythrose 4-phosphate + beta-D-Fructose 6-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TKT2,R_TKT2 D-Erythrose 4-phosphate + D-Xylulose 5-phosphate --> beta-D-Fructose 6-phosphate + D-Glyceraldehyde 3-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PDHm,R_PDHm Pyruvate + CoA + NAD+ --> Acetyl-CoA + CO2 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CSm,R_CSm Acetyl-CoA + H2O + Oxaloacetate --> Citrate + CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACONTm,R_ACONTm Citrate -> Isocitrate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ICDHxm,R_ICDHxm Isocitrate + NAD(+) = 2-oxoglutarate + CO(2) + NADH,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ICDHyrm,R_ICDHyrm Isocitrate + NADP(+) -> 2-oxoglutarate + CO(2) + NADPH,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AKGDm,R_AKGDm 2-Oxoglutarate + CoA + NAD+ --> Succinyl-CoA + CO2 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+SUCOAS1m,R_SUCOAS1m GTP + Succinate + CoA --> GDP + Orthophosphate + Succinyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+SUCOASm,R_SUCOASm ATP + Succinate + CoA --> ADP + Orthophosphate + Succinyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FUMm,R_FUMm Fumarate + H2O --> (S)-Malate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MDHm,R_MDHm (S)-Malate + NAD+ --> Oxaloacetate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CI_MitoCore,R_CI_MitoCore NADH dehydrogenase,transport,All reactions > Non-metabolic > transport
+CII_MitoCore,R_CII_MitoCore succinate dehydrogenase,transport,All reactions > Non-metabolic > transport
+CIII_MitoCore,R_CIII_MitoCore cytochrome c reductase,transport,All reactions > Non-metabolic > transport
+CIV_MitoCore,R_CIV_MitoCore cytochrome c oxidase,transport,All reactions > Non-metabolic > transport
+CV_MitoCore,R_CV_MitoCore ATP synthase,transport,All reactions > Non-metabolic > transport
+PEPCKm,R_PEPCKm GTP + Oxaloacetate --> GDP + Phosphoenolpyruvate + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PCm,R_PCm ATP + Pyruvate + HCO3- --> ADP + Orthophosphate + Oxaloacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ME2m,R_ME2m (S)-Malate + NADP+ --> Pyruvate + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ME1m,R_ME1m (S)-malate + NAD+ = pyruvate + CO(2) + NADH.,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0081,R_r0081 L-Alanine + 2-Oxoglutarate --> Pyruvate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACITLm_MitoCore,R_ACITLm_MitoCore ATP + Citrate + CoA --> ADP + Orthophosphate + Acetyl-CoA + Oxaloacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NDPK1m,R_NDPK1m ATP + GDP --> ADP + GTP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NNT_MitoCore,R_NNT_MitoCore NADP+ + NADH --> NADPH + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ADK1m,R_ADK1m ATP + AMP --> 2 ADP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ME2,R_ME2 (S)-Malate + NADP+ --> Pyruvate + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ALATA_L,R_ALATA_L L-Alanine + 2-Oxoglutarate --> Pyruvate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NDPK1,R_NDPK1 ATP + GDP --> ADP + GTP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FUM,R_FUM Fumarate + H2O --> (S)-Malate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ADK1,R_ADK1 ATP + AMP --> 2 ADP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ICDHy,R_ICDHy Isocitrate + NADP(+) -> 2-oxoglutarate + CO(2) + NADPH,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACONT,R_ACONT Citrate -> Isocitrate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACITL,R_ACITL ATP + Citrate + CoA --> ADP + Orthophosphate + Acetyl-CoA + Oxaloacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ASPTA,R_ASPTA L-Aspartate + 2-Oxoglutarate --> Oxaloacetate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MDH,R_MDH (S)-Malate + NAD+ --> Oxaloacetate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AKGMALtm,R_AKGMALtm Malate - Oxoglutarate (OGC) Antiporter,transport,All reactions > Non-metabolic > transport
+ASPGLUmB_MitoCore,R_ASPGLUmB_MitoCore Glutamate/Aspartate Antiporter (AGC1) - glutamate (in) for aspartate (out),transport,All reactions > Non-metabolic > transport
+ASPTAm,R_ASPTAm L-Aspartate + 2-Oxoglutarate --> Oxaloacetate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+G3PD1,R_G3PD1 sn-Glycerol 3-phosphate + NAD+ --> Glycerone phosphate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0205,R_r0205 sn-Glycerol 3-phosphate + Ubiquinone --> Glycerone phosphate + Ubiquinol,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FACOAL160i,R_FACOAL160i ATP + Hexadecanoic acid + CoA --> AMP + Palmitoyl-CoA + Diphosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+C160CPT1,R_C160CPT1 Palmitoyl-CoA + L-Carnitine --> CoA + L-Palmitoylcarnitine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PPA,R_PPA Pyrophosphate+H2O-->2Orthophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r2435,"R_r2435 carnitine carrier - Carnitine out, acyl carnitine in",transport,All reactions > Non-metabolic > transport
+C160CPT2,R_C160CPT2 CoA + L-Palmitoylcarnitine --> Palmitoyl-CoA + L-Carnitine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PPAm,R_PPAm Pyrophosphate+H2O-->2Orthophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACOT2_MitoCore,R_ACOT2_MitoCore Palmitoyl-CoA + H2O --> CoA + Hexadecanoic acid,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACADLC16_MitoCore,R_ACADLC16_MitoCore Palmitoyl-CoA + Q --> trans-Hexadec-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MECR16C_MitoCore,R_MECR16C_MitoCore trans-Hexadec-2-enoyl-CoA + NADPH + H+ --> Palmitoyl-CoA + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTPC16_MitoCore,R_MTPC16_MitoCore trans-Hexadec-2-enoyl-CoA + H2O + NAD+ + CoA -> Tetradecanoyl-CoA + NADH + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACADLC14_MitoCore,R_ACADLC14_MitoCore Tetradecanoyl-CoA + Q --> trans-Tetradec-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MECR14C_MitoCore,R_MECR14C_MitoCore trans-Tetradec-2-enoyl-CoA + NADPH + H+ --> Tetradecanoyl-CoA + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTPC14_MitoCore,R_MTPC14_MitoCore trans-Hexadec-2-enoyl-CoA + H2O + NAD+ + CoA -> Lauroyl-CoA + NADH + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1447,R_r1447 Lauroyl-CoA + Q --> 2-trans-Dodecenoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0638,R_r0638 Lauroyl-CoA + NADP+ --> 2-trans-Dodecenoyl-CoA + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0660,R_r0660 (S)-3-Hydroxydodecanoyl-CoA --> 2-trans-Dodecenoyl-CoA + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0722,R_r0722 (S)-3-Hydroxydodecanoyl-CoA + NAD+ --> 3-Oxododecanoyl-CoA + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0724,R_r0724 Decanoyl-CoA + Acetyl-CoA --> CoA + 3-Oxododecanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1451,R_r1451 Decanoyl-CoA + Q -->trans-Dec-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0735,R_r0735 Decanoyl-CoA + NADP+ --> trans-Dec-2-enoyl-CoA + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0728,R_r0728 (S)-Hydroxydecanoyl-CoA --> trans-Dec-2-enoyl-CoA + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0726,R_r0726 (S)-Hydroxydecanoyl-CoA + NAD+ --> 3-Oxodecanoyl-CoA + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0634,R_r0634 Octanoyl-CoA + Acetyl-CoA --> CoA + 3-Oxodecanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1448,R_r1448 Octanoyl-CoA + Q --> trans-Oct-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0633,R_r0633 Octanoyl-CoA + NADP+ --> trans-Oct-2-enoyl-CoA + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0731,R_r0731 trans-Oct-2-enoyl-CoA + H2O --> (S)-Hydroxyoctanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0730,R_r0730 (S)-Hydroxyoctanoyl-CoA + NAD+ --> 3-Oxooctanoyl-CoA + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0732,R_r0732 CoA + 3-Oxooctanoyl-CoA  --> Hexanoyl-CoA + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1450,R_r1450 Hexanoyl-CoA + Q --> trans-Hex-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0791,R_r0791 trans-Hex-2-enoyl-CoA + NADPH + H+ --> Hexanoyl-CoA + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0734,R_r0734 trans-Hex-2-enoyl-CoA + H2O --> (S)-Hydroxyhexanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0733,R_r0733 (S)-Hydroxyhexanoyl-CoA + NAD+ --> 3-Oxohexanoyl-CoA + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0287,R_r0287 CoA + 3-Oxohexanoyl-CoA --> Acetyl-CoA + Butanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1446,R_r1446 Butanoyl-CoA + Q --> QH2 + Crotonoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ECOAH1m,R_ECOAH1m (S)-3-Hydroxybutanoyl-CoA --> Crotonoyl-CoA + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HACD1m,R_HACD1m Acetoacetyl-CoA + NADH + H+ --> (S)-3-Hydroxybutanoyl-CoA + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACACT1rm,R_ACACT1rm 2 Acetyl-CoA --> CoA + Acetoacetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACCOAC,R_ACCOAC ATP + Acetyl-CoA + HCO3- --> ADP + Orthophosphate + Malonyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MCOATA,R_MCOATA Malonyl-CoA + Acyl-carrier protein --> CoA + Malonyl-[acyl-carrier protein],metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACOATA,R_ACOATA Acetyl-CoA + Acyl-carrier protein --> CoA + Acetyl-[acyl-carrier protein],metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0678,R_r0678 Acetyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] --> Acetoacetyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0691,R_r0691 (3R)-3-Hydroxybutanoyl-[acyl-carrier protein] + NADP+ --> Acetoacetyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0681,R_r0681 3R)-3-Hydroxybutanoyl-[acyl-carrier protein] --> But-2-enoyl-[acyl-carrier protein] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0682,R_r0682 Butyryl-[acp] + NADP+ --> But-2-enoyl-[acyl-carrier protein] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0760,R_r0760 Butyryl-[acp] + Malonyl-[acyl-carrier protein] --> 3-Oxohexanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0761,R_r0761 (R)-3-Hydroxyhexanoyl-[acp] + NADP+ --> 3-Oxohexanoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0762,R_r0762 (R)-3-Hydroxyhexanoyl-[acp] --> trans-Hex-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0763,R_r0763 Hexanoyl-[acp] + NADP+ --> trans-Hex-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0764,R_r0764 Hexanoyl-[acp] + Malonyl-[acyl-carrier protein] --> 3-Oxooctanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0694,R_r0694 (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] + NADP+ --> 3-Oxooctanoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0695,R_r0695 (3R)-3-Hydroxyoctanoyl-[acyl-carrier protein] --> trans-Oct-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0765,R_r0765 Octanoyl-[acp] + NADP+ --> trans-Oct-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0766,R_r0766 Octanoyl-[acp] + Malonyl-[acyl-carrier protein] --> 3-Oxodecanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0692,R_r0692 (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] + NADP+ --> 3-Oxodecanoyl-[acp] + NADPH,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0693,R_r0693 (3R)-3-Hydroxydecanoyl-[acyl-carrier protein] --> trans-Dec-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0767,R_r0767 Decanoyl-[acp] + NADP+ --> trans-Dec-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0768,R_r0768 Decanoyl-[acp] + Malonyl-[acyl-carrier protein] --> 3-Oxododecanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0769,R_r0769 (R)-3-Hydroxydodecanoyl-[acp] + NADP+ --> 3-Oxododecanoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0770,R_r0770 (R)-3-Hydroxydodecanoyl-[acp] --> trans-Dodec-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0712,R_r0712 Dodecanoyl-[acyl-carrier protein] + NADP+ --> trans-Dodec-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0713,R_r0713 Dodecanoyl-[acyl-carrier protein] + Malonyl-[acyl-carrier protein] --> 3-Oxotetradecanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0701,R_r0701 (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] + NADP+ --> 3-Oxotetradecanoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0702,R_r0702 (3R)-3-Hydroxytetradecanoyl-[acyl-carrier protein] --> trans-Tetradec-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0771,R_r0771 Tetradecanoyl-[acp] + NADP+ --> trans-Tetradec-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0772,R_r0772 Tetradecanoyl-[acp] + Malonyl-[acyl-carrier protein] --> 3-Oxohexadecanoyl-[acp] + CO2 + Acyl-carrier protein,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0696,R_r0696 (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] + NADP+ --> 3-Oxohexadecanoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0697,R_r0697 (3R)-3-Hydroxypalmitoyl-[acyl-carrier protein] --> trans-Hexadec-2-enoyl-[acp] + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0773,R_r0773 Hexadecanoyl-[acp] + NADP+ --> trans-Hexadec-2-enoyl-[acp] + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FA160ACPH,R_FA160ACPH Hexadecanoyl-[acp] + H2O --> Acyl-carrier protein + Hexadecanoic acid,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FACOAL40im,R_FACOAL40im ATP + Butanoic acid + CoA --> AMP + Diphosphate + Butanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+BDHm,R_BDHm (R)-3-Hydroxybutanoate + NAD+ --> Acetoacetate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+OCOAT1m,R_OCOAT1m Succinyl-CoA + Acetoacetate --> Succinate + Acetoacetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HMGCOASim,R_HMGCOASim Acetyl-CoA + H2O + Acetoacetyl-CoA --> S)-3-Hydroxy-3-methylglutaryl-CoA + CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HMGLm,R_HMGLm (S)-3-Hydroxy-3-methylglutaryl-CoA --> Acetyl-CoA + Acetoacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LEUTAm,R_LEUTAm L-Leucine + 2-Oxoglutarate --> 4-Methyl-2-oxopentanoate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+OIVD1m,R_OIVD1m 4-Methyl-2-oxopentanoate + NAD+ + CoA -> NADH + CO2 + 3-Methylbutanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0655,R_r0655 3-Methylbutanoyl-CoA + Q --> 3-Methylcrotonyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MCCCrm,R_MCCCrm ATP + 3-Methylcrotonyl-CoA + HCO3 ---> ADP + Orthophosphate + 3-Methylglutaconyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MGCHrm,R_MGCHrm 3-Methylglutaconyl-CoA + H2O --> (S)-3-Hydroxy-3-methylglutaryl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ILETAm,R_ILETAm L-Isoleucine + 2-Oxoglutarate --> (S)-3-Methyl-2-oxopentanoicacid + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+OIVD3m,R_OIVD3m NAD+ + CoA + (S)-3-Methyl-2-oxopentanoicacid -> NADH + CO2 + (S)-2-Methylbutanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0603,R_r0603 (S)-2-Methylbutanoyl-CoA + Q --> 2-Methylbut-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ECOAH9m,"R_ECOAH9m 2-Methylbut-2-enoyl-CoA + H2O --> (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HACD9m,"R_HACD9m (2S,3S)-3-Hydroxy-2-methylbutanoyl-CoA + NAD+ --> 2-Methylacetoacetyl-CoA + NADH + H+",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACACT10m,R_ACACT10m CoA + 2-Methylacetoacetyl-CoA --> Propanoyl-CoA + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+VALTAm,R_VALTAm L-Valine + 2-Oxoglutarate --> 3-Methyl-2-oxobutanoicacid + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+OIVD2m,R_OIVD2m NAD+ + CoA + 3-Methyl-2-oxobutanoicacid -> NADH + CO2 + 2-Methylpropanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0560,R_r0560 2-Methylpropanoyl-CoA + Q --> 2-Methylprop-2-enoyl-CoA + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ECOAH12m,R_ECOAH12m 2-Methylprop-2-enoyl-CoA + H2O --> (S)-3-Hydroxyisobutyryl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+3HBCOAHLm,R_3HBCOAHLm (S)-3-Hydroxyisobutyryl-CoA + H2O --> CoA + (S)-3-Hydroxyisobutyrate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HIBDm,R_HIBDm (S)-3-Hydroxyisobutyrate + NAD+ --> (S)-Methylmalonatesemialdehyde + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACCOALm,R_ACCOALm ATP + Propanoate + CoA --> AMP + Diphosphate + Propanoyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMSAD1m,R_MMSAD1m (S)-Methylmalonatesemialdehyde + CoA + NAD+ --> Propanoyl-CoA + CO2 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PPCOACm,R_PPCOACm ATP + Propanoyl-CoA + HCO3- --> ADP + Orthophosphate + (S)-Methylmalonyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMEm,R_MMEm (R)-Methylmalonyl-CoA --> (S)-Methylmalonyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMMm,R_MMMm (R)-Methylmalonyl-CoA --> Succinyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMCDm,R_MMCDm (S)-Methylmalonyl-CoA --> Propanoyl-CoA + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+RE2649M,R_RE2649M H20 + Propanoyl-CoA  -> Propanoate + CoA + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+THRD_L,R_THRD_L L-Threonine --> 2-Oxobutanoate + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r1155,R_r1155 2-oxobutanoate transport into mitochondrion,transport,All reactions > Non-metabolic > transport
+r1154,R_r1154 2-Oxobutanoate + CoA + NAD+ --> Propanoyl-CoA + NADH + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+2HBO,R_2HBO 2-Hydroxybutanoic acid + NAD+ --> 2-Oxobutanoate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+METAT,R_METAT ATP + L-Methionine + H2O --> Orthophosphate + Diphosphate + S-Adenosyl-L-methionine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+METAT2_MitoCore,R_METAT2_MitoCore S-Adenosyl-L-methionine + demethylated methyl donor --> S-Adenosyl-L-homocysteine + methyl donor,metabolic,All reactions > Metabolic > Not matched to H. sapiens in KG > No KG evidence for H. sapiens > Not in KG > plausible
+AHC,R_AHC S-Adenosyl-L-homocysteine + H2O --> Adenosine + L-Homocysteine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ADNK1,R_ADNK1 ATP + Adenosine --> ADP + AMP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYSTS,R_CYSTS L-Serine + L-Homocysteine --> L-Cystathionine + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYSTGL,R_CYSTGL L-Cystathionine + H2O --> L-Cysteine + Ammonia + 2-Oxobutanoate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYSO,R_CYSO L-Cysteine + Oxygen --> 3-Sulfino-L-alanine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+3SALATAi,R_3SALATAi 3-Sulfino-L-alanine + 2-Oxoglutarate --> 3-Sulfinylpyruvate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+3SPYRSP,R_3SPYRSP 3-Sulfinylpyruvate + H2O --> Sulfite + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYSTA,R_CYSTA L-Cysteine + 2-Oxoglutarate --> Mercaptopyruvate + Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYSTAm,R_CYSTAm L-Cysteine + 2-Oxoglutarate --> Mercaptopyruvate + Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MCPST,R_MCPST Hydrogen cyanide + Mercaptopyruvate --> Thiocyanate + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MCPSTm_MitoCore,R_MCPSTm_MitoCore Hydrogen cyanide + Mercaptopyruvate --> Thiocyanate + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0595m_MitoCore,R_r0595m_MitoCore Mercaptopyruvate + Sulfite --> Thiosulfate + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0595B_MitoCore,R_r0595B_MitoCore Mercaptopyruvate + Sulfite --> Thiosulfate + Pyruvate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MCLOR,R_MCLOR 3-Mercaptolactate + NAD+ --> Mercaptopyruvate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0193,R_r0193 L-Cysteine + H2O --> Hydrogen sulfide + Pyruvate + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TRPO2,R_TRPO2 L-Tryptophan + Oxygen --> L-Formylkynurenine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FKYNH,R_FKYNH L-Formylkynurenine + H2O --> Formate + L-Kynurenine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+KYN3OX,R_KYN3OX L-Kynurenine + Oxygen + NADPH + H+ --> 3-Hydroxy-L-kynurenine + NADP+ + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HKYNH,R_HKYNH 3-Hydroxy-L-kynurenine + H2O --> 3-Hydroxyanthranilate + L-Alanine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+3HAO,R_3HAO 3-Hydroxyanthranilate + Oxygen --> 2-Amino-3-carboxymuconate semialdehyde,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PCLAD,R_PCLAD 2-Amino-3-carboxymuconate semialdehyde --> 2-Aminomuconate semialdehyde + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0645,R_r0645 2-Aminomuconate semialdehyde + NAD+ + H2O --> 2-Aminomuconate + H+ + NADH,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AMCOXO,R_AMCOXO 2-Aminomuconate + NADPH + H+ + H2O --> 2-Oxoadipate + Ammonia + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AMCOXO2_MitoCore,R_AMCOXO2_MitoCore 2-Aminomuconate + NADH + H+ + H2O --> 2-Oxoadipate + NH3 + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+2OXOADPTmB_MitoCore,R_2OXOADPTmB_MitoCore oxodicarboxylate carrier (ODC) - oxoadipate (in) for oxoglutarate (out),transport,All reactions > Non-metabolic > transport
+2OXOADPTmC_MitoCore,R_2OXOADPTmC_MitoCore oxodicarboxylate carrier (ODC) reverse - oxoadipate (out) for oxoglutarate (in),transport,All reactions > Non-metabolic > transport
+2OXOADOXm,R_2OXOADOXm 2-Oxoadipate + CoA + NAD+ --> Glutaryl-CoA + CO2 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0541,R_r0541 Glutaryl-CoA + Q --> QH2 + Crotonoyl-CoA + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+SACCD3m,"R_SACCD3m L-Lysine + 2-Oxoglutarate + NADPH + H+ --> N6-(L-1,3-Dicarboxypropyl)-L-lysine + NADP+ + H2O",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0525,"R_r0525 N6-(L-1,3-Dicarboxypropyl)-L-lysine+NAD++H2O-->L-Glutamate+L-2-Aminoadipate6-semialdehyde+NADH+H+",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AASAD3m,R_AASAD3m L-2-Aminoadipate6-semialdehyde+NAD++H2O-->L-2-Aminoadipate+NADH+H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+R03103_MitoCore,R_R03103_MitoCore L-2-Aminoadipate6-semialdehyde+NADP++H2O-->L-2-Aminoadipate+NADPH+H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0450,R_r0450 L-2-Aminoadipate+2-Oxoglutarate-->2-Oxoadipate+L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LYSOXc_MitoCore,R_LYSOXc_MitoCore L-Lysine + Oxygen + H2O --> 6-Amino-2-oxohexanoate + Ammonia + Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PPD2CSPc_MitoCore,R_PPD2CSPc_MitoCore 6-Amino-2-oxohexanoate --> delta1-Piperideine-2-carboxylate + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+1PPDCRc_MitoCore,R_1PPDCRc_MitoCore delta1-Piperideine-2-carboxylate + NADH + H+ --> L-Pipecolate + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+1PPDCRc_NADPH_MitoCore,R_1PPDCRc_NADPH_MitoCore delta1-Piperideine-2-carboxylate + NADPH + H+ --> L-Pipecolate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LPCOXc_MitoCore,"R_LPCOXc_MitoCore L-Pipecolate + Oxygen --> (S)-2,3,4,5-Tetrahydropyridine-2-carboxylate + Hydrogen peroxide",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+RE1254C,"R_RE1254C (S)-2,3,4,5-Tetrahydropyridine-2-carboxylate + H2O --> L-2-Aminoadipate 6-semialdehyde",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0594,R_r0594 L-2-Aminoadipate6-semialdehyde+NAD++H2O-->L-2-Aminoadipate+NADH+H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+2AMADPTmB_MitoCore,R_2AMADPTmB_MitoCore Oxodicarboxylate carrier (ODC) - L-aminoadipate (in) for oxoglutarate (out),transport,All reactions > Non-metabolic > transport
+2AMADPTmC_MitoCore,R_2AMADPTmC_MitoCore Oxodicarboxylate carrier (ODC) reverse - L-aminoadipate (out) for oxoglutarate (in),transport,All reactions > Non-metabolic > transport
+PROD2mB_MitoCore,R_PROD2mB_MitoCore Proline + Q --> (S)-1-Pyrroline-5-carboxylate + QH2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+G5SADrm,R_G5SADrm L-Glutamate 5-semialdehyde --> (S)-1-Pyrroline-5-carboxylate + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0074,R_r0074 L-Glutamate 5-semialdehyde + NAD+ + H2O --> L-Glutamate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLU5Km,R_GLU5Km ATP + L-Glutamate --> ADP + L-Glutamyl 5-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+G5SDym,R_G5SDym L-Glutamyl 5-phosphate + NADPH + H+ --> L-Glutamate 5-semialdehyde + Orthophosphate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+P5CRm,R_P5CRm (S)-1-Pyrroline-5-carboxylate + NADPH + H+ --> L-Proline + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+P5CRxm,R_P5CRxm (S)-1-Pyrroline-5-carboxylate + NADH + H+ --> L-Proline + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ORNTArm,R_ORNTArm L-Ornithine + 2-Oxoglutarate --> L-Glutamate 5-semialdehyde + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ORNDC,R_ORNDC L-Ornithine --> Putrescine + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PTRCOX1,R_PTRCOX1 Putrescine + Oxygen + H2O --> 4-Aminobutyraldehyde + Ammonia + Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0464c_MitoCore,R_r0464c_MitoCore 4-Aminobutyraldehyde + NADP+ + H2O --> 4-Aminobutanoate + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ABUTD,R_ABUTD 4-Aminobutyraldehyde + NAD+ + H2O --> 4-Aminobutanoate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ARGDCm,R_ARGDCm L-Arginine --> Agmatine + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AGMTm,R_AGMTm Agmatine + H2O --> Putrescine + Urea,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PTRCAT1m_MitoCore,R_PTRCAT1m_MitoCore Acetyl-CoA + Putrescine --> CoA + N-Acetylputrescine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+APRTO2m_MitoCore,R_APRTO2m_MitoCore N-Acetylputrescine + H2O + Oxygen --> N4-Acetylaminobutanal + Ammonia + Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NABTNOm,R_NABTNOm N4-Acetylaminobutanal + NAD+ + H2O --> 4-Acetamidobutanoate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+4aabutn_MitoCore,R_4aabutn_MitoCore 4-Acetamidobutanoate + H2O --> 4-Aminobutanoate + Acetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUDC,R_GLUDC L-Glutamate --> 4-Aminobutanoate + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+4ABUTtm,R_4ABUTtm 4-aminobutanoate (GABA) mitochondrial transport,transport,All reactions > Non-metabolic > transport
+ABTArm,R_ABTArm 4-Aminobutanoate + 2-Oxoglutarate --> Succinate semialdehyde + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0178,R_r0178 Succinate semialdehyde + NAD+ + H2O --> Succinate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUDxm,R_GLUDxm L-Glutamate + NAD+ + H2O --> 2-Oxoglutarate + NH3 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUDym,R_GLUDym L-Glutamate + NADP+ + H2O --> 2-Oxoglutarate + NH3 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUDxi,R_GLUDxi L-Glutamate + NAD+ + H2O --> 2-Oxoglutarate + NH3 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUDy,R_GLUDy L-Glutamate + NADP+ + H2O --> 2-Oxoglutarate + NH3 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLNS,R_GLNS ATP + L-Glutamate + NH3 --> ADP + Orthophosphate + L-Glutamine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUNm,R_GLUNm L-Glutamine + H2O --> L-Glutamate + NH3,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUN_MitoCore,R_GLUN_MitoCore L-Glutamine + H2O --> L-Glutamate + NH3,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGCD,R_PGCD 3-Phospho-D-glycerate + NAD+ --> 3-Phosphonooxypyruvate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PSERT,R_PSERT 3-Phosphonooxypyruvate + L-Glutamate --> O-Phospho-L-serine + 2-Oxoglutarate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PSP_L,R_PSP_L O-Phospho-L-serine + H2O --> L-Serine + Orthophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GHMT2r,"R_GHMT2r Tetrahydrofolate + L-Serine --> 5,10-Methylenetetrahydrofolate + Glycine + H2O",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FOLR2,R_FOLR2 Folate + NADPH + H+ --> Dihydrofolate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+DHFR,R_DHFR Dihydrofolate + NADPH + H+ --> Tetrahydrofolate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTHFD,"R_MTHFD 5,10-Methylenetetrahydrofolate + NADP+ --> 5,10-Methenyltetrahydrofolate + NADPH",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTHFC,"R_MTHFC 5,10-Methenyltetrahydrofolate + H2O --> 10-Formyltetrahydrofolate + H+",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FTCD,"R_FTCD 5-Formiminotetrahydrofolate + H+ --> 5,10-Methenyltetrahydrofolate + Ammonia",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FTHFL,R_FTHFL Tetrahydrofolate + Formate + ATP --> ADP + Orthophosphate + 10-Formyltetrahydrofolate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FTHFDH,R_FTHFDH 10-Formyltetrahydrofolate + NADP+ + H2O --> Tetrahydrofolate + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0060,R_r0060 L-Serine --> Pyruvate + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GHMT2rm,"R_GHMT2rm Tetrahydrofolate + L-Serine --> 5,10-Methylenetetrahydrofolate + Glycine + H2O",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GCCam,R_GCCam Glycine + Lipoylprotein --> S-Aminomethyldihydrolipoylprotein + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GCCbim,"R_GCCbim S-Aminomethyldihydrolipoylprotein + Tetrahydrofolate --> Dihydrolipoylprotein + 5,10-Methylenetetrahydrofolate + Ammonia",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GCCcm,R_GCCcm Dihydrolipoylprotein + NAD+ --> Lipoylprotein + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0514,R_r0514 Folate + NADPH + H+ --> Dihydrofolate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0226,R_r0226 Dihydrofolate + NADPH + H+ --> Tetrahydrofolate + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTHFDm,"R_MTHFDm 5,10-Methylenetetrahydrofolate + NADP+ --> 5,10-Methenyltetrahydrofolate + NADPH",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTHFD2m,"R_MTHFD2m 5,10-Methylenetetrahydrofolate + NAD+ --> 5,10-Methenyltetrahydrofolate + NADH",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MTHFCm,"R_MTHFCm 5,10-Methenyltetrahydrofolate + H2O --> 10-Formyltetrahydrofolate + H+",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FTHFLm,R_FTHFLm Tetrahydrofolate + Formate + ATP --> ADP + Orthophosphate + 10-Formyltetrahydrofolate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FTHFDHm_MitoCore,R_FTHFDHm_MitoCore 10-Formyltetrahydrofolate + NADP+ + H2O --> Tetrahydrofolate + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLYATm,R_GLYATm Acetyl-CoA + Glycine --> CoA + L-2-Amino-3-oxobutanoic acid,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AOBUTDsm,R_AOBUTDsm L-2-Amino-3-oxobutanoic acid --> Aminoacetone + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AACTOORm_MitoCore,R_AACTOORm_MitoCore Aminoacetone + H2O + Oxygen --> Methylglyoxal + Ammonia + Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LGTHLm_MitoCore,R_LGTHLm_MitoCore Glutathione + Methylglyoxal -->(R)-S-Lactoylglutathione,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLYOXm,R_GLYOXm (R)-S-Lactoylglutathione + H2O --> Glutathione + (R)-Lactate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+LDH_Dm_MitoCore,R_LDH_Dm_MitoCore (R)-Lactate + NAD+ --> Pyruvate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CBPSam,R_CBPSam 2 ATP + Ammonia + HCO3 --> 2 ADP + Orthophosphate + Carbamoyl phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+OCBTm,R_OCBTm Carbamoyl phosphate + L-Ornithine --> Orthophosphate + L-Citrulline,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NOS1,R_NOS1 L-Arginine + Oxygen + NADPH + H+ --> N-(omega)-Hydroxyarginine + NADP+ + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NOS2,R_NOS2 NADPH + 2 N-(omega)-Hydroxyarginine + 2 Oxygen + H+ --> NADP+ + 2 Nitric oxide + 2 L-Citrulline + 2 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0129,R_r0129 Glutathione + H2O --> Cys-Gly + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AMPTASECG,R_AMPTASECG Cys-Gly + H2O --> L-Cysteine + Glycine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLUCYS,R_GLUCYS ATP + L-Glutamate + L-Cysteine --> ADP + Orthophosphate + gamma-L-Glutamyl-L-cysteine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GTHS,R_GTHS ATP + gamma-L-Glutamyl-L-cysteine + Glycine --> ADP + Orthophosphate + Glutathione,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0399,R_r0399 Tetrahydrobiopterin + L-Phenylalanine + Oxygen --> Dihydrobiopterin + L-Tyrosine + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+DHPR,R_DHPR Dihydrobiopterin + NADH + H+ --> Tetrahydrobiopterin + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TYRTA,R_TYRTA L-Tyrosine + 2-Oxoglutarate --> 3-(4-Hydroxyphenyl)pyruvate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+TYRTB_MitoCore,R_TYRTB_MitoCore L-Tyrosine + H2O + Oxygen --> 3-(4-Hydroxyphenyl)pyruvate + Ammonia + Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+34HPPOR,R_34HPPOR 3-(4-Hydroxyphenyl)pyruvate + Oxygen --> Homogentisate + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HGNTOR,R_HGNTOR Homogentisate + Oxygen --> 4-Maleylacetoacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MACACI,R_MACACI 4-Maleylacetoacetate --> 4-Fumarylacetoacetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FUMAC,R_FUMAC 4-Fumarylacetoacetate + H2O --> Acetoacetate + Fumarate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ASNS1,R_ASNS1 ATP + L-Aspartate + L-Glutamine + H2O --> AMP + Diphosphate + L-Asparagine + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+r0127,R_r0127 L-Asparagine + H2O --> L-Aspartate + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HISD,R_HISD L-Histidine --> Urocanate + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+URCN,R_URCN Urocanate + H2O --> 4-Imidazolone-5-propanoate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+IZPN,R_IZPN 4-Imidazolone-5-propanoate + H2O --> N-Formimino-L-glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GluForTx,R_GluForTx 5-Formiminotetrahydrofolate + L-Glutamate --> Tetrahydrofolate + N-Formimino-L-glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+APAT2rm,R_APAT2rm beta-Alanine + 2-Oxoglutarate --> 3-Oxopropanoate + L-Glutamate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMSAD3m,R_MMSAD3m 3-Oxopropanoate + CoA + NAD+ --> Acetyl-CoA + CO2 + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+MMSAD3m2_MitoCore,R_MMSAD3m2_MitoCore 3-Oxopropanoate + CoA + NADP+ --> Acetyl-CoA + CO2 + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ASP1DC,R_ASP1DC L-Aspartate --> beta-Alanine + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CKc,R_CKc ATP + Creatine --> ADP + Phosphocreatine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CK,R_CK ATP + Creatine --> ADP + Phosphocreatine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACOAHi,R_ACOAHi Acetyl-CoA + H2O --> CoA + Acetate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ALCD2yf,R_ALCD2yf Ethanol + NADP+ --> Acetaldehyde + NADPH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ALCD2if,R_ALCD2if Ethanol + NAD+ --> Acetaldehyde + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACALDtm,R_ACALDtm Acetaldehyde diffusion into mitochondrion,transport,All reactions > Non-metabolic > transport
+ALDD2xm,R_ALDD2xm Acetaldehyde + NAD+ + H2O --> Acetate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ALDD2x,R_ALDD2x Acetaldehyde + NAD+ + H2O --> Acetate + NADH + H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACSm,R_ACSm ATP + Acetate + CoA --> AMP + Diphosphate + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ACS,R_ACS ATP + Acetate + CoA --> AMP + Diphosphate + Acetyl-CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ADSL1,"R_ADSL1 N6-(1,2-Dicarboxyethyl)-AMP --> Fumarate + AMP",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ADSS,"R_ADSS GTP + IMP + L-Aspartate --> GDP + Orthophosphate + N6-(1,2-Dicarboxyethyl)-AMP",metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AMPD1,R_AMPD1 AMP + H2O --> IMP + Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ARGN,R_ARGN L-Arginine + H2O --> L-Ornithine + Urea,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ARGSL,R_ARGSL N-(L-Arginino)succinate --> Fumarate + L-Arginine,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ARGSS,R_ARGSS ATP + L-Citrulline + L-Aspartate --> AMP + Diphosphate + N-(L-Arginino)succinate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ARGNm,R_ARGNm L-Arginine + H2O --> L-Ornithine + Urea,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ALASm,R_ALASm Succinyl-CoA + Glycine --> 5-Aminolevulinate + CoA + CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+5AOPtm,R_5AOPtm 5-Aminolevulinate transport out of mitochondrion,transport,All reactions > Non-metabolic > transport
+PPBNGS,R_PPBNGS 2 5-Aminolevulinate --> Porphobilinogen + 2 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+HMBS,R_HMBS 4 Porphobilinogen + H2O --> Hydroxymethylbilane + 4 Ammonia,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+UPP3S,R_UPP3S Hydroxymethylbilane --> Uroporphyrinogen III + H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+UPPDC1,R_UPPDC1 Uroporphyrinogen III --> Coproporphyrinogen III + 4 CO2,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CPPPGO,R_CPPPGO Coproporphyrinogen III + Oxygen --> Protoporphyrinogen IX + 2 CO2 + 2 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PPPGOmB_MitoCore,R_PPPGOmB_MitoCore Protoporphyrinogen IX + 3 Oxygen --> Protoporphyrin + 3 Hydrogen peroxide,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+FCLTm,R_FCLTm Protoporphyrin + Fe2+ --> Heme + 2 H+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PHEMEtm,R_PHEMEtm Heme transport out of mitochondrion,metabolic,All reactions > Metabolic > Not matched to H. sapiens in KG > Rescued indirectly via taxonomy
+HOXG,R_HOXG Heme + 3 NADPH + 3 Oxygen --> Globin + Biliverdin + CO + Fe2+ + 3 NADP + 3 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+BILIRED,R_BILIRED Biliverdin + NADPH + H+ --> Bilirubin + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+BILIRED2_MitoCore,R_BILIRED2_MitoCore Biliverdin + NADH + H+ --> Bilirubin + NAD+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PCHOLPm_hs,R_PCHOLPm_hs Phosphatidylcholine + H2O --> Phosphatidate + Choline,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLYK,R_GLYK ATP + Glycerol --> ADP + sn-Glycerol 3-phosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GLYC3Ptm,R_GLYC3Ptm Glycerol 3-phosphate transport - diffusion,transport,All reactions > Non-metabolic > transport
+GPAMm_hsB_MitoCore,R_GPAMm_hsB_MitoCore sn-Glycerol 3-phosphate + Acyl-CoA --> 1-Acyl-sn-glycerol 3-phosphate + CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+AGPAT1B_MitoCore,R_AGPAT1B_MitoCore 1-Acyl-sn-glycerol 3-phosphate + Acyl-CoA --> Phosphatidate + CoA,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CDSm,R_CDSm CTP + Phosphatidate --> Diphosphate + CDP-diacylglycerol,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGPPTm,R_PGPPTm CDP-diacylglycerol + sn-Glycerol 3-phosphate --> CMP + Phosphatidylglycerophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+PGPP_hsm_MitoCore,R_PGPP_hsm_MitoCore Phosphatidylglycerophosphate + H2O --> Phosphatidylglycerol + Orthophosphate,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CLS_hsm_MitoCore,R_CLS_hsm_MitoCore Phosphatidylglycerol + CDP-diacylglycerol --> Cardiolipin + CMP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CLPN_MitoCore,R_CLPN_MitoCore 2 Phosphatidylglycerol --> Cardiolipin + Glycerol,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CYTK1m,R_CYTK1m ATP + CMP --> ADP + CDP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+NDPK3m,R_NDPK3m ATP + CDP --> ADP + CTP,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+SPODMm,R_SPODMm 2 O2.- + 2 H+ --> H2O2 + Oxygen,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GTHP,R_GTHP H2O2 + 2 Glutathione --> Glutathione disulfide + 2 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GTHPm,R_GTHPm H2O2 + 2 Glutathione --> Glutathione disulfide + 2 H2O,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GTHO,R_GTHO Glutathione disulfide + NADPH + H+ --> 2 Glutathione + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+GTHOm,R_GTHOm Glutathione disulfide + NADPH + H+ --> 2 Glutathione + NADP+,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+CITtamB,R_CITtamB Citrate Carrier (CIC) - Citrate for Malate,transport,All reactions > Non-metabolic > transport
+r0913,R_r0913 Citrate Carrier (CIC) - Isocitrate for Malate,transport,All reactions > Non-metabolic > transport
+CITtbm,R_CITtbm Citrate Carrier (CIC) - Citrate for PEP,transport,All reactions > Non-metabolic > transport
+r0917,R_r0917 Citrate Carrier (CIC) - Citrate for Isocitrate,transport,All reactions > Non-metabolic > transport
+r0917b_MitoCore,R_r0917b_MitoCore Citrate Carrier (CIC) - Citrate for Isocitrate,transport,All reactions > Non-metabolic > transport
+PIt2mB_MitoCore,R_PIt2mB_MitoCore Phosphate carrier (PIC) - Symport phosphate and H+ together,transport,All reactions > Non-metabolic > transport
+ATPtmB_MitoCore,R_ATPtmB_MitoCore ADP/ATP carrier - antiport ATP for ADP,transport,All reactions > Non-metabolic > transport
+HtmB_MitoCore,R_HtmB_MitoCore UCP uncoupling protein - Proton Cyto to Proton Mito,transport,All reactions > Non-metabolic > transport
+MALtm,R_MALtm Dicarboxylate carrier (DIC) - antiport malate for phosphate,transport,All reactions > Non-metabolic > transport
+MALSO3tm,R_MALSO3tm Dicarboxylate carrier (DIC) - antiport malate for sulfite,transport,All reactions > Non-metabolic > transport
+MALTSULtm,R_MALTSULtm Dicarboxylate carrier (DIC) - antiport malate for thiosulfate,transport,All reactions > Non-metabolic > transport
+MALSO4tm,R_MALSO4tm Dicarboxylate carrier (DIC) - antiport malate for sulfate,transport,All reactions > Non-metabolic > transport
+SUCCt2m,R_SUCCt2m Dicarboxylate carrier (DIC) - antiport succinate for phosphate,transport,All reactions > Non-metabolic > transport
+r0830,R_r0830 Dicarboxylate carrier (DIC) - antiport succinate for sulfite,transport,All reactions > Non-metabolic > transport
+r0830B_MitoCore,R_r0830B_MitoCore Dicarboxylate carrier (DIC) - antiport succinate for thiosulfate,transport,All reactions > Non-metabolic > transport
+r0829,R_r0829 Dicarboxylate carrier (DIC) - antiport succinate for sulfate,transport,All reactions > Non-metabolic > transport
+SUCCt3m_MitoCore,R_SUCCt3m_MitoCore Dicarboxylate carrier (DIC) - antiport succinate for malate,transport,All reactions > Non-metabolic > transport
+COAtmB_MitoCore,R_COAtmB_MitoCore CoA carrier (CoAPC) - antiport CoA for AMP,transport,All reactions > Non-metabolic > transport
+COAtmC_MitoCore,R_COAtmC_MitoCore CoA carrier (CoAPC) - antiport CoA for ADP,transport,All reactions > Non-metabolic > transport
+GLUt2mB_MitoCore,R_GLUt2mB_MitoCore Glutamate Carrier (GC2) - Symport L-glutamate with proton together,transport,All reactions > Non-metabolic > transport
+ORNt4mB_MitoCore,R_ORNt4mB_MitoCore Ornithine carrier (ORC1) - antiport ornithine for citrulline,transport,All reactions > Non-metabolic > transport
+r2398B_MitoCore,R_r2398B_MitoCore Ornithine carrier (ORC1) - antiport lysine for citrulline,transport,All reactions > Non-metabolic > transport
+r2402B_MitoCore,R_r2402B_MitoCore Ornithine carrier (ORC1) - arginine for citrulline,transport,All reactions > Non-metabolic > transport
+LYStmB_MitoCore,R_LYStmB_MitoCore Basic amino acid carrier (hBAC) - lysine,transport,All reactions > Non-metabolic > transport
+ORNt3mB_MitoCore,R_ORNt3mB_MitoCore Basic amino acid carrier (hBAC) - ornithine,transport,All reactions > Non-metabolic > transport
+ARGtmB_MitoCore,R_ARGtmB_MitoCore Basic amino acid carrier (hBAC) - arginine,transport,All reactions > Non-metabolic > transport
+r1427,R_r1427 Basic amino acid carrier (hBAC) - L-histidine,transport,All reactions > Non-metabolic > transport
+PYRt2m,R_PYRt2m Pyruvate Carrier - pyruvate transport via proton symport,transport,All reactions > Non-metabolic > transport
+ACACt2mB_MitoCore,R_ACACt2mB_MitoCore Pyruvate Carrier - Acetoacetate transport via proton symport,transport,All reactions > Non-metabolic > transport
+FE2tm,R_FE2tm MitoFerrin carrier,transport,All reactions > Non-metabolic > transport
+ASNtm,R_ASNtm Unknown amino acid carrier - L-Asparagine,transport,All reactions > Non-metabolic > transport
+r1437,R_r1437 Unknown amino acid carrier - L-Cysteine,transport,All reactions > Non-metabolic > transport
+GLNtm,R_GLNtm Unknown amino acid carrier - L-Glutamine,transport,All reactions > Non-metabolic > transport
+PROtm,R_PROtm Unknown amino acid carrier - L-Proline,transport,All reactions > Non-metabolic > transport
+r1078,R_r1078 Unknown amino acid carrier - L-Tyrosine,transport,All reactions > Non-metabolic > transport
+r1436,R_r1436 Unknown amino acid carrier - L-Methionine,transport,All reactions > Non-metabolic > transport
+r1455,R_r1455 Unknown amino acid carrier - L-Phenylalanine,transport,All reactions > Non-metabolic > transport
+TRPtm_MitoCore,R_TRPtm_MitoCore Unknown amino acid carrier - L-Tryptophan,transport,All reactions > Non-metabolic > transport
+GLYtm,R_GLYtm Unknown amino acid carrier - Glycine,transport,All reactions > Non-metabolic > transport
+ILEt5m,R_ILEt5m Unknown amino acid carrier - L-Isoleucine,transport,All reactions > Non-metabolic > transport
+LEUt5m,R_LEUt5m Unknown amino acid carrier - L-Leucine,transport,All reactions > Non-metabolic > transport
+VALt5m,R_VALt5m Unknown amino acid carrier - L-Valine,transport,All reactions > Non-metabolic > transport
+r1434,R_r1434 Unknown amino acid carrier - L-Alanine,transport,All reactions > Non-metabolic > transport
+r1435,R_r1435 Unknown amino acid carrier - L-Serine,transport,All reactions > Non-metabolic > transport
+r1440,R_r1440 Unknown amino acid carrier - L-Threonine,transport,All reactions > Non-metabolic > transport
+BALAtmr,R_BALAtmr Beta-alanine reversible mitochondrial transport (diffusion),transport,All reactions > Non-metabolic > transport
+UREAtm,R_UREAtm Urea transport,transport,All reactions > Non-metabolic > transport
+FUMtmB_MitoCore,R_FUMtmB_MitoCore Fumarate transport,transport,All reactions > Non-metabolic > transport
+BHBtmB_MitoCore,R_BHBtmB_MitoCore (R)-3-Hydroxybutanoate mitochondrial transport,transport,All reactions > Non-metabolic > transport
+PPAtmB_MitoCore,R_PPAtmB_MitoCore Propanoate mitochondrial transport,transport,All reactions > Non-metabolic > transport
+BUTt2mB_MitoCore,R_BUTt2mB_MitoCore Butyrate mitochondrial transport,transport,All reactions > Non-metabolic > transport
+FORt2mB_MitoCore,R_FORt2mB_MitoCore Formate mitochondrial transport,transport,All reactions > Non-metabolic > transport
+r0962B_MitoCore,R_r0962B_MitoCore Folate mitochondrial transport,transport,All reactions > Non-metabolic > transport
+CHLtmB_MitoCore,R_CHLtmB_MitoCore Choline mitochondrial transport,transport,All reactions > Non-metabolic > transport
+CO2tm,"R_CO2tm CO2 transport (diffusion), mitochondrial",artificial,All reactions > Non-metabolic > artificial
+H2Otm,"R_H2Otm H2O transport, mitochondrial",artificial,All reactions > Non-metabolic > artificial
+O2tm,R_O2tm O2 transport (diffusion),artificial,All reactions > Non-metabolic > artificial
+GLYCtm,R_GLYCtm glycerol transport,artificial,All reactions > Non-metabolic > artificial
+CYANtm,R_CYANtm Cyanide transport via diffusion,artificial,All reactions > Non-metabolic > artificial
+TCYNTtmB_MitoCore,R_TCYNTtmB_MitoCore Thiocyanate transport via diffusion (mitochondrial),artificial,All reactions > Non-metabolic > artificial
+CREATtmdiffir,R_CREATtmdiffir Creatine transport to/from mitochondria,artificial,All reactions > Non-metabolic > artificial
+PCREATtmdiffirB_MitoCore,R_PCREATtmdiffirB_MitoCore Phosphocreatine transport to/from mitochondria,artificial,All reactions > Non-metabolic > artificial
+r0941,R_r0941 Bicarbonate diffusion,artificial,All reactions > Non-metabolic > artificial
+r0838B_MitoCore,R_r0838B_MitoCore Ammonia free diffusion,artificial,All reactions > Non-metabolic > artificial
+Biomasst_MitoCore,R_Biomasst_MitoCore Biomass pseudo transport,artificial,All reactions > Non-metabolic > artificial
+PCFLOPm,R_PCFLOPm phosphatidylcholine flippase,transport,All reactions > Non-metabolic > transport
+PSFLIPm,R_PSFLIPm phosphatidylserine flippase,transport,All reactions > Non-metabolic > transport
+PEFLIPm,R_PEFLIPm phosphatidylethanolamine flippase,transport,All reactions > Non-metabolic > transport
+Biomass_MitoCore,R_Biomass_MitoCore Biomass Sink,artificial,All reactions > Non-metabolic > artificial
+O2t,R_O2t o2 transport (diffusion),exchange_demand,All reactions > Non-metabolic > exchange_demand
+CO2t,R_CO2t CO2 transporter via diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+HCO3t_MitoCore,R_HCO3t_MitoCore Bicarbonate diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+GLCt1r,R_GLCt1r glucose transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+HDCAtr,R_HDCAtr fatty acid transport via diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+HDCAtm_MitoCore,R_HDCAtm_MitoCore fatty acid accumulation - mitochondria,exchange_demand,All reactions > Non-metabolic > exchange_demand
+L_LACt2r,R_L_LACt2r L-lactate reversible transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+BHBt,R_BHBt (R)-3-Hydroxybutanoate transport via H+ symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ACACt2,R_ACACt2 acetoacetate transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ETOHt,R_ETOHt ethanol reversible transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+BUTt2r,"R_BUTt2r Butyrate transport via proton symport, reversible",exchange_demand,All reactions > Non-metabolic > exchange_demand
+GLYCt,R_GLYCt glycerol transport via channel,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r0942,R_r0942 Creatine storage,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r0942b_MitoCore,R_r0942b_MitoCore Phosphocreatine storage,exchange_demand,All reactions > Non-metabolic > exchange_demand
+HIStiDF,R_HIStiDF L-histidine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+ILEtec,R_ILEtec L-isoleucine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+LEUtec,R_LEUtec L-leucine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+LYStiDF,R_LYStiDF L-lysine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+METtec,R_METtec L-methionine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+PHEtec,R_PHEtec L-phenylalanine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+r2534,R_r2534 L-threonine transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+TRPt,R_TRPt L-tryptophan transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+VALtec,R_VALtec L-valine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+ARGtiDF,R_ARGtiDF L-arginine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+ASPte,R_ASPte L-aspartate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+CYStec,R_CYStec L-cysteine transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+GLUt_MitoCore,R_GLUt_MitoCore L-glutamate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r2525,R_r2525 L_glutamine transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+GLYt2r,R_GLYt2r glycine reversible transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+PROt2r,R_PROt2r L-proline reversible transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r2526,R_r2526 L-serine transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+TYRt,R_TYRt L-tyrosine transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r2532,R_r2532 L-asparagine transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ALAt2r,R_ALAt2r L-alanine reversible transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+FUMt_MitoCore,R_FUMt_MitoCore Fumarate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+SUMt_MitoCore,R_SUMt_MitoCore Succinate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r0817,R_r0817 Citrulline transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NH4t3r,R_NH4t3r ammonia transport via proton antiport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ACt2r,R_ACt2r acetate reversible transport via proton symport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+PPAt,"R_PPAt Propanoate transport, diffusion",exchange_demand,All reactions > Non-metabolic > exchange_demand
+2HBt2,R_2HBt2 2-hydroxybutyrate cotransport with proton,exchange_demand,All reactions > Non-metabolic > exchange_demand
+CHOLtu,R_CHOLtu Choline uniport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r1088,R_r1088 Citrate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ICITt_MitoCore,R_ICITt_MitoCore Isocitrate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+UREAt,R_UREAt Urea transport via facilitate diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r1512,R_r1512 Bilirubin transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+ARGSUCt_MitoCore,R_ARGSUCt_MitoCore Argininosuccinate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+MAL_Lte,R_MAL_Lte Malate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+OAAt_MitoCore,R_OAAt_MitoCore Oxaloacetate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+AKGt_MitoCore,R_AKGt_MitoCore 2-Oxoglutarate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+MERCPLACt_MitoCore,R_MERCPLACt_MitoCore 3-Mercaptolactate transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r0899,R_r0899 Beta-alanine,exchange_demand,All reactions > Non-metabolic > exchange_demand
+FE2t,R_FE2t iron (II) transport,exchange_demand,All reactions > Non-metabolic > exchange_demand
+H2Ot,R_H2Ot H2O transport via diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+Hct_MitoCore,R_Hct_MitoCore Proton escape - cytosolic,exchange_demand,All reactions > Non-metabolic > exchange_demand
+Hmt_MitoCore,R_Hmt_MitoCore Proton escape - mitochondrial,exchange_demand,All reactions > Non-metabolic > exchange_demand
+SO3t_MitoCore,R_SO3t_MitoCore Sulfite,exchange_demand,All reactions > Non-metabolic > exchange_demand
+TSULt_MitoCore,R_TSULt_MitoCore Thiosulfate,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r0940,R_r0940 hydrogen sulfide,exchange_demand,All reactions > Non-metabolic > exchange_demand
+CYANt,R_CYANt Cyanide transport via diffusion (extracellular to cytosol),exchange_demand,All reactions > Non-metabolic > exchange_demand
+TCYNTt,R_TCYNTt Thiocyanate,exchange_demand,All reactions > Non-metabolic > exchange_demand
+r1423,R_r1423 Phosphate facilitated diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+FORt_MitoCore,R_FORt_MitoCore Formate,exchange_demand,All reactions > Non-metabolic > exchange_demand
+FOLt_MitoCore,R_FOLt_MitoCore Folate,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NADHt_MitoCore,R_NADHt_MitoCore NADH pool,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NADt_MitoCore,R_NADt_MitoCore NAD+ pool,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NADHtm_MitoCore,R_NADHtm_MitoCore NADH pool mitochondrial,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NADtm_MitoCore,R_NADtm_MitoCore NAD+ pool mitochondrial,exchange_demand,All reactions > Non-metabolic > exchange_demand
+COt,R_COt CO transporter via diffusion,exchange_demand,All reactions > Non-metabolic > exchange_demand
+NOt,R_NOt NO transport (diffusion),exchange_demand,All reactions > Non-metabolic > exchange_demand
+PCHOLHSTDe,R_PCHOLHSTDe Phosphatidylcholine,exchange_demand,All reactions > Non-metabolic > exchange_demand
+PSt3,R_PSt3 Phosphatidylserine,exchange_demand,All reactions > Non-metabolic > exchange_demand
+PEt,R_PEt Phosphatidylethanolamine,exchange_demand,All reactions > Non-metabolic > exchange_demand
+CBPS,Carbamoyl-phosphate synthase (glutamine-hydrolysing),metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+ASPCT,Aspartate carbamoyltransferase,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+DHORTS,Dihydroorotase,metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+DHORD9,Dihydoorotic acid dehydrogenase (quinone10),metabolic,All reactions > Metabolic > Matched to H. sapiens in KG
+DM_orot_c,Orotate demand,exchange_demand,All reactions > Non-metabolic > exchange_demand

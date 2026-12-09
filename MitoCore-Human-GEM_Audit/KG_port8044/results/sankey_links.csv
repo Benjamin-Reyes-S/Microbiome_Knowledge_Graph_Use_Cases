@@ -1,0 +1,12 @@
+source,target,n_reactions
+All reactions,Non-metabolic,234
+Non-metabolic,exchange_demand,144
+Non-metabolic,artificial,16
+All reactions,Metabolic,326
+Metabolic,Matched to H. sapiens in KG,324
+Non-metabolic,transport,74
+Metabolic,Not matched to H. sapiens in KG,2
+Not matched to H. sapiens in KG,No KG evidence for H. sapiens,1
+No KG evidence for H. sapiens,Not in KG,1
+Not in KG,plausible,1
+Not matched to H. sapiens in KG,Rescued indirectly via taxonomy,1

@@ -1,0 +1,3 @@
+reaction,group,reaction_class,rescue_status,taxon_groups,other_taxa_proteins,subsystem,kegg_reaction,ec,rhea,bigg,metanetx,kg_nodes_flagged,gpr_genes,has_gpr_gene,spontaneous,auditor_final_category
+METAT2_MitoCore,not_in_kg,metabolic,none (No KG evidence for H. sapiens),,0,Methionine degradation,,,,,,,,False,False,no_evidence
+PHEMEtm,no_taxon_evidence,metabolic,rescued_target_taxon:gene,,0,Haem Synthesis,,,,PHEMEtm,MNXR102625,BIGG.R:PHEMEtm,ENSG00000076351,True,False,gene_supported_only
