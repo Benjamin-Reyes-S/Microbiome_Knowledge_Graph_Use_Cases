@@ -297,7 +297,7 @@ XYLI1,Xylose isomerase,metabolic,All reactions > Metabolic > Matched to E. coli 
 PPC,Phosphoenolpyruvate carboxylase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ICHORS_copy1,Isochorismate synthase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 EX_sucr_e,Sucrose exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-ALDD4,"Aldehyde dehydrogenase (butanal, NAD)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
+ALDD4,"Aldehyde dehydrogenase (butanal, NAD)",metabolic,"All reactions > Metabolic > Matched to E. coli K-12 in KG > Matched via R5 only (no GPR gene), tested with COBRApy > Removable: no change in growth / flux"
 HACD4,3-hydroxyacyl-CoA dehydrogenase (3-oxodecanoyl-CoA),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 G3PT,Glycerol-3-phosphatase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 CINNDO,Cinnamate dioxygenase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -526,7 +526,7 @@ GF6PTA,Glutamine-fructose-6-phosphate transaminase,metabolic,All reactions > Met
 IGPDH,Imidazoleglycerol-phosphate dehydratase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 EX_glyclt_e,Glycolate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 PRPPS,Phosphoribosylpyrophosphate synthetase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-H2SO,Hydrogen sulfide oxidation,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
+H2SO,Hydrogen sulfide oxidation,metabolic,"All reactions > Metabolic > Matched to E. coli K-12 in KG > Matched via R5 only (no GPR gene), tested with COBRApy > Required: growth or flux distribution lost"
 GLUCYS,Gamma-glutamylcysteine synthetase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PRATPP,Phosphoribosyl-ATP pyrophosphatase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 GLUN,Glutaminase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -1385,7 +1385,7 @@ ARBt3ipp,L-arabinose transport via proton antiport (periplasm),transport,All rea
 14GLUCANtexi,"1,4-alpha-D-glucan transport via diffusion (extracellular to periplasm) irreversible",transport,All reactions > Non-metabolic > transport
 DINStex,Deoxyinosine transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 DHPTPE,Dihydroneopterin triphosphate 2'-epimerase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-PPDOy,"Propane-1,2-diol:NADP+ 1-oxidoreductase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+PPDOy,"Propane-1,2-diol:NADP+ 1-oxidoreductase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 FALGTHLs,Formaldehyde glutathione ligase (spontaneous),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 NTD12pp,5'-nucleotidase (dIMP) (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PPA2,Inorganic triphosphatase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -1506,7 +1506,7 @@ EX_ddca_e,Dodecanoate (n-C12:0) exchange,exchange_demand,All reactions > Non-met
 HYD3pp,Hydrogenase (Demethylmenaquinone-8: 2 protons) (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 NO3R1pp,Nitrate reductase (Ubiquinol-8) (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 NTP5,Nucleoside-triphosphatase (CTP),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-CELBpts,Cellobiose transport via PEPPyr PTS,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+CELBpts,Cellobiose transport via PEPPyr PTS,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 FORt2pp,"Formate transport via proton symport (uptake only, periplasm)",transport,All reactions > Non-metabolic > transport
 EX_r5p_e,Alpha-D-Ribose 5-phosphate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 EX_glyc2p_e,Glycerol 2-phosphate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
@@ -1694,7 +1694,7 @@ LDH_D,D-lactate dehydrogenase,metabolic,All reactions > Metabolic > Matched to E
 AMALT4,Amylomaltase (maltohexaose),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 NTD11,5'-nucleotidase (IMP),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 LPLIPAL2E181,"Lysophospholipase L2 (2-acylglycerophosphoethanolamine, n-C18:1)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-YUMPS,YUMP synthetase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+YUMPS,YUMP synthetase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 LPLIPAL2G180,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C18:0)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 LPLIPAL2G141,"Lysophospholipase L2 (2-acylglycerophosphoglycerol, n-C14:1)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 2AGPA120tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C12:0) transporter via facilitated diffusion (periplasm),transport,All reactions > Non-metabolic > transport
@@ -2212,7 +2212,7 @@ NI2tpp,Nickel (+2) transport in via permease (no H+),transport,All reactions > N
 EX_arbtn_e,Aerobactin minus Fe3 exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 COBALT2t3pp,Cobalt (Co+2) transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 23DAPPAt2pp,"2,3-diaminopropionate transport in via proton symport",transport,All reactions > Non-metabolic > transport
-NADHPO,NADH peroxidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+NADHPO,NADH peroxidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Absent / implausible
 ACOAD7f,Acyl-CoA dehydrogenase (hexadecanoyl-CoA),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ACOAD8f,Acyl-CoA dehydrogenase (octadecanoyl-CoA),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PLIPA1A120pp,"Phospholipase A1 (phosphatidate, n-C12:0) (periplasm)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -2241,14 +2241,14 @@ DSERt2pp,D-serine transport in via proton symport (periplasm),transport,All reac
 EX_hom__L_e,L-Homoserine exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 ALAt4pp,L-alanine transport in via sodium symport (periplasm),transport,All reactions > Non-metabolic > transport
 LYSt3pp,L-lysine transport out via proton antiport (cytoplasm to periplasm),transport,All reactions > Non-metabolic > transport
-KDUI,5-keto-4-deoxyuronate isomerase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+KDUI,5-keto-4-deoxyuronate isomerase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_tungs_e,Tungstate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 CA2t3pp,Calcium (Ca+2) transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 CTBTCAL2,Crotonobetaine-CoA Ligase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 OBTFL,2-Oxobutanoate formate lyase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 NADH17pp,NADH dehydrogenase (menaquinone-8 & 3 protons) (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 FA161ACPHi,Fatty-acyl-ACP hydrolase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-BGLA1,6-phospho-beta-glucosidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+BGLA1,6-phospho-beta-glucosidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 FA141ACPHi,Fatty-acyl-ACP hydrolase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 THRt2pp,L-threonine efflux transport via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 ARGt3pp,L-arginine transport out via proton antiport (cytoplasm to periplasm),transport,All reactions > Non-metabolic > transport
@@ -2335,12 +2335,12 @@ OGMEACPS,3-Oxo-glutaryl-[ACP] methyl ester synthase,metabolic,All reactions > Me
 OGMEACPR,3-Oxo-glutaryl-[ACP] methyl ester reductase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 OPMEACPS,3-Oxo-pimeloyl-[ACP] methyl ester synthase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 LIPAabctex,Lipid A transport via ABC system (periplasm to extracellular),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-DGUNC,Diguanylate cyclase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+DGUNC,Diguanylate cyclase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 XYLK2,L-xylulokinase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 GLDBRAN2,Glycogen debranching enzyme (bglycogen -> glycogen),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 LALADGLUtex,L-alanyl-D-glutamate transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 S2FE2SR,SUF [2Fe-2S] regeneration,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-CDGUNPD,"3,5-cyclic-nucleotide phosphodiesterase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+CDGUNPD,"3,5-cyclic-nucleotide phosphodiesterase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 ACACT8r,"Acetyl-CoA acyltransferase (hexadecanoyl-CoA), (r)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 LALALGLUtpp,L-alanyl-L-glutamate transport in via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 CTECOAI7,3-cis-2-trans-enoyl-CoA isomerase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -2351,7 +2351,7 @@ FDH4pp,Formate dehydrogenase (quinone-8) (periplasm),metabolic,All reactions > M
 FDH5pp,Formate Dehydrogenase (menaquinone-8) (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ACPPAT140,Acyl-(acyl carrier protein):phosphate acyltransferase (C14:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 APG3PAT140,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-LDGUNPD,Linear diguanylate phosphodiesterase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+LDGUNPD,Linear diguanylate phosphodiesterase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 MPTAT,Molybdopterin adenylyltransferase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 APG3PAT141,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C14:1),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 MOADSUx,"MoaD sulfuration (nadh, assumed)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -2452,12 +2452,12 @@ SHCHCS3,"2-succinyl-6-hydroxy-2,4-cyclohexadiene 1-carboxylate synthase",metabol
 VPAMTr,Valine-pyruvate aminotransferase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ACOLIPAabctex,Arabinose modified core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PYK4,Pyruvate kinase(4),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-NADPHXD,NADPHX dehydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-NADHHR,NADH hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+NADPHXD,NADPHX dehydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+NADHHR,NADH hydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 ECA4COLIPAabctex,Enterobacterial common antigen (x4) core oligosaccharide lipid A transport via ABC system (periplasm to extracellular),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 EX_ttrcyc_e,Tetracycline exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 COLIPAPabctex,Core oligosaccharide lipid A diphosphate transport via ABC system (periplasm to extracellular),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-NADPHXE,NADPHX epimerase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+NADPHXE,NADPHX epimerase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 ALAtpp,L-alanine export via facilited diffusion,transport,All reactions > Non-metabolic > transport
 CH4tex,Methane Transport(extracellular via diffusion),transport,All reactions > Non-metabolic > transport
 EX_mincyc_e,Minocycline exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
@@ -2467,44 +2467,44 @@ DM_4crsol_c,Sink needed to allow p-Cresol to leave system,exchange_demand,All re
 BTNt2ipp,Biotin transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 URACPAH,Peroxyureidoacrylate hydrolase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 BTNtex,Biotin transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-DHBSZ3FEabcpp,23dhbsz3 Fe III transport via ABC system periplasm,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-FE3DHBZS3R,"Fe(III)-(2,3-dihydroxybenzoylserine)3 reductase via NADPH",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+DHBSZ3FEabcpp,23dhbsz3 Fe III transport via ABC system periplasm,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
+FE3DHBZS3R,"Fe(III)-(2,3-dihydroxybenzoylserine)3 reductase via NADPH",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 DXYLONtpp,D-xylonate reversible tranposrt (periplasm),transport,All reactions > Non-metabolic > transport
-DXYLTD,D-xylonate dehydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-2DDARAA,2-dehydro-3-deoxy-D-arabinonate Aldolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-2DGLCptspp,2-Deoxy-D-glucose transport via PEP:Pyr PTS (periplasm),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+DXYLTD,D-xylonate dehydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+2DDARAA,2-dehydro-3-deoxy-D-arabinonate Aldolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+2DGLCptspp,2-Deoxy-D-glucose transport via PEP:Pyr PTS (periplasm),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 2DGULRGx,2-Dehydro-L-gulonate reductase to gluconate (NADH),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 2DGULRGy,2-Dehydro-L-gulonate reductase to gluconate (NADPH),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 AP4AS,Ap4A synthetase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ARBTptspp,Arbutin transport via PEP:Pyr PTS (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 ARBTtex,Arbutin transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 EX_arbt_e,Arbutin exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-GNP,Phosphogluconate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-ALLTAMH2,Allantoate amidinohydrolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-UGCIAMH,Ureidoglycine aminohydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+GNP,Phosphogluconate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
+ALLTAMH2,Allantoate amidinohydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+UGCIAMH,Ureidoglycine aminohydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 DMSOtpp,Dimethyl sulfoxide transport via diffusion (periplasm),transport,All reactions > Non-metabolic > transport
 POAACR,Peroxyaminoacrylate reductase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PYDXtex,Pyridoxal transport via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
 PYDXtpp,Pyridoxal import,transport,All reactions > Non-metabolic > transport
 SUCASPtpp,Succinate:aspartate antiporter (periplasm),transport,All reactions > Non-metabolic > transport
-METGLCUR,1-O-Methyl-Beta-D-glucuronidase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+METGLCUR,1-O-Methyl-Beta-D-glucuronidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 ACOAD1fr,Acyl-CoA dehydrogenase (butanoyl-CoA),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 23DOGULNt4pp,"Na+/ 2,3-Dioxo-L-gulonate symport (periplasm)",transport,All reactions > Non-metabolic > transport
-FE3DCITexs,Dicitrate Fe(III) binding (spontaneous),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+FE3DCITexs,Dicitrate Fe(III) binding (spontaneous),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > In KG, no taxon route > Plausible"
 SUCMALtpp,Succinate:malate antiporter (periplasm),transport,All reactions > Non-metabolic > transport
 PYDXNtex,Pyridoxine transport via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
-FEENTERES,Enterochelin Esterase (Fe containing),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+FEENTERES,Enterochelin Esterase (Fe containing),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 PYDXNtpp,Pyridoxine import,transport,All reactions > Non-metabolic > transport
-FEENTERR4,Fe-enterobactin reduction via nadph,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+FEENTERR4,Fe-enterobactin reduction via nadph,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 ACPPAT160,Acyl-(acyl carrier protein):phosphate acyltransferase (C16:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 DXYLONtex,D-xylonate transport via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
 PYDAMtex,Pyridoxamine transport via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
 PYDAMtpp,Pyridoxamine import,transport,All reactions > Non-metabolic > transport
 PSURItex,Pseudouridine transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-ALR2x,Aldose reductase (methylglyoxal) (nadh),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-OMPHHXy,2-octaprenyl-6-methoxyphenol hydroxylase (NADPH),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+ALR2x,Aldose reductase (methylglyoxal) (nadh),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+OMPHHXy,2-octaprenyl-6-methoxyphenol hydroxylase (NADPH),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CHLt3pp,Choline transport via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
-13PPDH2,"1,3-propanediol dehydrogenase",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+13PPDH2,"1,3-propanediol dehydrogenase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 TARTt2_3pp,D-tartrate transport via proton symport (3 H) (periplasm),transport,All reactions > Non-metabolic > transport
 SUCTARTtpp,Succinate:D-tartrate antiporter (periplasm),transport,All reactions > Non-metabolic > transport
 APCS,Aminopropylcadaverine synthase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -2513,12 +2513,12 @@ GLYBt3pp,Glycine betaine transport via proton antiport (periplasm),transport,All
 AI2tpp,Quorum signal AI-2 exporter,transport,All reactions > Non-metabolic > transport
 ACPPAT181,Acyl-(acyl carrier protein):phosphate acyltransferase (C18:1),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 Ftpp,F- efflux transport,transport,All reactions > Non-metabolic > transport
-SQVOSI,Sulfoquinovose isomerase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-6D6SPA,6-deoxy-6-sulfofructose-1-phosphate aldolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+SQVOSI,Sulfoquinovose isomerase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+6D6SPA,6-deoxy-6-sulfofructose-1-phosphate aldolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CHTBStex,Chitobiose transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 TRPtipp,L-tryptophan transport out (periplasm),transport,All reactions > Non-metabolic > transport
 TYRtipp,L-tyrosine transport out (periplasm),transport,All reactions > Non-metabolic > transport
-ThDPAT,ThDP adenylyl transferase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
+ThDPAT,ThDP adenylyl transferase,metabolic,"All reactions > Metabolic > Matched to E. coli K-12 in KG > Matched via R5 only (no GPR gene), tested with COBRApy > Removable: no change in growth / flux"
 GHBDHx,Gamma-hydroxybutyrate dehydrogenase (NADH),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 DHPStr,"2,3-dihydroxypropane 1-sulfonate transporter",transport,All reactions > Non-metabolic > transport
 SQtr,Sulfoquinovose transporter,transport,All reactions > Non-metabolic > transport
@@ -2528,7 +2528,7 @@ SPMDt3pp,Spermidine transport out via proton antiport (periplasm),transport,All 
 FMNtex,"FMN transport, outer membrane",transport,All reactions > Non-metabolic > transport
 APH141,Acylphosphatase (C14:1),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 EX_dxylnt_e,D-Xylonate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-AI2K,Autoinducer-2 kinase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+AI2K,Autoinducer-2 kinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 PHEtipp,L-phenylalanine transport out (periplasm),transport,All reactions > Non-metabolic > transport
 G2PP,Glycerol-2-phosphate phosphatase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 MALt3pp,L-malate transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
@@ -2538,25 +2538,25 @@ DHNPA2r,Dihydroneopterin aldolase reversible,metabolic,All reactions > Metabolic
 QUIN2tpp,Quinate transport (periplasm),transport,All reactions > Non-metabolic > transport
 GLYC2Pabcpp,Sn-Glycerol 2-phosphate transport via ABC system (periplasm),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 CRNDtex,D-carnitine transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-SHGO,S-2-hydroxyglutarate oxidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+SHGO,S-2-hydroxyglutarate oxidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 CLBtex,Cellobiose transport transport via diffusion extracellular to periplasm,transport,All reactions > Non-metabolic > transport
-ACOXT,Acetyl-CoA:oxalate CoA-transferase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+ACOXT,Acetyl-CoA:oxalate CoA-transferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_mththf_e,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran exchange",exchange_demand,All reactions > Non-metabolic > exchange_demand
-2HESR,2-hydroxyethyldisulfide reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-CHOLID,7-?-hydroxysteroid dehydrogenase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+2HESR,2-hydroxyethyldisulfide reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
+CHOLID,7-?-hydroxysteroid dehydrogenase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CHOLATEtpp,Cholate transport via proton antiport,transport,All reactions > Non-metabolic > transport
-NADHXD,NADHX dehydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-NADPHHR,NADPH hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-NADPHHS,NADPH hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-4ABZGLUH,P-aminobenzoyl-glutamate hydrolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+NADHXD,NADHX dehydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+NADPHHR,NADPH hydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+NADPHHS,NADPH hydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+4ABZGLUH,P-aminobenzoyl-glutamate hydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 4ABZGLUtr,P-aminobenzoyl glutamate:H+ symporter,transport,All reactions > Non-metabolic > transport
-NADHHS,NADH hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+NADHHS,NADH hydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 APH180,Acylphosphatase (C18:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-NADHXE,NADHX epimerase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-SELabcpp,Selenatenate transport via ABC system (periplasm),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-PHDA,Phenylhydantoinase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-TEO2M,Tellurite methyltransferase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PACOAT,Phenylacetyl-CoA thioesterase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+NADHXE,NADHX epimerase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+SELabcpp,Selenatenate transport via ABC system (periplasm),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
+PHDA,Phenylhydantoinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+TEO2M,Tellurite methyltransferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PACOAT,Phenylacetyl-CoA thioesterase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CYSItpp,Cystine efflux transport,transport,All reactions > Non-metabolic > transport
 PYK2,Pyruvate kinase(2),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PYK3,Pyruvate kinase(3),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
@@ -2567,38 +2567,38 @@ GTHPi,Glutathione peridoxase,metabolic,All reactions > Metabolic > Matched to E.
 SEPHCHCS,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 DHNCOAS,"1,4-dihydroxy-2-napthoyl-CoA synthase",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PCNO,Propanoyl-CoA:NADP+ 2-oxidoreductase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-PYK6,RE2954,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+PYK6,RE2954,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 DHNCOAT,"1,4-dihydroxy-2-napthoyl-CoA thioesterase",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 FADt,"FAD transporter, periplasm",transport,All reactions > Non-metabolic > transport
-HPACOAT,Hydroxyphenylacetyl-CoA thioesterase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+HPACOAT,Hydroxyphenylacetyl-CoA thioesterase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 PUACGAMtr,"Transport of poly-?-1,6-N-acetyl-D-glucosamine (poly-?-1,6-N-acetyl-D-glucosamine synthase)",transport,All reactions > Non-metabolic > transport
-DC6PDA,Chito-oligosaccharide mono-deacetylase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+DC6PDA,Chito-oligosaccharide mono-deacetylase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 5DGLCNR,5-dehydro-D-gluconate reductase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PIt2rpp,Phosphate reversible transport via symport (periplasm),transport,All reactions > Non-metabolic > transport
 FADtex,"FAD transport, outer membrane",transport,All reactions > Non-metabolic > transport
-AI2abcpp,Autoinducer-2 ABC transporter,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PAI2I,Phospho-AI-2 isomerase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+AI2abcpp,Autoinducer-2 ABC transporter,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PAI2I,Phospho-AI-2 isomerase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 4HBZt3pp,4-hydroxybenzoate transport out via antiporter,transport,All reactions > Non-metabolic > transport
-CURR,NADPH-dependent curcumin reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-LKDRA,2-keto-3-deoxy-L-rhamnonate aldolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+CURR,NADPH-dependent curcumin reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
+LKDRA,2-keto-3-deoxy-L-rhamnonate aldolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 LEUt2rpp,L-leucine reversible transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 LCTStpp,Lactose transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 ILEt3pp,L-isoleucine transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
-METNA,L-amino acid N-acyltransferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+METNA,L-amino acid N-acyltransferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 METt3pp,L-methionine tranport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 FESD1s,"Iron-sulfur cluster damage (peroxide, spontaneous)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 GSNt3pp,Guanosine transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 CLtipp,Chloride ion transport in via diffusion (periplasm),transport,All reactions > Non-metabolic > transport
-5DKGR,5-keto-D-gluconate 5-reductase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-XYHDL,?-D-xyloside xylohydrolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+5DKGR,5-keto-D-gluconate 5-reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+XYHDL,?-D-xyloside xylohydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 2DGLCtex,2-Deoxy-D-glucose transport via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
-E4PP,Erythrose-4-phosphate phosphatase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PUACGAMS,"Poly-?-1,6-N-acetyl-D-glucosamine synthase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+E4PP,Erythrose-4-phosphate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PUACGAMS,"Poly-?-1,6-N-acetyl-D-glucosamine synthase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
 PItpp,Phosphate export via facillated diffusion (periplasm),transport,All reactions > Non-metabolic > transport
-RU5PP,Ribulose-5-Phosphate Phosphatase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+RU5PP,Ribulose-5-Phosphate Phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_doxrbcn_e,Doxorubicin exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-6D6SFK,6-deoxy-6-sulfofructose kinase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-3SLAR,3-sulfolactaldehyde reductase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+6D6SFK,6-deoxy-6-sulfofructose kinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+3SLAR,3-sulfolactaldehyde reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 LEUt3pp,L-leucine transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport
 INSt3pp,Inosine transport out via proton antiport (perisplasm),transport,All reactions > Non-metabolic > transport
 INDOLEt2rpp,"Indole transport via proton symport, reversible (periplasm)",transport,All reactions > Non-metabolic > transport
@@ -2612,86 +2612,86 @@ EX_cs1_e,Cesium ion exchange,exchange_demand,All reactions > Non-metabolic > exc
 EX_fusa_e,Fusidic acid exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 CBL1tonex,Cob(1)alamin transport via ton system (extermal),transport,All reactions > Non-metabolic > transport
 CBItonex,Cobinamide transport via ton system (extermal),transport,All reactions > Non-metabolic > transport
-ARHGDx,(R)-alpha-hydroxyglutarate dehydrogenase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-CPL,Carbon-phosphorous lyase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+ARHGDx,(R)-alpha-hydroxyglutarate dehydrogenase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+CPL,Carbon-phosphorous lyase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_mepn_e,Methylphosphonic acid exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 PSURItpp,Pseudouridine transport via permease,transport,All reactions > Non-metabolic > transport
 CYSTA,Cysteine transaminase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-FE3DCITR5,Ferric-dicitrate reductase via nadph,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+FE3DCITR5,Ferric-dicitrate reductase via nadph,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CH4t2pp,Methane Transport(periplasm),transport,All reactions > Non-metabolic > transport
 EX_cm_e,Chloramphenicol exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-4HTHRA,4-hydroxy-L-threonine aldolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+4HTHRA,4-hydroxy-L-threonine aldolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_novbcn_e,Novobiocin exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 I2FE2SR,ISC [2Fe-2S] regeneration,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-GAPP,Glyceraldehyde-3-phosphate phosphatase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+GAPP,Glyceraldehyde-3-phosphate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 TYRL,Tyrosine lyase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 METGLCURt2pp,1-O-methyl-Beta-D-glucuronate transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 METGLCURtex,1-O-methyl-Beta-D-glucuronate via diffusion (extracellular),transport,All reactions > Non-metabolic > transport
 INOSTO,Myo-Inositol:oxygen oxidoreductase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 THZPSN3,Thiazole phosphate synthesis,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-HPYRP,3-phosphohydroxypyruvate phosphatase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PSURIK,Pseudouridine kinase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+HPYRP,3-phosphohydroxypyruvate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PSURIK,Pseudouridine kinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 FMNt,"FMN transporter, periplasm",transport,All reactions > Non-metabolic > transport
 AI2tex,"Ai2 transport, outer membrane",transport,All reactions > Non-metabolic > transport
-PAI2T,"3-hydroxy-2,4-pentadione 5-phosphate thiolase",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+PAI2T,"3-hydroxy-2,4-pentadione 5-phosphate thiolase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 CUt2pp,Copper transport out via permease (no H+),transport,All reactions > Non-metabolic > transport
 Ftex,Fluoride transport via diffusion,transport,All reactions > Non-metabolic > transport
 APG3PAT120,Acyl-phosphate:glycerol-3-phosphate acyltransferase (C12:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 CYSItex,L cystine transport via diffusion extracellular to periplasm,transport,All reactions > Non-metabolic > transport
 SERtpp,L-serine export via facilitated transport,transport,All reactions > Non-metabolic > transport
-QUINDHyi,Quinate dehydrogenase (NADP),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-DHCURR,NADPH-dependent dihydrocurcumin reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
-RHMND,L-rhamnonate dehydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-3HBZCT,3-hydroxybenzoyl-CoA thioesterase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-CXSAMS,Carboxy-S-adenosyl-L-methionine synthase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+QUINDHyi,Quinate dehydrogenase (NADP),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+DHCURR,NADPH-dependent dihydrocurcumin reductase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Present
+RHMND,L-rhamnonate dehydratase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+3HBZCT,3-hydroxybenzoyl-CoA thioesterase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+CXSAMS,Carboxy-S-adenosyl-L-methionine synthase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_2dglc_e,2-Deoxy-D-glucose exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 THRt2rpp,L-threonine reversible transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 SERt2rpp,L-serine reversible transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
-DHGLYH,Dehydroglycine Hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PNSPA,Purine Nucleoside Phorphoramidase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-4HTHRK,4-Hydroxy-L-threonine kinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > Matched to another taxon
+DHGLYH,Dehydroglycine Hydratase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > In KG, no taxon route > Plausible"
+PNSPA,Purine Nucleoside Phorphoramidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+4HTHRK,4-Hydroxy-L-threonine kinase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > No taxon evidence for E. coli K-12 > Matched to another taxon > Plausible
 ACOAD1f,Acyl-CoA dehydrogenase (butanoyl-CoA),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-AMPNTAT,Aminoalkylphosphonate N-acetyltransferase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+AMPNTAT,Aminoalkylphosphonate N-acetyltransferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_sq_e,Sulphoquinovose exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 APH120,Acylphosphatase (C12:0),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 URATEtpp,Uric acid transporter,transport,All reactions > Non-metabolic > transport
 CS1tex,Cesium transport via diffusion,transport,All reactions > Non-metabolic > transport
 ADOCBLtonex,Adenosylcobalimin transport via ton system (extermal),transport,All reactions > Non-metabolic > transport
-SQGH,Sulfoquinovosidase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+SQGH,Sulfoquinovosidase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 URAtpp,Uracil export via facillitated diffusion (periplasm),transport,All reactions > Non-metabolic > transport
 ASPtpp,L-aspartate uptake via facillitated diffusion,transport,All reactions > Non-metabolic > transport
 FUMt1pp,Fumarate transport via diffusion in (periplasm),transport,All reactions > Non-metabolic > transport
 SUCCt1pp,Succinate transport via diffusion in (periplasm),transport,All reactions > Non-metabolic > transport
 QUINDH,Quinate dehydrogenase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 PETNT181pp,Phosphoethanolamine transferase (c-C16:1),metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-ARMEPNS,?-D-ribose 1-methylphosphonate 5-triphosphate synthase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-LCARSyi,"Lacaldehyde reductase (S-propane-1,2-diol forming)",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+ARMEPNS,?-D-ribose 1-methylphosphonate 5-triphosphate synthase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+LCARSyi,"Lacaldehyde reductase (S-propane-1,2-diol forming)",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 MOCDS,Molybdopterin cytidine dinucleotide synthase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 BIOMASS_Ec_iML1515_core_75p37M,E. coli biomass objective function (iML1515) - core - with 75.37 GAM estimate,artificial,All reactions > Non-metabolic > artificial
 BIOMASS_Ec_iML1515_WT_75p37M,E. coli biomass objective function (iML1515) - WT - with 75.37 GAM estimate,artificial,All reactions > Non-metabolic > artificial
-RPNTPH,RPnTP hydrolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PRCPD,"5-phospho-?-D-ribosyl 1,2-cyclic phosphate phosphodiesterase",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+RPNTPH,RPnTP hydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PRCPD,"5-phospho-?-D-ribosyl 1,2-cyclic phosphate phosphodiesterase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 FUSAtex,Fusidic acid transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 MEPNtex,Methylphosphonic acid transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-UDPGPT,Undecaprenyl-phosphate glucose phosphotransferase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-MEPNabcpp,Methylpshophonic acid abc transporter,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-OMMBLHXy,"2-Octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase (NADPHl)",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-OPHHXy,2-Octaprenylphenol hydroxylase (NADPH),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
-PROD3,Proline dehydrogenase (q8),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+UDPGPT,Undecaprenyl-phosphate glucose phosphotransferase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+MEPNabcpp,Methylpshophonic acid abc transporter,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+OMMBLHXy,"2-Octaprenyl-3-methyl-6-methoxy-1,4-benzoquinol hydroxylase (NADPHl)",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+OPHHXy,2-Octaprenylphenol hydroxylase (NADPH),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
+PROD3,Proline dehydrogenase (q8),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 NOVBCNtex,Novobiocin transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-F1PP,D-fructose 1-phosphate phosphatase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+F1PP,D-fructose 1-phosphate phosphatase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 ACP1p,Acid phosphatase (FMN),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_4abzglu_e,4-aminobenzoyl-glutamate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 EX_rfamp_e,Rifampin exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-3HPADHi,3-Hydroxypropanal Dehydrogenase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+3HPADHi,3-Hydroxypropanal Dehydrogenase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 4ABZGLUtex,P-aminobenzoyl glutamate transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
 QUIN2tex,Quinate transport via diffusion (extracellular to periplasm),transport,All reactions > Non-metabolic > transport
-2HPTCOAT,"2-hydroxycyclohepta-1,4,6-triene-1-carboxyl-CoA thioesterase",metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+2HPTCOAT,"2-hydroxycyclohepta-1,4,6-triene-1-carboxyl-CoA thioesterase",metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 EX_metglcur_e,1-O-methyl-Beta-D-glucuronate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
 EX_quin_e,Quinate exchange,exchange_demand,All reactions > Non-metabolic > exchange_demand
-MC6PH,Monoacetylchitobiose-6-phosphate hydrolase,metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+MC6PH,Monoacetylchitobiose-6-phosphate hydrolase,metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 FORCT,Formyl-CoA Transferase,metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
-SLNTabcpp,Selenite ABC transporter (periplasm),metabolic,"All reactions > Metabolic > Not matched to E. coli K-12 in KG > No KG evidence for E. coli K-12 > In KG, no taxon route"
+SLNTabcpp,Selenite ABC transporter (periplasm),metabolic,All reactions > Metabolic > Not matched to E. coli K-12 in KG > Rescued indirectly via taxonomy
 VALt2rpp,L-valine reversible transport via proton symport (periplasm),transport,All reactions > Non-metabolic > transport
 DHPTDCs2,"4,5-dihydroxy-2,3-pentanedione cyclization (spontaneous)",metabolic,All reactions > Metabolic > Matched to E. coli K-12 in KG
 VALt3pp,L-valine transport out via proton antiport (periplasm),transport,All reactions > Non-metabolic > transport

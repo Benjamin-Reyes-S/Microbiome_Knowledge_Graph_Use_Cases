@@ -1,0 +1,7 @@
+removed,condition,n_gt_1e6,n_gt_1e4,max_diff,top
+ThDPAT,aerobic|default medium,0,0,3.334434950374998e-10,PPCSCT:3.33e-10;EX_fe2_e:2.28e-10;SPODM:2.13e-10
+ThDPAT,aerobic|nitrate,0,0,5.320968086794933e-10,GLUDC:5.32e-10;PPC:5.15e-10;HEX1:4.89e-10
+ThDPAT,aerobic|L-proline,0,0,4.1845944716428977e-10,MDH2:4.18e-10;FORtex:3.15e-10;EX_co2_e:2.04e-10
+ALDD4,aerobic|default medium,0,0,7.330238725933123e-10,SPODM:7.33e-10;TMPK:5.63e-10;HEX1:3.69e-10
+ALDD4,aerobic|nitrate,0,0,5.186777589094547e-10,LCARS:5.19e-10;PPC:4.94e-10;MALS:3.46e-10
+ALDD4,aerobic|L-proline,0,0,2.609148452847876e-10,EX_co2_e:2.61e-10;MDH2:2.03e-10;NAt3_2pp:1.46e-10

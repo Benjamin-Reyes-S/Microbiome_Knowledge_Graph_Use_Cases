@@ -1,0 +1,48 @@
+gene,accession,gene_names,protein,ec,reviewed,url
+b0003,P00547,thrB,Homoserine kinase,2.7.1.39,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P00547
+b0315,P21514,pdeL,Cyclic di-GMP phosphodiesterase PdeL,3.1.4.52,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P21514
+b0325,P75691,yahK,Aldehyde reductase YahK,1.1.1.2,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P75691
+b0515,P75713,allE,(S)-ureidoglycine aminohydrolase,3.5.3.26,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P75713
+b0588,P23878,fepC,Ferric enterobactin transport ATP-binding protein FepC,7.2.2.17,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P23878
+b0589,P23877,fepG,Ferric enterobactin transport system permease protein FepG,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P23877
+b0590,P23876,fepD,Ferric enterobactin transport system permease protein FepD,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P23876
+b0592,P0AEL6,fepB,Ferric enterobactin-binding periplasmic protein FepB,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AEL6
+b0605,P0AE08,ahpC,Alkyl hydroperoxide reductase C,1.11.1.26,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AE08
+b0606,P35340,ahpF,Alkyl hydroperoxide reductase subunit F,1.8.1.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P35340
+b1021,P69432,pgaD,Biofilm PGA synthesis protein PgaD,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69432
+b1022,P75905,pgaC,"Poly-beta-1,6-N-acetyl-D-glucosamine synthase",2.4.1.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P75905
+b1025,P75908,dgcT,Probable diguanylate cyclase DgcT,2.7.7.65,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P75908
+b1285,P77334,pdeR,Cyclic di-GMP phosphodiesterase PdeR,3.1.4.52,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P77334
+b1341,P77302,dgcM,Diguanylate cyclase DgcM,2.7.7.65,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P77302
+b1448,P76112,mnaT,L-amino acid N-acyltransferase MnaT,2.3.1.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P76112
+b1449,P76113,curA,NADPH-dependent curcumin reductase,1.3.1.n3,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P76113
+b1489,P76129,dosP,Oxygen sensor protein DosP,3.1.4.52,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P76129
+b1490,P0AA89,dosC,Diguanylate cyclase DosC,2.7.7.65,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AA89
+b1535,P31129,dgcZ,Diguanylate cyclase DgcZ,2.7.7.65,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P31129
+b1734,P17411,chbF,6-phospho-beta-glucosidase,3.2.1.86,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P17411
+b1736,P69791,chbA,"PTS system N,N'-diacetylchitobiose-specific EIIA component",,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69791
+b1737,P17334,chbC,"PTS system N,N'-diacetylchitobiose-specific EIIC component",,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P17334
+b1738,P69795,chbB,"PTS system N,N'-diacetylchitobiose-specific EIIB component",,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69795
+b1794,P76245,dgcP,Diguanylate cyclase DgcP,2.7.7.65,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P76245
+b1817,P69797,manX,PTS system mannose-specific EIIAB component,2.7.1.191,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69797
+b1818,P69801,manY,PTS system mannose-specific EIIC component,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69801
+b1819,P69805,manZ,PTS system mannose-specific EIID component,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P69805
+b1854,P21599,pykA,Pyruvate kinase II,2.7.1.40,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P21599
+b2165,P33025,psuG,Pseudouridine-5'-phosphate glycosidase,4.2.1.70,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P33025
+b2302,P77526,yfcG,Disulfide-bond oxidoreductase YfcG,1.8.4.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P77526
+b2415,P0AA04,ptsH,Phosphocarrier protein HPr,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AA04
+b2416,P08839,ptsI,Phosphoenolpyruvate-protein phosphotransferase,2.7.3.9,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P08839
+b2422,P16676,cysA,Sulfate/thiosulfate import ATP-binding protein CysA,7.3.2.3,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P16676
+b2423,P0AEB0,cysW,Sulfate transport system permease protein CysW,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AEB0
+b2424,P16701,cysU,Sulfate transport system permease protein CysT,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P16701
+b2425,P16700,cysP,Thiosulfate-binding protein,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P16700
+b2503,P77172,pdeF,Cyclic di-GMP phosphodiesterase PdeF,3.1.4.52,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P77172
+b2660,P37339,lhgD,L-2-hydroxyglutarate dehydrogenase,1.1.5.13,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P37339
+b2690,P77475,yqaB,Fructose-1-phosphate phosphatase YqaB,3.1.3.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P77475
+b2715,P24241,ascF,"PTS system arbutin-, cellobiose-, and salicin-specific EIIBC component",,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P24241
+b2716,P24240,ascB,6-phospho-beta-glucosidase AscB,3.2.1.86,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P24240
+b2989,Q46845,yghU,Disulfide-bond oxidoreductase YghU,1.8.4.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/Q46845
+b3525,P37646,pdeH,Cyclic di-GMP phosphodiesterase PdeH,3.1.4.52,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P37646
+b3715,P31467,yieH,6-phosphogluconate phosphatase,3.1.3.-,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P31467
+b3721,P11988,bglB,6-phospho-beta-glucosidase BglB,3.2.1.86,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P11988
+b3917,P0AG78,sbp,Sulfate-binding protein,,UniProtKB reviewed (Swiss-Prot),https://rest.uniprot.org/uniprotkb/P0AG78

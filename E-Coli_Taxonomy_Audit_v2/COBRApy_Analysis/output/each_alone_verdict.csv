@@ -1,0 +1,4 @@
+reaction,n_growing_conditions,n_growth_lost,growth_lost_conditions,n_growth_changed,n_fva_range_changed,max_fva_diff,fva_changed_conditions,n_pfba_vector_differs,n_conditions_reaction_carries_pfba_flux,verdict
+ThDPAT,21,0,,0,0,4.505617500113256e-05,,16,0,removable
+ALDD4,21,0,,0,0,4.505617501528914e-05,,18,0,removable
+H2SO,21,4,aerobic | sulfur: L-cysteine; aerobic | sulfur: taurine; aerobic | sulfur: ethanesulfonate; aerobic | sulfur: isethionate,4,0,4.505617443133035e-05,,17,0,required
