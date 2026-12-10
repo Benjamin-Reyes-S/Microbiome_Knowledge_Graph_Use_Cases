@@ -1,0 +1,3 @@
+component,unmatched,rescue_potential,n,pct
+reactions,177,"has KG-usable id (mapped to a KG node, but no taxon route)",177,100.0
+reactions (metabolic/isolated only),93,"has KG-usable id (mapped to a KG node, but no taxon route)",93,100.0

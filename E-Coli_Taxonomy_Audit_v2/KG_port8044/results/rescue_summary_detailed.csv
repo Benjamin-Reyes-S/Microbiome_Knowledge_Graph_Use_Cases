@@ -1,0 +1,5 @@
+reaction_class,rescued_taxon_proxy,other_taxa_only,other_models_only,gene_supported_only,iML1515_circular_only,no_taxon_evidence,total
+artificial,0,0,0,0,2,0,2
+exchange_demand,1,0,5,0,8,0,14
+metabolic,2,1,20,68,2,0,93
+transport,20,0,14,31,3,0,68

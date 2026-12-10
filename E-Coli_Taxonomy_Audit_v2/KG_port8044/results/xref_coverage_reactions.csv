@@ -1,0 +1,37 @@
+component,group,namespace,n,group_size,pct,kg_usable
+reactions,matched to E. coli K-12,bigg.reaction,2535,2535,100.0,True
+reactions,matched to E. coli K-12,biocyc,1072,2535,42.3,False
+reactions,matched to E. coli K-12,ec-code,1093,2535,43.1,True
+reactions,matched to E. coli K-12,kegg.reaction,745,2535,29.4,True
+reactions,matched to E. coli K-12,metanetx.reaction,2532,2535,99.9,True
+reactions,matched to E. coli K-12,reactome.reaction,268,2535,10.6,False
+reactions,matched to E. coli K-12,rhea,1165,2535,46.0,False
+reactions,matched to E. coli K-12,sabiork,612,2535,24.1,False
+reactions,matched to E. coli K-12,seed.reaction,1852,2535,73.1,False
+reactions,unmatched: exchange / artificial,bigg.reaction,16,16,100.0,True
+reactions,unmatched: exchange / artificial,biocyc,3,16,18.8,False
+reactions,unmatched: exchange / artificial,ec-code,0,16,0.0,True
+reactions,unmatched: exchange / artificial,kegg.reaction,0,16,0.0,True
+reactions,unmatched: exchange / artificial,metanetx.reaction,5,16,31.2,True
+reactions,unmatched: exchange / artificial,reactome.reaction,1,16,6.2,False
+reactions,unmatched: exchange / artificial,rhea,0,16,0.0,False
+reactions,unmatched: exchange / artificial,sabiork,0,16,0.0,False
+reactions,unmatched: exchange / artificial,seed.reaction,1,16,6.2,False
+reactions,unmatched: metabolic / isolated,bigg.reaction,93,93,100.0,True
+reactions,unmatched: metabolic / isolated,biocyc,3,93,3.2,False
+reactions,unmatched: metabolic / isolated,ec-code,3,93,3.2,True
+reactions,unmatched: metabolic / isolated,kegg.reaction,1,93,1.1,True
+reactions,unmatched: metabolic / isolated,metanetx.reaction,10,93,10.8,True
+reactions,unmatched: metabolic / isolated,reactome.reaction,0,93,0.0,False
+reactions,unmatched: metabolic / isolated,rhea,2,93,2.2,False
+reactions,unmatched: metabolic / isolated,sabiork,1,93,1.1,False
+reactions,unmatched: metabolic / isolated,seed.reaction,1,93,1.1,False
+reactions,unmatched: transport,bigg.reaction,68,68,100.0,True
+reactions,unmatched: transport,biocyc,13,68,19.1,False
+reactions,unmatched: transport,ec-code,0,68,0.0,True
+reactions,unmatched: transport,kegg.reaction,0,68,0.0,True
+reactions,unmatched: transport,metanetx.reaction,14,68,20.6,True
+reactions,unmatched: transport,reactome.reaction,0,68,0.0,False
+reactions,unmatched: transport,rhea,10,68,14.7,False
+reactions,unmatched: transport,sabiork,2,68,2.9,False
+reactions,unmatched: transport,seed.reaction,12,68,17.6,False

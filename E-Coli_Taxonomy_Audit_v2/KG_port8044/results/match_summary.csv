@@ -1,0 +1,3 @@
+entity,total,matched_taxon,mapped_not_taxon,unmappable,species_only,pct_matched_taxon
+genes,1516,1514,0,2,0,99.9
+reactions,2712,2535,177,0,0,93.5

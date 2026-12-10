@@ -1,0 +1,3 @@
+taxon_group,n_reactions,evidence_type
+Bacteria,1,protein
+BiGG models of other taxa (reactions without protein evidence),39,bigg_models

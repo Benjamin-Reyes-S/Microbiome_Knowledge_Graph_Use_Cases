@@ -1,0 +1,38 @@
+[
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:e_coli_core",
+  "n_reactions": 95,
+  "n_genes": 137
+ },
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:iAF1260",
+  "n_reactions": 2382,
+  "n_genes": 1261
+ },
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:iAF1260b",
+  "n_reactions": 2388,
+  "n_genes": 1261
+ },
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:iJO1366",
+  "n_reactions": 2583,
+  "n_genes": 1367
+ },
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:iJR904",
+  "n_reactions": 1075,
+  "n_genes": 904
+ },
+ {
+  "taxon": "NCBITaxon:511145",
+  "model": "BIGG.MODEL:iML1515",
+  "n_reactions": 2712,
+  "n_genes": 1516
+ }
+]

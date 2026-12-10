@@ -1,0 +1,11 @@
+pattern,n,pct
+bigg.reaction,148,83.6
+bigg.reaction;biocyc;metanetx.reaction;rhea;seed.reaction,10,5.6
+bigg.reaction;metanetx.reaction,9,5.1
+bigg.reaction;biocyc;metanetx.reaction,3,1.7
+bigg.reaction;biocyc;metanetx.reaction;sabiork;seed.reaction,2,1.1
+bigg.reaction;biocyc;metanetx.reaction;seed.reaction,1,0.6
+bigg.reaction;biocyc;ec-code;metanetx.reaction,1,0.6
+bigg.reaction;metanetx.reaction;reactome.reaction,1,0.6
+bigg.reaction;biocyc;ec-code;kegg.reaction;metanetx.reaction;rhea;sabiork;seed.reaction,1,0.6
+bigg.reaction;biocyc;ec-code;metanetx.reaction;rhea,1,0.6

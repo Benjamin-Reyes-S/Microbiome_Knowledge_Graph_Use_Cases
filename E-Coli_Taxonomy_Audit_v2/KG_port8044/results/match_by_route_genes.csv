@@ -1,0 +1,7 @@
+route,kind,counted,genes_supported,genes_only_this_route,pct_of_matched
+G1_taxon_protein,direct,True,1514,0,100.0
+G2_taxon_gene,direct,True,764,0,50.5
+G3_transcript,indirect,True,1514,0,100.0
+G4_modelgene_protein,direct,True,1333,0,88.0
+G5_model_membership,indirect,True,1333,0,88.0
+G4_iML1515,circular_not_counted,False,1514,0,

@@ -1,0 +1,12 @@
+entity,step,matched_taxon,mapped,gain_vs_previous
+reactions,KEGG+EC ids only (old routes),968,1077,0
+reactions,"+ BiGG + MetaNetX ids (first audit; R1,R2,R3,R3b,E_taxon)",973,2712,5
+reactions,+ R3c,973,2712,0
+reactions,+ E_data_taxon,973,2712,0
+reactions,+ R7,973,2712,0
+reactions,+ R6,2090,2712,1117
+reactions,+ R5,2535,2712,445
+reactions,"+ circular iML1515 (R5_iML1515, R6_iML1515): NOT counted",2702,2712,167
+genes,"first audit (G1,G2,G3)",1514,1514,0
+genes,+ G4 + G5 (counted),1514,1514,0
+genes,+ circular iML1515 G4_iML1515: NOT counted,1514,1514,0

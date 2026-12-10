@@ -1,0 +1,13 @@
+route,kind,counted,reactions_supported,reactions_only_this_route,pct_of_matched
+R1,direct,True,695,0,27.4
+R2,direct,True,0,0,0.0
+E_taxon,direct,True,934,1,36.8
+R6,direct,True,2042,0,80.6
+R3,indirect,True,406,0,16.0
+R3b,indirect,True,684,0,27.0
+R3c,indirect,True,696,0,27.5
+R5,indirect,True,2517,445,99.3
+R7,indirect,True,47,0,1.9
+E_data_taxon,indirect,True,67,0,2.6
+R5_iML1515,circular_not_counted,False,2700,22,
+R6_iML1515,circular_not_counted,False,2218,0,

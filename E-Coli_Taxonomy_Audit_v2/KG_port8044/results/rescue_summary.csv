@@ -1,0 +1,5 @@
+reaction_class,rescued_taxon_proxy,KG knows it in other taxa only,gene_supported_only,iML1515_circular_only,No taxon evidence for E. coli K-12,kg_other_taxa_only__proteins,kg_other_taxa_only__bigg_models,total
+artificial,0,0,0,2,0,0,0,2
+exchange_demand,1,5,0,8,0,0,5,14
+metabolic,2,21,68,2,0,1,20,93
+transport,20,14,31,3,0,0,14,68
