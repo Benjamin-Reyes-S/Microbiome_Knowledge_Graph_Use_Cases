@@ -101,7 +101,7 @@ MERGE = {"other_taxa_only": "kg_other_taxa_only", "other_models_only": "kg_other
 NICE = {"rescued_taxon_proxy": "RESCUED: taxon proxy (compartment copy / EC hierarchy)",
         "kg_other_taxa_only": "not rescued: KG knows it in other taxa only",
         "iML1515_circular_only": "not rescued: only in iML1515 itself (circular)",
-        "gene_supported_only": "not rescued: only a GPR gene in the taxon supports it",
+        "gene_supported_only": "RESCUED: only a GPR gene in the taxon supports it",
         "no_taxon_evidence": "not rescued: No taxon evidence for E. coli K-12"}
 COL = {"rescued_taxon_proxy": "#2a78d6", "kg_other_taxa_only": "#eb6834", "iML1515_circular_only": "#7a5cc4", "gene_supported_only": "#1baf7a", "no_taxon_evidence": "#9a9a95"}
 
@@ -168,7 +168,7 @@ c2 = ct.loc[order]
 fig, ax = plt.subplots(figsize=(8.5, 3.8))
 ps.stacked_h(ax, c2.index.tolist(), c2[PLOT_CAT].values, PLOT_CAT, totals=c2.total.tolist(), colors=COL, nice=NICE)
 ax.legend(frameon=False, fontsize=8.5, loc="upper left", ncol=1, bbox_to_anchor=(0, -0.2))
-fig.suptitle("iML1515 reactions without strict E. coli K-12 match: only the blue segment is rescued; the rest keep weaker evidence", x=0.01, ha="left", fontsize=12)
+fig.suptitle("iML1515 reactions without strict E. coli K-12 match: blue and green segments are rescued; the rest keep weaker evidence", x=0.01, ha="left", fontsize=12)
 ps.finish(fig, "fig5_unmatched_rescue.png")
 
 fig, ax = plt.subplots(figsize=(7.5, 3.8))
